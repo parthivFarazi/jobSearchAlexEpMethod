@@ -3,7 +3,7 @@
     "seeded": 239,
     "seeded_at": "2026-11-25",
     "baseline_done": true,
-    "last_run": "2026-11-28T16:55Z"
+    "last_run": "2026-11-28T22:49Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -17510,6 +17510,24 @@
     "title": "Software Engineer 1",
     "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031455",
     "company": "Sierra Nevada Corporation",
+    "first_seen": "2026-11-28"
+  },
+  "ashby:8370e5f3-185a-44ef-8900-d9e063b6b7d9": {
+    "title": "Platform Engineer, Kubernetes",
+    "url": "https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9",
+    "company": "Clera",
+    "first_seen": "2026-11-28"
+  },
+  "ashby:5a972000-6f75-4e8b-9513-3e13aac3c83a": {
+    "title": "Software Engineer, Video Pipeline",
+    "url": "https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a",
+    "company": "Clera",
+    "first_seen": "2026-11-28"
+  },
+  "ashby:153c509a-3507-412f-bbe8-6c8649354905": {
+    "title": "Automation Engineer, Dealership Integrations (Software Engineer)",
+    "url": "https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905",
+    "company": "Clera",
     "first_seen": "2026-11-28"
   }
 }
