@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "seeded": 243,
+    "seeded": 256,
     "seeded_at": "2026-11-30",
     "baseline_done": true,
     "last_run": "2026-11-29T21:47Z"
@@ -17556,6 +17556,97 @@
     "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Associate-Applied-Engineer--Sales-Engineering_R0157253-1",
     "company": "NCRVoyix",
     "seeded_from": "2026-11-29_NCRVoyix_AssociateAppliedEngineer_Atlanta",
+    "status": "ready_to_apply"
+  },
+  "appliedmaterials.eightfold.ai/careers/job/790319630929": {
+    "title": "2026-11-29_AppliedMaterials_AIEngineerDS_NCG",
+    "url": "https://appliedmaterials.eightfold.ai/careers/job/790319630929",
+    "company": "AppliedMaterials",
+    "seeded_from": "2026-11-29_AppliedMaterials_AIEngineerDS_NCG",
+    "status": "ready_to_apply"
+  },
+  "careers.chewy.com/us/en/job/r31442/software-engineer-i-full-stack-promotions": {
+    "title": "2026-11-29_Chewy_SWEI_FullStackPromotions_Boston",
+    "url": "https://careers.chewy.com/us/en/job/R31442/Software-Engineer-I-Full-Stack-Promotions",
+    "company": "Chewy",
+    "seeded_from": "2026-11-29_Chewy_SWEI_FullStackPromotions_Boston",
+    "status": "ready_to_apply"
+  },
+  "delta.avature.net/en_us/careers/jobdetail/associate-ai-engineer/35162": {
+    "title": "2026-11-29_Delta_AssociateAIEngineer_Atlanta",
+    "url": "https://delta.avature.net/en_US/careers/JobDetail/Associate-AI-Engineer/35162",
+    "company": "Delta",
+    "seeded_from": "2026-11-29_Delta_AssociateAIEngineer_Atlanta",
+    "status": "ready_to_apply"
+  },
+  "delta.avature.net/en_us/careers/jobdetail/associate-software-development-engineer/30862": {
+    "title": "2026-11-29_Delta_AssociateSDE_Atlanta",
+    "url": "https://delta.avature.net/en_US/careers/JobDetail/Associate-Software-Development-Engineer/30862",
+    "company": "Delta",
+    "seeded_from": "2026-11-29_Delta_AssociateSDE_Atlanta",
+    "status": "ready_to_apply"
+  },
+  "gh:5309821007": {
+    "title": "2026-11-29_Faropoint_SoftwareEngineer_Hoboken",
+    "url": "https://job-boards.greenhouse.io/faropoint/jobs/5309821007",
+    "company": "Faropoint",
+    "seeded_from": "2026-11-29_Faropoint_SoftwareEngineer_Hoboken",
+    "status": "ready_to_apply"
+  },
+  "ashby:c91b7ebf-2c69-4d91-809d-a30ea0b9dc18": {
+    "title": "2026-11-29_Handshake_FDEEnterpriseAI_SF",
+    "url": "https://jobs.ashbyhq.com/handshake/c91b7ebf-2c69-4d91-809d-a30ea0b9dc18",
+    "company": "Handshake",
+    "seeded_from": "2026-11-29_Handshake_FDEEnterpriseAI_SF",
+    "status": "ready_to_apply"
+  },
+  "jobs.lenovo.com/en_us/careers/jobdetail/ai-engineer/82509": {
+    "title": "2026-11-29_Lenovo_AIEngineer_Morrisville",
+    "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Engineer/82509",
+    "company": "Lenovo",
+    "seeded_from": "2026-11-29_Lenovo_AIEngineer_Morrisville",
+    "status": "ready_to_apply"
+  },
+  "app.joinhandshake.com/job-search/12075862": {
+    "title": "2026-11-29_Mintegral_SWEAdsAIInfra_Seattle",
+    "url": "https://app.joinhandshake.com/job-search/12075862",
+    "company": "Mintegral",
+    "seeded_from": "2026-11-29_Mintegral_SWEAdsAIInfra_Seattle",
+    "status": "ready_to_apply"
+  },
+  "jobs.gem.com/nuvo/am9icg9zddr8e4w1tfgduqamoxodd9n9": {
+    "title": "2026-11-29_Nuvo_NewGradFDE_NYC",
+    "url": "https://jobs.gem.com/nuvo/am9icG9zdDr8E4W1TfgDUqaMoXODd9N9",
+    "company": "Nuvo",
+    "seeded_from": "2026-11-29_Nuvo_NewGradFDE_NYC",
+    "status": "ready_to_apply"
+  },
+  "careers.priceline.com/job/r5911": {
+    "title": "2026-11-29_Priceline_AssociateSWE_NYC",
+    "url": "https://careers.priceline.com/job/r5911/",
+    "company": "Priceline",
+    "seeded_from": "2026-11-29_Priceline_AssociateSWE_NYC",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4486250165": {
+    "title": "2026-11-29_Revalize_AIEnablementEngineer",
+    "url": "https://www.linkedin.com/jobs/view/4486250165",
+    "company": "Revalize",
+    "seeded_from": "2026-11-29_Revalize_AIEnablementEngineer",
+    "status": "ready_to_apply"
+  },
+  "app.joinhandshake.com/job-search/12066189": {
+    "title": "2026-11-29_VerbAI_DataEngineerEarlyCareer",
+    "url": "https://app.joinhandshake.com/job-search/12066189",
+    "company": "VerbAI",
+    "seeded_from": "2026-11-29_VerbAI_DataEngineerEarlyCareer",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4494423084": {
+    "title": "2026-11-29_Zengistics_FoundingAIEngineer_Austin",
+    "url": "https://www.linkedin.com/jobs/view/4494423084",
+    "company": "Zengistics",
+    "seeded_from": "2026-11-29_Zengistics_FoundingAIEngineer_Austin",
     "status": "ready_to_apply"
   }
 }
