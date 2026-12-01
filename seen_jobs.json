@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "seeded": 256,
-    "seeded_at": "2026-11-30",
+    "seeded": 265,
+    "seeded_at": "2026-12-01",
     "baseline_done": true,
     "last_run": "2026-11-30T15:32Z"
   },
@@ -17666,5 +17666,68 @@
     "url": "https://go.vansh.nyc/1Me",
     "company": "Shield",
     "first_seen": "2026-11-30"
+  },
+  "globalfoundries.eightfold.ai/careers/job/563980770506179": {
+    "title": "2026-11-29_GlobalFoundries_AnalystDataSystemsAutomation_Austin",
+    "url": "https://globalfoundries.eightfold.ai/careers/job/563980770506179",
+    "company": "GlobalFoundries",
+    "seeded_from": "2026-11-29_GlobalFoundries_AnalystDataSystemsAutomation_Austin",
+    "status": "applied"
+  },
+  "cisco.wd5.myworkdayjobs.com/cisco_careers/job/rtp-north-carolina-us/software-engineer_2030715/apply": {
+    "title": "2026-11-30_Cisco_SoftwareEngineer_RTP",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer_2030715/apply",
+    "company": "Cisco",
+    "seeded_from": "2026-11-30_Cisco_SoftwareEngineer_RTP",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4495999062": {
+    "title": "2026-11-30_CorporateVisions_AIEngineer_NYC",
+    "url": "https://www.linkedin.com/jobs/view/4495999062",
+    "company": "CorporateVisions",
+    "seeded_from": "2026-11-30_CorporateVisions_AIEngineer_NYC",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4494467083": {
+    "title": "2026-11-30_Freudenberg_AgenticEngineer_Plymouth",
+    "url": "https://www.linkedin.com/jobs/view/4494467083",
+    "company": "Freudenberg",
+    "seeded_from": "2026-11-30_Freudenberg_AgenticEngineer_Plymouth",
+    "status": "ready_to_apply"
+  },
+  "wd:jr-2605627": {
+    "title": "2026-11-30_GlobalFoundries_MIPS_CAEPhysicalAI_Richardson",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/Richardson/Corporate-Application-Engineer--Physical-AI--2027-New-College-Graduate-_JR-2605627",
+    "company": "GlobalFoundries",
+    "seeded_from": "2026-11-30_GlobalFoundries_MIPS_CAEPhysicalAI_Richardson",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4495909402": {
+    "title": "2026-11-30_JackYC_FoundingSWE_SF",
+    "url": "https://www.linkedin.com/jobs/view/4495909402",
+    "company": "JackYC",
+    "seeded_from": "2026-11-30_JackYC_FoundingSWE_SF",
+    "status": "ready_to_apply"
+  },
+  "gh:8430337": {
+    "title": "2026-11-30_Litify_AssocTechArchitectAIAgents",
+    "url": "https://job-boards.greenhouse.io/litify/jobs/8430337",
+    "company": "Litify",
+    "seeded_from": "2026-11-30_Litify_AssocTechArchitectAIAgents",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4496503700": {
+    "title": "2026-11-30_PrometheusGroup_AssocSoftwareDeveloper_Raleigh",
+    "url": "https://www.linkedin.com/jobs/view/4496503700",
+    "company": "PrometheusGroup",
+    "seeded_from": "2026-11-30_PrometheusGroup_AssocSoftwareDeveloper_Raleigh",
+    "status": "ready_to_apply"
+  },
+  "wd:jr114516": {
+    "title": "2026-11-30_VarsityBrands_FullStackDeveloper_SEI",
+    "url": "https://varsitybrands.wd503.myworkdayjobs.com/ExternalCareerSite/job/Full-Stack-Developer_JR114516",
+    "company": "VarsityBrands",
+    "seeded_from": "2026-11-30_VarsityBrands_FullStackDeveloper_SEI",
+    "status": "ready_to_apply"
   }
 }
