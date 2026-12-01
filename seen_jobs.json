@@ -3,7 +3,7 @@
     "seeded": 265,
     "seeded_at": "2026-12-01",
     "baseline_done": true,
-    "last_run": "2026-11-30T15:32Z"
+    "last_run": "2026-12-01T06:55Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -17729,5 +17729,245 @@
     "company": "VarsityBrands",
     "seeded_from": "2026-11-30_VarsityBrands_FullStackDeveloper_SEI",
     "status": "ready_to_apply"
+  },
+  "gh:8353949": {
+    "title": "Frontend Engineer, Link",
+    "url": "https://stripe.com/jobs/search?gh_jid=8353949",
+    "company": "Stripe",
+    "first_seen": "2026-12-01"
+  },
+  "gh:8429801": {
+    "title": "Integration Reliability Engineer, Payment Intelligence",
+    "url": "https://stripe.com/jobs/search?gh_jid=8429801",
+    "company": "Stripe",
+    "first_seen": "2026-12-01"
+  },
+  "gh:7600792": {
+    "title": "Software Engineer, Experimental Projects",
+    "url": "https://stripe.com/jobs/search?gh_jid=7600792",
+    "company": "Stripe",
+    "first_seen": "2026-12-01"
+  },
+  "ashby:32a844d2-331b-4300-a7b9-fb247d4a3e01": {
+    "title": "Machine Learning Engineer, Applied AI",
+    "url": "https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01",
+    "company": "Whatnot",
+    "first_seen": "2026-12-01"
+  },
+  "ashby:893cddf5-fab2-471a-accc-255d84341070": {
+    "title": "Data Entry and Annotation Specialist",
+    "url": "https://jobs.ashbyhq.com/pangramlabs/893cddf5-fab2-471a-accc-255d84341070",
+    "company": "Pangram Labs",
+    "first_seen": "2026-12-01"
+  },
+  "ashby:41f7edf9-f09e-49e5-b3df-7a5cc8cd5510": {
+    "title": "AI Researcher / Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/41f7edf9-f09e-49e5-b3df-7a5cc8cd5510",
+    "company": "Clera",
+    "first_seen": "2026-12-01"
+  },
+  "wd:r19823-1": {
+    "title": "AI Engineer",
+    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1",
+    "company": "Zoom",
+    "first_seen": "2026-12-01"
+  },
+  "gh:4396196009": {
+    "title": "Robotics Software Engineer",
+    "url": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009",
+    "company": "Noble Machines",
+    "first_seen": "2026-12-01"
+  },
+  "gh:5054904101": {
+    "title": "Associate/Junior Software Engineer",
+    "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5054904101?gh_jid=5054904101",
+    "company": "Third Bridge Group",
+    "first_seen": "2026-12-01"
+  },
+  "wd:r75599": {
+    "title": "Data Scientist New Grad - Decision Sciences Group",
+    "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599",
+    "company": "Fifth Third Bank",
+    "first_seen": "2026-12-01"
+  },
+  "careers-changegrowlive.icims.com/jobs/21999/job": {
+    "title": "Data Administrator - Maternity Cover",
+    "url": "https://careers-changegrowlive.icims.com/jobs/21999/job?mobile=true&needsRedirect=false",
+    "company": "Change Grow Live",
+    "first_seen": "2026-12-01"
+  },
+  "fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/22240": {
+    "title": "Analyst – Technology Solutions - Financial Statement & Regulatory Reporting",
+    "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22240",
+    "company": "Citco",
+    "first_seen": "2026-12-01"
+  },
+  "iren.careers.hibob.com/jobs/f7c73078-93c9-4f1f-acf5-6043838d726a": {
+    "title": "Data Analyst, Reliability",
+    "url": "https://iren.careers.hibob.com/jobs/f7c73078-93c9-4f1f-acf5-6043838d726a",
+    "company": "IREN",
+    "first_seen": "2026-12-01"
+  },
+  "wd:jr102771": {
+    "title": "UAS Automation & AI Specialist - Drone Program",
+    "url": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Boca-Raton-FL-Corporate-Office/UAS-Automation---AI-Specialist_JR102771",
+    "company": "SBA Communications",
+    "first_seen": "2026-12-01"
+  },
+  "eb-eidebailly.icims.com/jobs/10092/job": {
+    "title": "AI Engineer",
+    "url": "https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false",
+    "company": "Eide Bailly",
+    "first_seen": "2026-12-01"
+  },
+  "wd5.myworkdaysite.com/recruiting/chewy/external/job/boston-ma/software-engineer-ii_r31648-1": {
+    "title": "Software Engineer 2",
+    "url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1",
+    "company": "Chewy",
+    "first_seen": "2026-12-01"
+  },
+  "wd:jr10258": {
+    "title": "Junior Data Scientist",
+    "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258",
+    "company": "Frontier Economics",
+    "first_seen": "2026-12-01"
+  },
+  "wd:124607-1": {
+    "title": "Software Engineer",
+    "url": "https://cae.wd3.myworkdayjobs.com/career/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1",
+    "company": "CAE",
+    "first_seen": "2026-12-01"
+  },
+  "wd:jr11219": {
+    "title": "Associate Software Engineer",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219",
+    "company": "Veradigm",
+    "first_seen": "2026-12-01"
+  },
+  "wd:jr101279": {
+    "title": "Junior Software Engineer",
+    "url": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279",
+    "company": "BRG",
+    "first_seen": "2026-12-01"
+  },
+  "tql.avature.net/en_us/tqlexternalcareers/jobdetail/19862": {
+    "title": "Data Quality Engineer",
+    "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19862",
+    "company": "Total Quality Logistics",
+    "first_seen": "2026-12-01"
+  },
+  "wd:60014335": {
+    "title": "Data Engineering Graduate",
+    "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Bexhill/Data-Engineering-Graduate_60014335",
+    "company": "Hastings Direct",
+    "first_seen": "2026-12-01"
+  },
+  "wd:60014334": {
+    "title": "Data Science Graduate",
+    "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Science-Graduate_60014334",
+    "company": "Hastings Direct",
+    "first_seen": "2026-12-01"
+  },
+  "wd:60014336": {
+    "title": "Graduate Data Engineer",
+    "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Engineering-Graduate_60014336",
+    "company": "Hastings Direct",
+    "first_seen": "2026-12-01"
+  },
+  "wd:r16755-1": {
+    "title": "Data Scientist",
+    "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1",
+    "company": "DriveTime",
+    "first_seen": "2026-12-01"
+  },
+  "investure.bamboohr.com/careers/85": {
+    "title": "Software Engineer - Generalist",
+    "url": "https://investure.bamboohr.com/careers/85/",
+    "company": "Investure",
+    "first_seen": "2026-12-01"
+  },
+  "comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/b7.765": {
+    "title": "Top Graduate Software Engineer - V-Force",
+    "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/B7.765",
+    "company": "VAST Data",
+    "first_seen": "2026-12-01"
+  },
+  "comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/f1.261": {
+    "title": "Software Engineer New Grad",
+    "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261",
+    "company": "VAST Data",
+    "first_seen": "2026-12-01"
+  },
+  "careers-itcfederal.icims.com/jobs/1773/job": {
+    "title": "Data Scientist",
+    "url": "https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false",
+    "company": "ITC Federal",
+    "first_seen": "2026-12-01"
+  },
+  "wd:req200367": {
+    "title": "Data Engineer 2",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367",
+    "company": "The Home Depot",
+    "first_seen": "2026-12-01"
+  },
+  "wd:2133870-1": {
+    "title": "Software Engineer",
+    "url": "https://fmr.wd1.myworkdayjobs.com/fidelitycareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1",
+    "company": "Fidelity Investments",
+    "first_seen": "2026-12-01"
+  },
+  "wd:r0034326": {
+    "title": "Graduate Software Engineer",
+    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Gradudate-Software-Engineer_R0034326",
+    "company": "Leonardo",
+    "first_seen": "2026-12-01"
+  },
+  "amazon.jobs/en/jobs/10616800/software-dev-engineer": {
+    "title": "Software Developer Engineer",
+    "url": "https://amazon.jobs/en/jobs/10616800/software-dev-engineer",
+    "company": "Amazon",
+    "first_seen": "2026-12-01"
+  },
+  "jobs.apple.com/en-us/details/200695350": {
+    "title": "Systems Software Engineer",
+    "url": "https://jobs.apple.com/en-us/details/200695350",
+    "company": "Apple",
+    "first_seen": "2026-12-01"
+  },
+  "careers.varsitybrands.com/global/en/job/jr114516": {
+    "title": "Full Stack Developer",
+    "url": "https://careers.varsitybrands.com/global/en/job/JR114516",
+    "company": "Varsity Brands",
+    "first_seen": "2026-12-01"
+  },
+  "careers-itcfederal.icims.com/jobs/1771/job": {
+    "title": "Data Scientist",
+    "url": "https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false",
+    "company": "ITC Federal",
+    "first_seen": "2026-12-01"
+  },
+  "careers-itcfederal.icims.com/jobs/1772/job": {
+    "title": "Data Scientist",
+    "url": "https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false",
+    "company": "ITC Federal",
+    "first_seen": "2026-12-01"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4699129": {
+    "title": "Junior Full Stack Developer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
+    "company": "Meyer Distributing",
+    "first_seen": "2026-12-01"
+  },
+  "go.vansh.nyc/1mz": {
+    "title": "Data Scientist",
+    "url": "https://go.vansh.nyc/1MZ",
+    "company": "DriveTime",
+    "first_seen": "2026-12-01"
+  },
+  "go.vansh.nyc/1nk": {
+    "title": "Junior Full Stack Developer",
+    "url": "https://go.vansh.nyc/1Nk",
+    "company": "Meyer Distributing",
+    "first_seen": "2026-12-01"
   }
 }
