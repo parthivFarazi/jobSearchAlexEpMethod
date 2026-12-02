@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "seeded": 266,
+    "seeded": 272,
     "seeded_at": "2026-12-02",
     "baseline_done": true,
     "last_run": "2026-12-02T04:32Z"
@@ -18330,5 +18330,47 @@
     "company": "GlobalFoundries",
     "seeded_from": "2026-11-30_GlobalFoundries_MIPS_CAEPhysicalAI_Richardson",
     "status": "applied"
+  },
+  "amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us": {
+    "title": "2026-12-02_Amazon_SDEEmbedded_EarlyCareer2027",
+    "url": "https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
+    "company": "Amazon",
+    "seeded_from": "2026-12-02_Amazon_SDEEmbedded_EarlyCareer2027",
+    "status": "ready_to_apply"
+  },
+  "joinbytedance.com/search/7714218114375764277": {
+    "title": "2026-12-02_ByteDance_SWEGraduate_CIS",
+    "url": "https://joinbytedance.com/search/7714218114375764277",
+    "company": "ByteDance",
+    "seeded_from": "2026-12-02_ByteDance_SWEGraduate_CIS",
+    "status": "ready_to_apply"
+  },
+  "wd:109825": {
+    "title": "2026-12-02_Gartner_AssocDataScientist_LLMAgents",
+    "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Arlington-VA/Associate-Data-Scientist_109825",
+    "company": "Gartner",
+    "seeded_from": "2026-12-02_Gartner_AssocDataScientist_LLMAgents",
+    "status": "ready_to_apply"
+  },
+  "ashby:4867bcc7-e437-40f5-ab33-3b75869cca52": {
+    "title": "2026-12-02_Slash_SWEProduct_SF",
+    "url": "https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52",
+    "company": "Slash",
+    "seeded_from": "2026-12-02_Slash_SWEProduct_SF",
+    "status": "ready_to_apply"
+  },
+  "gh:8400416": {
+    "title": "2026-12-02_Talkdesk_AppliedAIEngineer_Remote",
+    "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416",
+    "company": "Talkdesk",
+    "seeded_from": "2026-12-02_Talkdesk_AppliedAIEngineer_Remote",
+    "status": "ready_to_apply"
+  },
+  "tesla.com/careers/search/job/software-engineer-agentic-si-fleet-management-281729": {
+    "title": "2026-12-02_Tesla_SWEAgenticFleet_Austin",
+    "url": "https://www.tesla.com/careers/search/job/software-engineer-agentic-si-fleet-management-281729",
+    "company": "Tesla",
+    "seeded_from": "2026-12-02_Tesla_SWEAgenticFleet_Austin",
+    "status": "ready_to_apply"
   }
 }
