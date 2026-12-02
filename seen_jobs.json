@@ -3,7 +3,7 @@
     "seeded": 265,
     "seeded_at": "2026-12-01",
     "baseline_done": true,
-    "last_run": "2026-12-01T06:55Z"
+    "last_run": "2026-12-02T04:32Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -17969,5 +17969,359 @@
     "url": "https://go.vansh.nyc/1Nk",
     "company": "Meyer Distributing",
     "first_seen": "2026-12-01"
+  },
+  "gh:8221921003": {
+    "title": "Software Engineer I, Fullstack (Disputes Platform)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+    "company": "Affirm",
+    "first_seen": "2026-12-02"
+  },
+  "gh:5693892003": {
+    "title": "Software Engineer, Backend (Product)",
+    "url": "https://otter.ai/careers?gh_jid=5693892003",
+    "company": "Otter.ai",
+    "first_seen": "2026-12-02"
+  },
+  "gh:8211018003": {
+    "title": "Product Security Engineer",
+    "url": "https://job-boards.greenhouse.io/idme/jobs/8211018003",
+    "company": "ID.me",
+    "first_seen": "2026-12-02"
+  },
+  "gh:8211026003": {
+    "title": "Product Security Engineer",
+    "url": "https://job-boards.greenhouse.io/idme/jobs/8211026003",
+    "company": "ID.me",
+    "first_seen": "2026-12-02"
+  },
+  "gh:4759840005": {
+    "title": "Forward Deployed Engineer, Onboarding",
+    "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4759840005",
+    "company": "AssemblyAI",
+    "first_seen": "2026-12-02"
+  },
+  "gh:4757907005": {
+    "title": "Forward Deployed Engineer, Onboarding",
+    "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4757907005",
+    "company": "AssemblyAI",
+    "first_seen": "2026-12-02"
+  },
+  "ashby:375f4a4c-12f6-497b-9333-0e8248d847d8": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/Mintive/375f4a4c-12f6-497b-9333-0e8248d847d8",
+    "company": "Mintive",
+    "first_seen": "2026-12-02"
+  },
+  "ashby:90e5e445-c726-4a0a-95eb-6787ca809ce0": {
+    "title": "Data Engineer",
+    "url": "https://jobs.ashbyhq.com/fullstory/90e5e445-c726-4a0a-95eb-6787ca809ce0",
+    "company": "Fullstory",
+    "first_seen": "2026-12-02"
+  },
+  "ashby:6272ab62-dd07-4d2e-a92e-96d4659e1b9d": {
+    "title": "Platform Engineer (Kubernetes)",
+    "url": "https://jobs.ashbyhq.com/Clera/6272ab62-dd07-4d2e-a92e-96d4659e1b9d",
+    "company": "Clera",
+    "first_seen": "2026-12-02"
+  },
+  "edbz.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/25011161": {
+    "title": "Career Accelerator Program - Software Engineer",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25011161",
+    "company": "Texas Instruments",
+    "first_seen": "2026-12-02"
+  },
+  "wd:1502648": {
+    "title": "Associate Software Engineer",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer-15_R_1502648",
+    "company": "TD Bank",
+    "first_seen": "2026-12-02"
+  },
+  "wd:r-9760": {
+    "title": "Fraud Data Strategy Analyst",
+    "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+    "company": "UMB",
+    "first_seen": "2026-12-02"
+  },
+  "gh:4010025201": {
+    "title": "Data Collection Moderator - AI Projects",
+    "url": "https://job-boards.anz.greenhouse.io/appen/jobs/4010025201",
+    "company": "Appen",
+    "first_seen": "2026-12-02"
+  },
+  "igd.bamboohr.com/careers/150": {
+    "title": "CRM Data Executive",
+    "url": "https://igd.bamboohr.com/careers/150/",
+    "company": "IGD",
+    "first_seen": "2026-12-02"
+  },
+  "wd:r8127": {
+    "title": "Associate Equipment Software Engineer New Grad",
+    "url": "https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127",
+    "company": "Simpson Strong-Tie",
+    "first_seen": "2026-12-02"
+  },
+  "wd:r1153861-1": {
+    "title": "Junior Software Engineer - Data Analytics & Insights",
+    "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/SW-Engineer-III---Data-Analytics---Insights_R1153861-1",
+    "company": "NCR Atleos",
+    "first_seen": "2026-12-02"
+  },
+  "wd:r0192098": {
+    "title": "Commercial Data Analyst",
+    "url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/Avis-Budget-House-HQ/Commercial-Data-Analyst_R0192098",
+    "company": "Avis Budget Group",
+    "first_seen": "2026-12-02"
+  },
+  "elxw.fa.em3.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/15173": {
+    "title": "Junior Web Developer",
+    "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15173",
+    "company": "The University of Edinburgh",
+    "first_seen": "2026-12-02"
+  },
+  "workable:f1497f18f3": {
+    "title": "Associate Machine Learning Engineer",
+    "url": "https://apply.workable.com/coldquanta/j/F1497F18F3/apply",
+    "company": "Infleqtion",
+    "first_seen": "2026-12-02"
+  },
+  "ms.wd5.myworkdayjobs.com/private/job/new-york-new-york-united-states-of-america/consultant-conversion---p2--software-eng-ii---job-level---associate_pt-jr047262": {
+    "title": "Frontend Software Engineer",
+    "url": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262",
+    "company": "Morgan Stanley",
+    "first_seen": "2026-12-02"
+  },
+  "gh:5310840007": {
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
+    "company": "Sparksoft",
+    "first_seen": "2026-12-02"
+  },
+  "wd:rq4088077": {
+    "title": "Data Analyst 1",
+    "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Data-Analyst-I_RQ4088077",
+    "company": "Mass General Brigham",
+    "first_seen": "2026-12-02"
+  },
+  "ashby:c7f03bf4-2a9a-4b34-acd4-e770ad326f64": {
+    "title": "System Software Engineer",
+    "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true",
+    "company": "Coco Robotics",
+    "first_seen": "2026-12-02"
+  },
+  "jobs.smartrecruiters.com/radiuslimited/744000164532465": {
+    "title": "Graduate C# Developer",
+    "url": "https://jobs.smartrecruiters.com/RadiusLimited/744000164532465",
+    "company": "Radius Telematics",
+    "first_seen": "2026-12-02"
+  },
+  "jobs.smartrecruiters.com/dataintellect/744000164585440": {
+    "title": "Graduate STEM Developer",
+    "url": "https://jobs.smartrecruiters.com/DataIntellect/744000164585440",
+    "company": "Data Intellect",
+    "first_seen": "2026-12-02"
+  },
+  "wd:j-00357114": {
+    "title": "Software Design Engineer",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Software-Design-Engineer_J-00357114",
+    "company": "ASML",
+    "first_seen": "2026-12-02"
+  },
+  "wd:10340953": {
+    "title": "Engineer – Software Development Engineering",
+    "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953",
+    "company": "Toyota",
+    "first_seen": "2026-12-02"
+  },
+  "wd:jr157595-1": {
+    "title": "Data Analyst HeartCare",
+    "url": "https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Professional-Fee-Billing/Cone-Health-HeartCare-Data-Analyst_JR157595-1",
+    "company": "Cone Health",
+    "first_seen": "2026-12-02"
+  },
+  "kcura.wd1.myworkdayjobs.com/en-us/external_career_site/job/illinois/advanced-ai-engineer_26-0536": {
+    "title": "Advanced AI Engineer",
+    "url": "https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536",
+    "company": "Relativity",
+    "first_seen": "2026-12-02"
+  },
+  "jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704": {
+    "title": "Software Engineer 1 Mobile Developer - Native iOS",
+    "url": "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704",
+    "company": "Intuit",
+    "first_seen": "2026-12-02"
+  },
+  "jobs.smartrecruiters.com/resultant/744000164646320": {
+    "title": "Junior Data Engineer - Databricks",
+    "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320",
+    "company": "Resultant",
+    "first_seen": "2026-12-02"
+  },
+  "ashby:5ce07b84-9eff-40a1-98c9-19bec35dd95e": {
+    "title": "Data Scientist",
+    "url": "https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application?embed=true",
+    "company": "Beamery",
+    "first_seen": "2026-12-02"
+  },
+  "wd:2627-168": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168",
+    "company": "Intuitive Research and Technology Corporation",
+    "first_seen": "2026-12-02"
+  },
+  "careers-powerschool.icims.com/jobs/53182/job": {
+    "title": "Associate Software Engineer",
+    "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false",
+    "company": "PowerSchool Group",
+    "first_seen": "2026-12-02"
+  },
+  "wd:jr6163350": {
+    "title": "Test and Measurement Software Engineer",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350",
+    "company": "Rolls-Royce",
+    "first_seen": "2026-12-02"
+  },
+  "wd:4968708": {
+    "title": "Data Science Associate - Global Commercial Analytics",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708",
+    "company": "Pfizer",
+    "first_seen": "2026-12-02"
+  },
+  "ashby:1646dcb9-ed6d-468f-a2a6-c088fe92e48e": {
+    "title": "Software Engineer New Grad - Agent Harnessing",
+    "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true",
+    "company": "Scout AI",
+    "first_seen": "2026-12-02"
+  },
+  "wd:r20063381": {
+    "title": "Software Engineer - AI Assisted Engineering",
+    "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/Denver-Colorado/Software-Engineer---AI-Assisted-Engineering_R20063381",
+    "company": "Transamerica",
+    "first_seen": "2026-12-02"
+  },
+  "wd:1523922": {
+    "title": "Data Strategy Enablement Analyst",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Montral-Qubec/Data-Strategy-Enablement-Analyst_R_1523922",
+    "company": "TD Bank",
+    "first_seen": "2026-12-02"
+  },
+  "gh:4728809006": {
+    "title": "Data Infrastructure Engineer New Grad",
+    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
+    "company": "NewsBreak",
+    "first_seen": "2026-12-02"
+  },
+  "ataengineering.applytojob.com/apply/evvzvh9qkf/engineering-software-programmer": {
+    "title": "Engineering Software Programmer",
+    "url": "https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer",
+    "company": "ATA Engineering",
+    "first_seen": "2026-12-02"
+  },
+  "jobs.bytedance.com/en/position/7714132455716948277/detail": {
+    "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
+    "url": "https://jobs.bytedance.com/en/position/7714132455716948277/detail",
+    "company": "ByteDance",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/ns": {
+    "title": "New Grad 2027: Data Engineer",
+    "url": "https://go.vansh.nyc/NS",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/15u": {
+    "title": "New Grad 2027: Machine Learning Engineer (Ads Signal & Measurement)",
+    "url": "https://go.vansh.nyc/15U",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/166": {
+    "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation Live)",
+    "url": "https://go.vansh.nyc/166",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/167": {
+    "title": "New Grad 2027: Backend Software Engineer (Trust & Safety)",
+    "url": "https://go.vansh.nyc/167",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/168": {
+    "title": "New Grad 2027: ML Infra Engineer, Ads Infra",
+    "url": "https://go.vansh.nyc/168",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/169": {
+    "title": "New Grad 2027: Software Engineer (AI Agent & Global Revenue Platform)",
+    "url": "https://go.vansh.nyc/169",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/179": {
+    "title": "New Grad 2027: Machine Learning Engineer, TikTok-Data-Search-Local Service",
+    "url": "https://go.vansh.nyc/179",
+    "company": "TikTok",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1nq": {
+    "title": "New Grad 2027: Software Engineer, CIS",
+    "url": "https://go.vansh.nyc/1Nq",
+    "company": "ByteDance",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1np": {
+    "title": "New Grad: Software Engineer",
+    "url": "https://go.vansh.nyc/1NP",
+    "company": "Coreintels",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1nr": {
+    "title": "New Grad 2027: Software Engineer (Infrastructure Distributed Storage)",
+    "url": "https://go.vansh.nyc/1NR",
+    "company": "ByteDance",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1oo": {
+    "title": "Avionics Software Engineer",
+    "url": "https://go.vansh.nyc/1Oo",
+    "company": "CAE",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1op": {
+    "title": "New Grad 2027: Software Engineer, Agent Harnessing",
+    "url": "https://go.vansh.nyc/1Op",
+    "company": "Scout AI",
+    "first_seen": "2026-12-02"
+  },
+  "careers.conehealth.com/us/en/job/jr157595": {
+    "title": "Data Analyst - Heartcare",
+    "url": "https://careers.conehealth.com/us/en/job/JR157595",
+    "company": "Cone Health",
+    "first_seen": "2026-12-02"
+  },
+  "wd:4968708-1": {
+    "title": "Data Science Associate - Global Commercial Analytics",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1",
+    "company": "Pfizer",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1nz": {
+    "title": "Junior Software Engineer",
+    "url": "https://go.vansh.nyc/1Nz",
+    "company": "Sparksoft",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1nd": {
+    "title": "System Software Engineer",
+    "url": "https://go.vansh.nyc/1ND",
+    "company": "Coco Robotics",
+    "first_seen": "2026-12-02"
+  },
+  "go.vansh.nyc/1ov": {
+    "title": "Associate Software Engineer",
+    "url": "https://go.vansh.nyc/1Ov",
+    "company": "PowerSchool Group",
+    "first_seen": "2026-12-02"
   }
 }
