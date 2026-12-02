@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "seeded": 265,
-    "seeded_at": "2026-12-01",
+    "seeded": 266,
+    "seeded_at": "2026-12-02",
     "baseline_done": true,
     "last_run": "2026-12-02T04:32Z"
   },
@@ -18323,5 +18323,12 @@
     "url": "https://go.vansh.nyc/1Ov",
     "company": "PowerSchool Group",
     "first_seen": "2026-12-02"
+  },
+  "globalfoundries.eightfold.ai/careers/apply": {
+    "title": "2026-11-30_GlobalFoundries_MIPS_CAEPhysicalAI_Richardson",
+    "url": "https://globalfoundries.eightfold.ai/careers/apply?pid=563980770836408",
+    "company": "GlobalFoundries",
+    "seeded_from": "2026-11-30_GlobalFoundries_MIPS_CAEPhysicalAI_Richardson",
+    "status": "applied"
   }
 }
