@@ -3,7 +3,7 @@
     "seeded": 272,
     "seeded_at": "2026-12-02",
     "baseline_done": true,
-    "last_run": "2026-12-02T04:32Z"
+    "last_run": "2026-12-03T05:05Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -18372,5 +18372,251 @@
     "company": "Tesla",
     "seeded_from": "2026-12-02_Tesla_SWEAgenticFleet_Austin",
     "status": "ready_to_apply"
+  },
+  "ashby:a5305404-c72f-4fd5-98c4-a38f264b0a19": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/Mintive/a5305404-c72f-4fd5-98c4-a38f264b0a19",
+    "company": "Mintive",
+    "first_seen": "2026-12-03"
+  },
+  "ashby:6252832b-2c55-4773-9e90-cc6e056f8f6c": {
+    "title": "Research Engineer, Synthetic Data",
+    "url": "https://jobs.ashbyhq.com/Clera/6252832b-2c55-4773-9e90-cc6e056f8f6c",
+    "company": "Clera",
+    "first_seen": "2026-12-03"
+  },
+  "ashby:70c3b2aa-09f1-47fc-a713-4b53e6f98c6a": {
+    "title": "Research Engineer, Benchmarks",
+    "url": "https://jobs.ashbyhq.com/Clera/70c3b2aa-09f1-47fc-a713-4b53e6f98c6a",
+    "company": "Clera",
+    "first_seen": "2026-12-03"
+  },
+  "ashby:1de2b44c-af1c-49b6-9451-c1995bc28c0d": {
+    "title": "US Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/1de2b44c-af1c-49b6-9451-c1995bc28c0d",
+    "company": "Clera",
+    "first_seen": "2026-12-03"
+  },
+  "ashby:9dff7e55-ebac-4af5-a57c-e3c9892fc5ee": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/quantcast/9dff7e55-ebac-4af5-a57c-e3c9892fc5ee/application",
+    "company": "Quantcast",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r48653": {
+    "title": "Process Development Engineer 1 - Purification Data Analysis",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Process-Development-Engineer-I---Purification-Data-Analysis_R48653",
+    "company": "Regeneron Pharmaceuticals",
+    "first_seen": "2026-12-03"
+  },
+  "wd:jr2021242": {
+    "title": "Backend Compiler Engineer New Grad",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-03"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393556932425": {
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+    "company": "Microsoft",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r-501347": {
+    "title": "Associate Software Engineer",
+    "url": "https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347",
+    "company": "Litera",
+    "first_seen": "2026-12-03"
+  },
+  "wd:wd30279369": {
+    "title": "Software Engineer - Nextgen",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30279369",
+    "company": "Johnson Controls",
+    "first_seen": "2026-12-03"
+  },
+  "ashby:e596c753-ddba-473e-8109-3fd4f02750df": {
+    "title": "Software Engineer New Grad - XR Team",
+    "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true",
+    "company": "Rivet Industries",
+    "first_seen": "2026-12-03"
+  },
+  "lever:cd55ab39-b30a-4b90-8881-52b8811c9dcf": {
+    "title": "Enterprise AI Engineer - Americas - Intelligence Center X",
+    "url": "https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply",
+    "company": "Mendix",
+    "first_seen": "2026-12-03"
+  },
+  "careers-cotiviti.icims.com/jobs/20757/job": {
+    "title": "Associate Software Engineer",
+    "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false",
+    "company": "Cotiviti",
+    "first_seen": "2026-12-03"
+  },
+  "gh:5496454008": {
+    "title": "AI Vibe Coder",
+    "url": "https://gruve.ai/careers/?gh_jid=5496454008",
+    "company": "Gruve",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r189210": {
+    "title": "Software Developer",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210",
+    "company": "Parsons",
+    "first_seen": "2026-12-03"
+  },
+  "workable:be2c1a4c98": {
+    "title": "Freelance Market Researcher",
+    "url": "https://apply.workable.com/euromonitor/j/BE2C1A4C98/apply",
+    "company": "Euromonitor",
+    "first_seen": "2026-12-03"
+  },
+  "workable:3dcc791fce": {
+    "title": "Generative AI Engineer",
+    "url": "https://apply.workable.com/dsn/j/3DCC791FCE/apply",
+    "company": "Diversified Services Network",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r57494": {
+    "title": "Systems Development Engineer 1",
+    "url": "https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I_R57494",
+    "company": "Niagara Bottling",
+    "first_seen": "2026-12-03"
+  },
+  "jobs.jobvite.com/isoftstone/job/oudabfw2": {
+    "title": "Data Analyst",
+    "url": "https://jobs.jobvite.com/isoftstone/job/oUDaBfw2?nl=1&nl=1&fr=false",
+    "company": "iSoftStone",
+    "first_seen": "2026-12-03"
+  },
+  "hbbq.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/5091": {
+    "title": "Data Scientist",
+    "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091",
+    "company": "American Bureau of Shipping",
+    "first_seen": "2026-12-03"
+  },
+  "spacedynamicslaboratory.applytojob.com/apply/lyglfhniwb/software-engineer": {
+    "title": "Software Engineer",
+    "url": "https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer",
+    "company": "Space Dynamics Laboratory",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r0077548": {
+    "title": "Software Engineer 2 - Search Backend",
+    "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/Software-Engineer-2--Search-Backend_R0077548",
+    "company": "eBay",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r1006041": {
+    "title": "Software Engineer New Grad - Card Expansion",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041",
+    "company": "Capital One",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r-005326": {
+    "title": "Data Engineer",
+    "url": "https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326",
+    "company": "OUTFRONT Media",
+    "first_seen": "2026-12-03"
+  },
+  "careers.capgemini.com/job/new-york,-ny-junior-data-&-ai-engineer-ny-10001/1462693533": {
+    "title": "Junior Data & AI Engineer",
+    "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors",
+    "company": "Capgemini",
+    "first_seen": "2026-12-03"
+  },
+  "gh:4531343009": {
+    "title": "Data Engineer",
+    "url": "https://job-boards.greenhouse.io/air/jobs/4531343009",
+    "company": "Air",
+    "first_seen": "2026-12-03"
+  },
+  "gh:6240950004": {
+    "title": "Software Engineer - Modeling and Simulation",
+    "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
+    "company": "Kairos Power",
+    "first_seen": "2026-12-03"
+  },
+  "ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92": {
+    "title": "Associate Data Engineer",
+    "url": "https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92",
+    "company": "Marcus Thomas",
+    "first_seen": "2026-12-03"
+  },
+  "wd:r2613668": {
+    "title": "AI Engineer 1 - Applied/GenAI",
+    "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
+    "company": "Cencora",
+    "first_seen": "2026-12-03"
+  },
+  "wd:jr6053": {
+    "title": "AI Automation Developer",
+    "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053",
+    "company": "Axos Bank",
+    "first_seen": "2026-12-03"
+  },
+  "workable:a4277c493d": {
+    "title": "Robotics Software Engineer",
+    "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply",
+    "company": "Monarch Quantum",
+    "first_seen": "2026-12-03"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557045558": {
+    "title": "Software Engineer - Red Team",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+    "company": "Microsoft",
+    "first_seen": "2026-12-03"
+  },
+  "go.vansh.nyc/1p8": {
+    "title": "Machine Learning Engineer",
+    "url": "https://go.vansh.nyc/1P8",
+    "company": "Qualcomm",
+    "first_seen": "2026-12-03"
+  },
+  "go.vansh.nyc/1p9": {
+    "title": "New Grad 2027: Information Systems, Cyber Engineer & Data Science",
+    "url": "https://go.vansh.nyc/1P9",
+    "company": "Honeywell Aerospace",
+    "first_seen": "2026-12-03"
+  },
+  "go.vansh.nyc/1ps": {
+    "title": "Backend Compiler Engineer",
+    "url": "https://go.vansh.nyc/1Ps",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-03"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393556972217": {
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+    "company": "Microsoft",
+    "first_seen": "2026-12-03"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557113257": {
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257",
+    "company": "Microsoft",
+    "first_seen": "2026-12-03"
+  },
+  "careers.garmin.com/jobs/23237": {
+    "title": "Software Engineer 1",
+    "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us",
+    "company": "Garmin",
+    "first_seen": "2026-12-03"
+  },
+  "redarchsolutions.applytojob.com/apply/kzg5lyn5os/jr-software-engineer": {
+    "title": "Junior Software Engineer",
+    "url": "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer",
+    "company": "Red Arch Solutions",
+    "first_seen": "2026-12-03"
+  },
+  "go.vansh.nyc/1p7": {
+    "title": "Associate Consultant, Software Engineering",
+    "url": "https://go.vansh.nyc/1P7",
+    "company": "Udig",
+    "first_seen": "2026-12-03"
+  },
+  "go.vansh.nyc/1pc": {
+    "title": "Junior Data & AI Engineer",
+    "url": "https://go.vansh.nyc/1PC",
+    "company": "Capgemini",
+    "first_seen": "2026-12-03"
   }
 }
