@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "seeded": 272,
-    "seeded_at": "2026-12-02",
+    "seeded": 278,
+    "seeded_at": "2026-12-04",
     "baseline_done": true,
     "last_run": "2026-12-04T14:55Z"
   },
@@ -18858,5 +18858,47 @@
     "url": "https://go.vansh.nyc/1Sd",
     "company": "NVIDIA",
     "first_seen": "2026-12-04"
+  },
+  "workable:26662d53c4": {
+    "title": "2026-12-04_DataVisor_DSEntry_LLMFraud",
+    "url": "https://apply.workable.com/datavisor-jobs/j/26662D53C4/",
+    "company": "DataVisor",
+    "seeded_from": "2026-12-04_DataVisor_DSEntry_LLMFraud",
+    "status": "ready_to_apply"
+  },
+  "ashby:77547a64-219f-4ed1-8aad-461021514cdc": {
+    "title": "2026-12-04_Eyebot_JuniorVisionEngineer_Boston",
+    "url": "https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc",
+    "company": "Eyebot",
+    "seeded_from": "2026-12-04_Eyebot_JuniorVisionEngineer_Boston",
+    "status": "ready_to_apply"
+  },
+  "jobs.dayforcehcm.com/en-us/foundry/candidateportal/jobs/24727": {
+    "title": "2026-12-04_FoundryCommercial_LabsAssocAI_Orlando",
+    "url": "https://jobs.dayforcehcm.com/en-US/foundry/CANDIDATEPORTAL/jobs/24727",
+    "company": "FoundryCommercial",
+    "seeded_from": "2026-12-04_FoundryCommercial_LabsAssocAI_Orlando",
+    "status": "ready_to_apply"
+  },
+  "app.joinhandshake.com/stu/jobs/12121994": {
+    "title": "2026-12-04_OversightSystems_SWEI_Atlanta",
+    "url": "https://app.joinhandshake.com/stu/jobs/12121994",
+    "company": "OversightSystems",
+    "seeded_from": "2026-12-04_OversightSystems_SWEI_Atlanta",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4498540909": {
+    "title": "2026-12-04_PaveFinance_SWE1_NYC",
+    "url": "https://www.linkedin.com/jobs/view/4498540909",
+    "company": "PaveFinance",
+    "seeded_from": "2026-12-04_PaveFinance_SWE1_NYC",
+    "status": "ready_to_apply"
+  },
+  "woodsco.global/job-seekers/jobs/5748": {
+    "title": "2026-12-04_WoodsCo_ProductEngineer_NYC",
+    "url": "https://www.woodsco.global/job-seekers/jobs/5748/",
+    "company": "WoodsCo",
+    "seeded_from": "2026-12-04_WoodsCo_ProductEngineer_NYC",
+    "status": "ready_to_apply"
   }
 }
