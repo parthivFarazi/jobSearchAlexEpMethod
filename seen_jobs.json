@@ -3,7 +3,7 @@
     "seeded": 272,
     "seeded_at": "2026-12-02",
     "baseline_done": true,
-    "last_run": "2026-12-04T05:59Z"
+    "last_run": "2026-12-04T14:55Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -18833,6 +18833,30 @@
     "title": "Associate Software Engineer",
     "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778",
     "company": "Western Governors University",
+    "first_seen": "2026-12-04"
+  },
+  "ashby:fed828ec-65d8-40a4-91fb-7064335413e4": {
+    "title": "Research Associate - Automation",
+    "url": "https://jobs.ashbyhq.com/proxima/fed828ec-65d8-40a4-91fb-7064335413e4",
+    "company": "Proxima",
+    "first_seen": "2026-12-04"
+  },
+  "jobs.smartrecruiters.com/abbvie/3743990017239256": {
+    "title": "Associate Data Engineer 1",
+    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
+    "company": "AbbVie",
+    "first_seen": "2026-12-04"
+  },
+  "wd:r30760": {
+    "title": "Engineer 3 - OverWatch Labs",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760",
+    "company": "CrowdStrike",
+    "first_seen": "2026-12-04"
+  },
+  "go.vansh.nyc/1sd": {
+    "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
+    "url": "https://go.vansh.nyc/1Sd",
+    "company": "NVIDIA",
     "first_seen": "2026-12-04"
   }
 }
