@@ -3,7 +3,7 @@
     "seeded": 278,
     "seeded_at": "2026-12-04",
     "baseline_done": true,
-    "last_run": "2026-12-04T14:55Z"
+    "last_run": "2026-12-04T22:32Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -18900,5 +18900,83 @@
     "company": "WoodsCo",
     "seeded_from": "2026-12-04_WoodsCo_ProductEngineer_NYC",
     "status": "ready_to_apply"
+  },
+  "gh:8113100": {
+    "title": "Data Scientist, Fraud",
+    "url": "https://stripe.com/jobs/search?gh_jid=8113100",
+    "company": "Stripe",
+    "first_seen": "2026-12-04"
+  },
+  "gh:8289422": {
+    "title": "Frontend Engineer, Payments & Risk",
+    "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+    "company": "Stripe",
+    "first_seen": "2026-12-04"
+  },
+  "gh:8222697003": {
+    "title": "Software Engineer I, Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+    "company": "Affirm",
+    "first_seen": "2026-12-04"
+  },
+  "gh:8222698003": {
+    "title": "Software Engineer I, Backend ",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
+    "company": "Affirm",
+    "first_seen": "2026-12-04"
+  },
+  "gh:8971851002": {
+    "title": "Applied Scientist II, Community",
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8971851002",
+    "company": "Twitch",
+    "first_seen": "2026-12-04"
+  },
+  "gh:8971865002": {
+    "title": "Software Engineer I, Ads",
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
+    "company": "Twitch",
+    "first_seen": "2026-12-04"
+  },
+  "ashby:4d3b7dba-bfca-45f1-867b-0b1a14e805a9": {
+    "title": "Software Engineer, Gap Year",
+    "url": "https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9",
+    "company": "Netic",
+    "first_seen": "2026-12-04"
+  },
+  "wd:jr35901": {
+    "title": "Data Science Associate",
+    "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901",
+    "company": "University of Chicago",
+    "first_seen": "2026-12-04"
+  },
+  "simventions.jibeapply.com/jobs/1769": {
+    "title": "Software Developer 1",
+    "url": "https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us",
+    "company": "SimVentions",
+    "first_seen": "2026-12-04"
+  },
+  "wd:370451": {
+    "title": "Entry-level Data Analyst - Excel - Powerbi",
+    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451",
+    "company": "Marsh & McLennan",
+    "first_seen": "2026-12-04"
+  },
+  "gh:5498864008": {
+    "title": "Data Engineer - Global Client Solutions",
+    "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498864008",
+    "company": "WPP Media",
+    "first_seen": "2026-12-04"
+  },
+  "go.vansh.nyc/1sn": {
+    "title": "Software Engineer, Data Platform (Master's)",
+    "url": "https://go.vansh.nyc/1Sn",
+    "company": "SoFi",
+    "first_seen": "2026-12-04"
+  },
+  "careers-simventions.icims.com/jobs/1769/job": {
+    "title": "Software Developer 1",
+    "url": "https://careers-simventions.icims.com/jobs/1769/job?mobile=true&needsRedirect=false",
+    "company": "SimVentions",
+    "first_seen": "2026-12-04"
   }
 }
