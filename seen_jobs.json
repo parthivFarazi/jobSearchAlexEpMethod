@@ -3,7 +3,7 @@
     "seeded": 278,
     "seeded_at": "2026-12-04",
     "baseline_done": true,
-    "last_run": "2026-12-05T14:25Z"
+    "last_run": "2026-12-05T22:20Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19115,6 +19115,36 @@
     "title": "Analyst – Market Data",
     "url": "https://careers-ice.icims.com/jobs/13944/job?mobile=true&needsRedirect=false",
     "company": "Intercontinental Exchange",
+    "first_seen": "2026-12-05"
+  },
+  "ashby:a112d2b7-5862-4447-9c1a-77ceb8930b93": {
+    "title": "Founding Engineer, Inference",
+    "url": "https://jobs.ashbyhq.com/Clera/a112d2b7-5862-4447-9c1a-77ceb8930b93",
+    "company": "Clera",
+    "first_seen": "2026-12-05"
+  },
+  "ashby:450adff0-f3d1-49dd-9c12-dfa993eece76": {
+    "title": "Software Engineer, Video Pipeline",
+    "url": "https://jobs.ashbyhq.com/Clera/450adff0-f3d1-49dd-9c12-dfa993eece76",
+    "company": "Clera",
+    "first_seen": "2026-12-05"
+  },
+  "ashby:bcd9ae10-846f-4888-bdce-05e48802ecfc": {
+    "title": "Research Engineer, Privacy and Anonymization",
+    "url": "https://jobs.ashbyhq.com/Clera/bcd9ae10-846f-4888-bdce-05e48802ecfc",
+    "company": "Clera",
+    "first_seen": "2026-12-05"
+  },
+  "go.vansh.nyc/1th": {
+    "title": "Junior Data Analyst",
+    "url": "https://go.vansh.nyc/1Th",
+    "company": "Churchill Downs",
+    "first_seen": "2026-12-05"
+  },
+  "go.vansh.nyc/1ti": {
+    "title": "Software Development Engineer (Master's)",
+    "url": "https://go.vansh.nyc/1Ti",
+    "company": "10 NetScout",
     "first_seen": "2026-12-05"
   }
 }
