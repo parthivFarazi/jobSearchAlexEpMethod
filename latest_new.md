@@ -1,33 +1,33 @@
-# Job watcher, new roles, 2026-12-04 22:32 UTC
+# Job watcher, new roles, 2026-12-05 04:24 UTC
 
-## Netic
-- [Software Engineer, Gap Year](https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9) (San Francisco, New York City). published 2026-12-04 (Ashby original date, not freshness). 
+## Invesco
+- [Early Career Analyst - Real Estate - Data Science](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2) (Dallas, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## SoFi
-- [Software Engineer, Data Platform (Master's)](https://go.vansh.nyc/1Sn) (Seattle, WA). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+## Applied Materials
+- [Software Engineer New Grad - BS/MS Degree](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) (Santa Clara, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Affirm
-- [Software Engineer I, Backend ](https://job-boards.greenhouse.io/affirm/jobs/8222698003) (Remote Canada). today (+2). entry-level title; non-US
-- [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) (Remote US). today (+2). entry-level title
+## General Motors
+- [Software Engineer AV HIL Platform and Services – Early Career](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) (Sunnyvale, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Stripe
-- [Data Scientist, Fraud](https://stripe.com/jobs/search?gh_jid=8113100) (Toronto). today (+2). yoe 2+/8+; non-US
-- [Frontend Engineer, Payments & Risk](https://stripe.com/jobs/search?gh_jid=8289422) (N/A). today (+2). yoe 2+
+## Dexcom
+- [Software Development Engineer 1](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210) (California). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Twitch
-- [Software Engineer I, Ads](https://job-boards.greenhouse.io/twitch/jobs/8971865002) (San Francisco, CA). today (+2). entry-level title; yoe 2+
-- [Applied Scientist II, Community](https://job-boards.greenhouse.io/twitch/jobs/8971851002) (San Francisco, CA). today (+2). yoe 1+/3+/5+
+## Mead & Hunt
+- [Junior Automation & AI Solutions Developer](https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us) (Milwaukee, WI). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## WPP Media
-- [Data Engineer - Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5498864008) (London, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Global Lending Services
+- [Data Developer](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) (Greenville, SC). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## University of Chicago
-- [Data Science Associate](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901) (Chicago, IL). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## H-E-B
+- [Software Engineer 1](https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false) (Austin, TX, San Antonio, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## SimVentions
-- [Software Developer 1](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us) (Dahlgren, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Amazon
+- [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) (Cupertino, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Marsh & McLennan
-- [Entry-level Data Analyst - Excel - Powerbi](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451) (Norwich, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Micron Technology
+- [CAD Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---CAD-Engineer_JR114754) (Richardson, TX). 56d (-1). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-Filter drops this run. no-domain-match=5393, excluded:senior=963, excluded:staff=567, no-entry-signal(big-board)=485, excluded:manager=479, excluded-company=422, excluded:architect=244, tracker-category:Hardware=233, excluded:intern=215, too-senior-yoe:3+=213, excluded:sr=205, too-senior-yoe:5+=201, excluded:lead=131, degree-no-bachelors=122
+## TikTok
+- [Design Engineering Graduate](https://lifeattiktok.com/search/7667837906192877829) (San Jose, CA). 123d (-2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5407, excluded:senior=962, excluded:staff=568, excluded:manager=486, no-entry-signal(big-board)=486, excluded-company=435, excluded:architect=242, tracker-category:Hardware=235, excluded:intern=214, too-senior-yoe:3+=213, excluded:sr=204, too-senior-yoe:5+=201, degree-no-bachelors=182, excluded:lead=132

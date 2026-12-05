@@ -3,7 +3,7 @@
     "seeded": 278,
     "seeded_at": "2026-12-04",
     "baseline_done": true,
-    "last_run": "2026-12-04T22:32Z"
+    "last_run": "2026-12-05T04:24Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -18978,5 +18978,101 @@
     "url": "https://careers-simventions.icims.com/jobs/1769/job?mobile=true&needsRedirect=false",
     "company": "SimVentions",
     "first_seen": "2026-12-04"
+  },
+  "lifeattiktok.com/search/7667837906192877829": {
+    "title": "Design Engineering Graduate",
+    "url": "https://lifeattiktok.com/search/7667837906192877829",
+    "company": "TikTok",
+    "first_seen": "2026-12-05"
+  },
+  "wd:jr114754": {
+    "title": "CAD Engineer New Grad",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---CAD-Engineer_JR114754",
+    "company": "Micron Technology",
+    "first_seen": "2026-12-05"
+  },
+  "lever:29f103bb-e60d-44dc-905d-d08b64b931a0": {
+    "title": "Data Developer",
+    "url": "https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply",
+    "company": "Global Lending Services",
+    "first_seen": "2026-12-05"
+  },
+  "recruiting-gateway-heb.icims.com/jobs/238089/job": {
+    "title": "Software Engineer 1",
+    "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
+    "company": "H-E-B",
+    "first_seen": "2026-12-05"
+  },
+  "amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler": {
+    "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+    "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+    "company": "Amazon",
+    "first_seen": "2026-12-05"
+  },
+  "wd:r2635328-1": {
+    "title": "Software Engineer New Grad - BS/MS Degree",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1",
+    "company": "Applied Materials",
+    "first_seen": "2026-12-05"
+  },
+  "wd:jr-202625139": {
+    "title": "Software Engineer AV HIL Platform and Services – Early Career",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
+    "company": "General Motors",
+    "first_seen": "2026-12-05"
+  },
+  "wd:jr122210": {
+    "title": "Software Development Engineer 1",
+    "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210",
+    "company": "Dexcom",
+    "first_seen": "2026-12-05"
+  },
+  "careers.meadhunt.com/jobs/7475": {
+    "title": "Junior Automation & AI Solutions Developer",
+    "url": "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us",
+    "company": "Mead & Hunt",
+    "first_seen": "2026-12-05"
+  },
+  "wd:r-15938-2": {
+    "title": "Early Career Analyst - Real Estate - Data Science",
+    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2",
+    "company": "Invesco",
+    "first_seen": "2026-12-05"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557113844": {
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+    "company": "Microsoft",
+    "first_seen": "2026-12-05"
+  },
+  "wd:r-98392": {
+    "title": "Software Engineer 1 - CP&I",
+    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392",
+    "company": "Nike",
+    "first_seen": "2026-12-05"
+  },
+  "wd:r-15938-1": {
+    "title": "Early Career Analyst - Real Estate - Data Science",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
+    "company": "Invesco",
+    "first_seen": "2026-12-05"
+  },
+  "go.vansh.nyc/1sf": {
+    "title": "Data Developer",
+    "url": "https://go.vansh.nyc/1SF",
+    "company": "Global Lending Services",
+    "first_seen": "2026-12-05"
+  },
+  "go.vansh.nyc/1sg": {
+    "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+    "url": "https://go.vansh.nyc/1SG",
+    "company": "Amazon",
+    "first_seen": "2026-12-05"
+  },
+  "go.vansh.nyc/1ss": {
+    "title": "Junior Automation & AI Solutions Developer",
+    "url": "https://go.vansh.nyc/1SS",
+    "company": "Mead & Hunt",
+    "first_seen": "2026-12-05"
   }
 }
