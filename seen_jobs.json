@@ -3,7 +3,7 @@
     "seeded": 278,
     "seeded_at": "2026-12-04",
     "baseline_done": true,
-    "last_run": "2026-12-05T04:24Z"
+    "last_run": "2026-12-05T14:25Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19073,6 +19073,48 @@
     "title": "Junior Automation & AI Solutions Developer",
     "url": "https://go.vansh.nyc/1SS",
     "company": "Mead & Hunt",
+    "first_seen": "2026-12-05"
+  },
+  "gh:8448683": {
+    "title": "Software Engineer, Compute",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
+    "company": "DoorDash",
+    "first_seen": "2026-12-05"
+  },
+  "workable:bd9c6b5a6a": {
+    "title": "Data Analyst",
+    "url": "https://apply.workable.com/dbhh/j/BD9C6B5A6A/apply",
+    "company": "Dallas Behavioral Healthcare Hospital",
+    "first_seen": "2026-12-05"
+  },
+  "ice.jibeapply.com/jobs/13944": {
+    "title": "Analyst – Market Data",
+    "url": "https://ice.jibeapply.com/jobs/13944?icims=1&lang=en-us",
+    "company": "Intercontinental Exchange",
+    "first_seen": "2026-12-05"
+  },
+  "ashby:e8b20c19-e6c5-458f-a6a7-1d40878768cf": {
+    "title": "Data QA Specialist",
+    "url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true",
+    "company": "Spade",
+    "first_seen": "2026-12-05"
+  },
+  "wd:r0174735-3": {
+    "title": "C/C++ GUI Developer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+    "company": "Amentum",
+    "first_seen": "2026-12-05"
+  },
+  "idplans1.bamboohr.com/careers/324": {
+    "title": "Field Data Specialist",
+    "url": "https://idplans1.bamboohr.com/careers/324/",
+    "company": "ID Plans",
+    "first_seen": "2026-12-05"
+  },
+  "careers-ice.icims.com/jobs/13944/job": {
+    "title": "Analyst – Market Data",
+    "url": "https://careers-ice.icims.com/jobs/13944/job?mobile=true&needsRedirect=false",
+    "company": "Intercontinental Exchange",
     "first_seen": "2026-12-05"
   }
 }
