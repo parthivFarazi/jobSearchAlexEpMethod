@@ -3,7 +3,7 @@
     "seeded": 278,
     "seeded_at": "2026-12-04",
     "baseline_done": true,
-    "last_run": "2026-12-06T13:34Z"
+    "last_run": "2026-12-06T21:54Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19175,6 +19175,24 @@
     "title": "Software Engineer, Cloud",
     "url": "https://go.vansh.nyc/1TA",
     "company": "NetApp",
+    "first_seen": "2026-12-06"
+  },
+  "ashby:258ffedf-8fa6-466f-861c-1d0216582f6c": {
+    "title": "Research Engineer, AI Evals",
+    "url": "https://jobs.ashbyhq.com/Clera/258ffedf-8fa6-466f-861c-1d0216582f6c",
+    "company": "Clera",
+    "first_seen": "2026-12-06"
+  },
+  "ashby:874dc142-8ec9-48f5-a60c-91c55e2ab171": {
+    "title": "Automation Engineer, Dealership Integrations",
+    "url": "https://jobs.ashbyhq.com/Clera/874dc142-8ec9-48f5-a60c-91c55e2ab171",
+    "company": "Clera",
+    "first_seen": "2026-12-06"
+  },
+  "go.vansh.nyc/1tg": {
+    "title": "Site Reliability Engineer 1",
+    "url": "https://go.vansh.nyc/1TG",
+    "company": "Oracle",
     "first_seen": "2026-12-06"
   }
 }
