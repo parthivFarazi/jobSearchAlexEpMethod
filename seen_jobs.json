@@ -3,7 +3,7 @@
     "seeded": 278,
     "seeded_at": "2026-12-04",
     "baseline_done": true,
-    "last_run": "2026-12-06T03:58Z"
+    "last_run": "2026-12-06T13:34Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19169,6 +19169,12 @@
     "title": "Junior Application Developer",
     "url": "https://go.vansh.nyc/1Tq",
     "company": "Waste Isolation Pilot Plant",
+    "first_seen": "2026-12-06"
+  },
+  "go.vansh.nyc/1ta": {
+    "title": "Software Engineer, Cloud",
+    "url": "https://go.vansh.nyc/1TA",
+    "company": "NetApp",
     "first_seen": "2026-12-06"
   }
 }
