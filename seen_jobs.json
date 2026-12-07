@@ -3,7 +3,7 @@
     "seeded": 284,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
-    "last_run": "2026-12-06T21:54Z"
+    "last_run": "2026-12-07T03:32Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19236,5 +19236,29 @@
     "company": "NetApp",
     "seeded_from": "2026-12-06_NetApp_EntryLevelSWESystems_RTP",
     "status": "ready_to_apply"
+  },
+  "ashby:9cccd88a-e87d-46cc-ad09-cd5d039ff742": {
+    "title": "Platform Engineer (Early Career)",
+    "url": "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742",
+    "company": "Vals AI",
+    "first_seen": "2026-12-07"
+  },
+  "wd:1216528": {
+    "title": "Cloud Software Developer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-07"
+  },
+  "wd:jr-2604084": {
+    "title": "Systems Engineer",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084",
+    "company": "GlobalFoundries",
+    "first_seen": "2026-12-07"
+  },
+  "wd:1216528-2": {
+    "title": "Cloud Software Developer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-07"
   }
 }
