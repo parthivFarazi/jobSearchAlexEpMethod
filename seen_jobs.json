@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "seeded": 282,
+    "seeded": 284,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
     "last_run": "2026-12-06T21:54Z"
@@ -19221,6 +19221,20 @@
     "url": "https://netapp.eightfold.ai/careers/job/45577128",
     "company": "NetApp",
     "seeded_from": "2026-12-06_NetApp_EntryLevelSWECloud_RTP",
+    "status": "ready_to_apply"
+  },
+  "wd:r450162": {
+    "title": "2026-12-06_ComcastFreeWheel_SWE1_NYC",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162",
+    "company": "ComcastFreeWheel",
+    "seeded_from": "2026-12-06_ComcastFreeWheel_SWE1_NYC",
+    "status": "ready_to_apply"
+  },
+  "netapp.eightfold.ai/careers/job/45578212": {
+    "title": "2026-12-06_NetApp_EntryLevelSWESystems_RTP",
+    "url": "https://netapp.eightfold.ai/careers/job/45578212",
+    "company": "NetApp",
+    "seeded_from": "2026-12-06_NetApp_EntryLevelSWESystems_RTP",
     "status": "ready_to_apply"
   }
 }
