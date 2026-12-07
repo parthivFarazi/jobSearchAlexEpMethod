@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "seeded": 278,
+    "seeded": 282,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
     "last_run": "2026-12-06T21:54Z"
@@ -19194,5 +19194,33 @@
     "url": "https://go.vansh.nyc/1TG",
     "company": "Oracle",
     "first_seen": "2026-12-06"
+  },
+  "bookofthemonth.applytojob.com/apply/l0cmks2vhw/associate-product-engineer": {
+    "title": "2026-12-06_BookOfTheMonth_AssocProductEngineer_NYC",
+    "url": "https://bookofthemonth.applytojob.com/apply/l0CmkS2vhW/Associate-Product-Engineer",
+    "company": "BookOfTheMonth",
+    "seeded_from": "2026-12-06_BookOfTheMonth_AssocProductEngineer_NYC",
+    "status": "ready_to_apply"
+  },
+  "ashby:55fd66b0-2833-4c40-8ef5-12c2aad50174": {
+    "title": "2026-12-06_CreatifyAI_AgentEngineer_MountainView",
+    "url": "https://jobs.ashbyhq.com/creatify/55fd66b0-2833-4c40-8ef5-12c2aad50174",
+    "company": "CreatifyAI",
+    "seeded_from": "2026-12-06_CreatifyAI_AgentEngineer_MountainView",
+    "status": "ready_to_apply"
+  },
+  "linkedin.com/jobs/view/4496255816": {
+    "title": "2026-12-06_JackRecruiter_FoundingEngAIAgents_NYC",
+    "url": "https://www.linkedin.com/jobs/view/4496255816",
+    "company": "JackRecruiter",
+    "seeded_from": "2026-12-06_JackRecruiter_FoundingEngAIAgents_NYC",
+    "status": "ready_to_apply"
+  },
+  "netapp.eightfold.ai/careers/job/45577128": {
+    "title": "2026-12-06_NetApp_EntryLevelSWECloud_RTP",
+    "url": "https://netapp.eightfold.ai/careers/job/45577128",
+    "company": "NetApp",
+    "seeded_from": "2026-12-06_NetApp_EntryLevelSWECloud_RTP",
+    "status": "ready_to_apply"
   }
 }
