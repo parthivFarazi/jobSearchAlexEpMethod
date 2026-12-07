@@ -3,7 +3,7 @@
     "seeded": 284,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
-    "last_run": "2026-12-07T03:32Z"
+    "last_run": "2026-12-07T15:28Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19259,6 +19259,24 @@
     "title": "Cloud Software Developer",
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
     "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-07"
+  },
+  "jobs-woodcons.icims.com/jobs/15092/job": {
+    "title": "Software Engineer 0",
+    "url": "https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false",
+    "company": "WOOD Consulting Services",
+    "first_seen": "2026-12-07"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557114914": {
+    "title": "Software Engineering - CoreAI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+    "company": "Microsoft",
+    "first_seen": "2026-12-07"
+  },
+  "go.vansh.nyc/1tr": {
+    "title": "Platform Engineer",
+    "url": "https://go.vansh.nyc/1TR",
+    "company": "Vals AI",
     "first_seen": "2026-12-07"
   }
 }

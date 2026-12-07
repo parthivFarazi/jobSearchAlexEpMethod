@@ -1,12 +1,12 @@
-# Job watcher, new roles, 2026-12-07 03:32 UTC
+# Job watcher, new roles, 2026-12-07 15:28 UTC
 
-## Hewlett Packard Enterprise
-- [Cloud Software Developer](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528) (Sunnyvale, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Microsoft
+- [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) (United States). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## GlobalFoundries
-- [Systems Engineer](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084) (Richardson, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## WOOD Consulting Services
+- [Software Engineer 0](https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false) (Fort Meade, MD). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
 ## Vals AI
-- [Platform Engineer (Early Career)](https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742) (San Francisco). published 2026-12-07 (Ashby original date, not freshness). entry-level title; yoe 2+
+- [Platform Engineer](https://go.vansh.nyc/1TR) (San Francisco, CA). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-Filter drops this run. no-domain-match=5500, excluded:senior=991, excluded:staff=571, no-entry-signal(big-board)=491, excluded:manager=483, excluded-company=426, excluded:architect=246, tracker-category:Hardware=236, excluded:intern=224, too-senior-yoe:3+=217, excluded:sr=207, too-senior-yoe:5+=205, degree-no-bachelors=184, excluded:lead=137
+Filter drops this run. no-domain-match=5489, excluded:senior=994, excluded:staff=570, no-entry-signal(big-board)=492, excluded:manager=482, excluded-company=420, excluded:architect=246, tracker-category:Hardware=234, excluded:intern=228, too-senior-yoe:3+=217, excluded:sr=205, too-senior-yoe:5+=205, degree-no-bachelors=184, excluded:lead=137
