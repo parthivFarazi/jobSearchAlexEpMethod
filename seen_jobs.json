@@ -3,7 +3,7 @@
     "seeded": 284,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
-    "last_run": "2026-12-08T05:04Z"
+    "last_run": "2026-12-08T16:46Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19547,6 +19547,90 @@
     "title": "Junior Data Analyst",
     "url": "https://go.vansh.nyc/1Us",
     "company": "Armstrong World Industries",
+    "first_seen": "2026-12-08"
+  },
+  "wd:jr307116": {
+    "title": "Software Engineering AMTS",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
+    "company": "Salesforce",
+    "first_seen": "2026-12-08"
+  },
+  "gh:8461052": {
+    "title": "Market Researcher, Pricing Strategy",
+    "url": "https://stripe.com/jobs/search?gh_jid=8461052",
+    "company": "Stripe",
+    "first_seen": "2026-12-08"
+  },
+  "wd:jr6160142": {
+    "title": "Junior Machine Learning Engineer",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142",
+    "company": "Rolls-Royce",
+    "first_seen": "2026-12-08"
+  },
+  "gh:5025637101": {
+    "title": "Software Engineering Graduate",
+    "url": "https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5025637101",
+    "company": "Ocado Group",
+    "first_seen": "2026-12-08"
+  },
+  "iawmqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/careers/job/297772": {
+    "title": "Software Engineer 1",
+    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772",
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-08"
+  },
+  "gh:8949325002": {
+    "title": "Software Engineer 1 - Factory Platform",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8949325002",
+    "company": "Relativity Space",
+    "first_seen": "2026-12-08"
+  },
+  "lever:3ce4e48e-ad33-4492-8109-25b34f34ee41": {
+    "title": "Software Developer - 2027 Leadership Development Program",
+    "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply",
+    "company": "ION Group",
+    "first_seen": "2026-12-08"
+  },
+  "ashby:c851be4c-3216-4880-abe9-68da78bbed11": {
+    "title": "AI Deployment Analyst",
+    "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
+    "company": "Silna Health",
+    "first_seen": "2026-12-08"
+  },
+  "jobs.smartrecruiters.com/harvarduniversity/3743990017306026": {
+    "title": "Data Analyst",
+    "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026",
+    "company": "Harvard University",
+    "first_seen": "2026-12-08"
+  },
+  "amdocs.eightfold.ai/careers/job/563431015330968": {
+    "title": "Graduate Software Engineer - Java - Linux",
+    "url": "https://amdocs.eightfold.ai/careers/job/563431015330968",
+    "company": "Amdocs",
+    "first_seen": "2026-12-08"
+  },
+  "wd:r20304": {
+    "title": "Software Developer 1",
+    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304",
+    "company": "Iowa State University",
+    "first_seen": "2026-12-08"
+  },
+  "wd:0038595": {
+    "title": "Associate AI Engineer",
+    "url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
+    "company": "Finastra",
+    "first_seen": "2026-12-08"
+  },
+  "wd:r-97294": {
+    "title": "Software Engineer 1",
+    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
+    "company": "Nike",
+    "first_seen": "2026-12-08"
+  },
+  "go.vansh.nyc/1uw": {
+    "title": "AI Deployment Analyst",
+    "url": "https://go.vansh.nyc/1UW",
+    "company": "Silna Health",
     "first_seen": "2026-12-08"
   }
 }
