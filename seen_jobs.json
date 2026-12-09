@@ -3,7 +3,7 @@
     "seeded": 284,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
-    "last_run": "2026-12-08T16:46Z"
+    "last_run": "2026-12-09T02:40Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19632,5 +19632,227 @@
     "url": "https://go.vansh.nyc/1UW",
     "company": "Silna Health",
     "first_seen": "2026-12-08"
+  },
+  "gh:8465328": {
+    "title": "Android Engineer, Terminal, US",
+    "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+    "company": "Stripe",
+    "first_seen": "2026-12-09"
+  },
+  "gh:8419657": {
+    "title": "Software Engineer, Differentiated Onboarding",
+    "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+    "company": "Stripe",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:ada3a2c2-69f6-4e9e-a787-5ec9d9afb233": {
+    "title": "Software Engineer, Simulation Infrastructure",
+    "url": "https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233",
+    "company": "Generalist",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:cf400821-47b3-48a5-b128-a3d27f10b614": {
+    "title": "Software Engineer, ML Data Infrastructure",
+    "url": "https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614",
+    "company": "Generalist",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:8fafb593-ff12-4ffb-bcb5-96b949d37fab": {
+    "title": "Developer Experience Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/8fafb593-ff12-4ffb-bcb5-96b949d37fab",
+    "company": "Composio",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:50618cb1-bd34-4b5b-99b1-dd51a4a3c457": {
+    "title": "Software Development Engineer",
+    "url": "https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+    "company": "Snowflake",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:c47d30f1-cdf2-4c67-9b10-1bebc53667b9": {
+    "title": "Platform Engineer (Kubernetes)",
+    "url": "https://jobs.ashbyhq.com/Clera/c47d30f1-cdf2-4c67-9b10-1bebc53667b9",
+    "company": "Clera",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:9fff2278-a6dd-48e7-9507-32a13b2ff178": {
+    "title": "Mid-Level AI Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/9fff2278-a6dd-48e7-9507-32a13b2ff178",
+    "company": "Clera",
+    "first_seen": "2026-12-09"
+  },
+  "gh:5290252008": {
+    "title": "AI/ML Software Engineer",
+    "url": "https://www.itradenetwork.com/jobs/5290252008?gh_jid=5290252008",
+    "company": "iTradeNetwork",
+    "first_seen": "2026-12-09"
+  },
+  "gh:5496553008": {
+    "title": "Junior Full Stack Developer",
+    "url": "https://gruve.ai/careers/?gh_jid=5496553008",
+    "company": "Gruve",
+    "first_seen": "2026-12-09"
+  },
+  "workable:40bc2a67b2": {
+    "title": "Analytics Engineer 1",
+    "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply",
+    "company": "Thorlabs",
+    "first_seen": "2026-12-09"
+  },
+  "jobs.nexteraenergy.com/job/plantation-associate-data-scientist-fl-33317/1456892200": {
+    "title": "Associate Data Scientist",
+    "url": "https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors",
+    "company": "NextEra Energy",
+    "first_seen": "2026-12-09"
+  },
+  "jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048": {
+    "title": "Software Engineer 1 - Distributed Tracing Platform",
+    "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
+    "company": "Intuit",
+    "first_seen": "2026-12-09"
+  },
+  "wd:req383432": {
+    "title": "Associate Software Engineer",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432",
+    "company": "T-Mobile",
+    "first_seen": "2026-12-09"
+  },
+  "wd:r9639": {
+    "title": "Applied AI Engineer 1",
+    "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639",
+    "company": "Little Caesars Enterprises",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:5b0476bd-1dbc-4280-8d1d-e991111ccaaa": {
+    "title": "Engineer 1 - Manipulation",
+    "url": "https://jobs.ashbyhq.com/persona.ai/5b0476bd-1dbc-4280-8d1d-e991111ccaaa/application?embed=true",
+    "company": "Persona AI",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:ee745d62-994c-4e13-9428-6a6b151f1dd7": {
+    "title": "Engineer 1 - Autonomy",
+    "url": "https://jobs.ashbyhq.com/persona.ai/ee745d62-994c-4e13-9428-6a6b151f1dd7/application?embed=true",
+    "company": "Persona AI",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:ee6a2445-6a20-49c5-bf26-15395707fc72": {
+    "title": "Engineer 1 - Locomotion",
+    "url": "https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72/application?embed=true",
+    "company": "Persona AI",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:1835440e-bd08-4c06-a0f5-4865017c7376": {
+    "title": "Machine Learning Engineer 1",
+    "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true",
+    "company": "Persona AI",
+    "first_seen": "2026-12-09"
+  },
+  "gh:8430228": {
+    "title": "Software Engineer",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=8430228",
+    "company": "FanDuel",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:124e0004-b2a9-47f0-9811-bbfe56b79f0e": {
+    "title": "Engineer 1, Simulation - Simulation",
+    "url": "https://jobs.ashbyhq.com/persona.ai/124e0004-b2a9-47f0-9811-bbfe56b79f0e/application?embed=true",
+    "company": "Persona AI",
+    "first_seen": "2026-12-09"
+  },
+  "wd:r0122982": {
+    "title": "Data Scientist 3 Entry Level - Pricing & Product Analytics",
+    "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982",
+    "company": "USAA",
+    "first_seen": "2026-12-09"
+  },
+  "koch.avature.net/en_us/careers/jobdetail/198926": {
+    "title": "Business Data Analyst",
+    "url": "https://koch.avature.net/en_US/careers/JobDetail/198926",
+    "company": "Koch Industries",
+    "first_seen": "2026-12-09"
+  },
+  "amdocs.eightfold.ai/careers/job/563431015331019": {
+    "title": "Graduate Software Engineer - Java/Linux",
+    "url": "https://amdocs.eightfold.ai/careers/job/563431015331019",
+    "company": "Amdocs",
+    "first_seen": "2026-12-09"
+  },
+  "gh:4540894009": {
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/grvty/jobs/4540894009",
+    "company": "GRVTY",
+    "first_seen": "2026-12-09"
+  },
+  "gh:6275418004": {
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004",
+    "company": "Pathward",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:c1429908-55c0-4e0b-849c-00424ed89aa3": {
+    "title": "Associate Analytics Engineer 1",
+    "url": "https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3/application?embed=true",
+    "company": "Remarcable",
+    "first_seen": "2026-12-09"
+  },
+  "wd:r0060906": {
+    "title": "AI Software Engineer",
+    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906",
+    "company": "Wolters Kluwer",
+    "first_seen": "2026-12-09"
+  },
+  "careers.ctg.com/jobs/20643": {
+    "title": "Junior Software Developer",
+    "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us",
+    "company": "CTG",
+    "first_seen": "2026-12-09"
+  },
+  "gh:8228702003": {
+    "title": "Associate Software Engineer",
+    "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
+    "company": "MetroStar",
+    "first_seen": "2026-12-09"
+  },
+  "wd:rq4086770-1": {
+    "title": "Data Analyst 1",
+    "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Data-Analyst-I_RQ4086770-1",
+    "company": "Mass General Brigham",
+    "first_seen": "2026-12-09"
+  },
+  "wd:r157111": {
+    "title": "Rating Systems Programmer-Analyst 1",
+    "url": "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Rating-Systems-Programmer-Analyst-I_R157111",
+    "company": "Intact",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1v6": {
+    "title": "Software Engineer I",
+    "url": "https://go.vansh.nyc/1V6",
+    "company": "Pathward",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1vy": {
+    "title": "Digital Design Engineer",
+    "url": "https://go.vansh.nyc/1Vy",
+    "company": "Renesas Electronics",
+    "first_seen": "2026-12-09"
+  },
+  "wd:r20356": {
+    "title": "Software Developer 1",
+    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356",
+    "company": "Iowa State University",
+    "first_seen": "2026-12-09"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557113820": {
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820",
+    "company": "Microsoft",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1va": {
+    "title": "New Grad: Data Infra Engineer",
+    "url": "https://go.vansh.nyc/1VA",
+    "company": "NewsBreak",
+    "first_seen": "2026-12-09"
   }
 }
