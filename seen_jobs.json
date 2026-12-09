@@ -3,7 +3,7 @@
     "seeded": 284,
     "seeded_at": "2026-12-07",
     "baseline_done": true,
-    "last_run": "2026-12-09T02:40Z"
+    "last_run": "2026-12-09T16:51Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -19852,6 +19852,138 @@
   "go.vansh.nyc/1va": {
     "title": "New Grad: Data Infra Engineer",
     "url": "https://go.vansh.nyc/1VA",
+    "company": "NewsBreak",
+    "first_seen": "2026-12-09"
+  },
+  "wd:jr370378-1": {
+    "title": "AI Builder, Emerging Talent",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1",
+    "company": "Salesforce",
+    "first_seen": "2026-12-09"
+  },
+  "discounttire.jibeapply.com/jobs/19242": {
+    "title": "Data Engineer 1",
+    "url": "https://discounttire.jibeapply.com/jobs/19242?icims=1",
+    "company": "America's Tire",
+    "first_seen": "2026-12-09"
+  },
+  "wd:jr7209": {
+    "title": "Data, Analytics & AI Consultant",
+    "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Consultant--Data--Analytics---AI_JR7209",
+    "company": "BDO Canada",
+    "first_seen": "2026-12-09"
+  },
+  "allocator.bamboohr.com/careers/67": {
+    "title": "Agentic AI Developer",
+    "url": "https://allocator.bamboohr.com/careers/67/",
+    "company": "Allocator",
+    "first_seen": "2026-12-09"
+  },
+  "gh:4735080006": {
+    "title": "Data Infra Engineer New Grad",
+    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
+    "company": "NewsBreak",
+    "first_seen": "2026-12-09"
+  },
+  "jobs.bytedance.com/en/position/7717152533458979125/detail": {
+    "title": "Software Engineer Graduate - GPU Resource Efficiency",
+    "url": "https://jobs.bytedance.com/en/position/7717152533458979125/detail",
+    "company": "ByteDance",
+    "first_seen": "2026-12-09"
+  },
+  "emje.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/23087": {
+    "title": "Data Analyst - Transmission Data Analytics",
+    "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23087",
+    "company": "Southern Company",
+    "first_seen": "2026-12-09"
+  },
+  "ashby:85fe8e2a-c480-4a3b-8f31-ef231ad21f8c": {
+    "title": "Software Engineer - Machine Learning",
+    "url": "https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true",
+    "company": "Ema",
+    "first_seen": "2026-12-09"
+  },
+  "wd:001579": {
+    "title": "Associate AI Developer - FinOps Platform",
+    "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/FinOps-Engineer--Cost-Analytics---Platform_001579",
+    "company": "BlackLine",
+    "first_seen": "2026-12-09"
+  },
+  "mantech.avature.net/en_us/careers/jobdetail/67459": {
+    "title": "Junior Data Analyst",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67459",
+    "company": "ManTech",
+    "first_seen": "2026-12-09"
+  },
+  "wd:jr370378": {
+    "title": "AI Builder New Grad - Emerging Talent",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378",
+    "company": "Salesforce",
+    "first_seen": "2026-12-09"
+  },
+  "gh:5482994008": {
+    "title": "Associate Data Engineer - Data Engineering",
+    "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5482994008",
+    "company": "WPP Media",
+    "first_seen": "2026-12-09"
+  },
+  "wd:jr5058": {
+    "title": "Data Analyst",
+    "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058",
+    "company": "Integrity",
+    "first_seen": "2026-12-09"
+  },
+  "wd:jr202640731": {
+    "title": "Entry Level Data Scientist",
+    "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731",
+    "company": "AAA Club Alliance",
+    "first_seen": "2026-12-09"
+  },
+  "ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c": {
+    "title": "Full-Stack Software Engineer",
+    "url": "https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c",
+    "company": "Intelliguard",
+    "first_seen": "2026-12-09"
+  },
+  "ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb": {
+    "title": "Front-End Developer",
+    "url": "https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb",
+    "company": "Intelliguard",
+    "first_seen": "2026-12-09"
+  },
+  "wd:1526649": {
+    "title": "Associate Software Engineer",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526649",
+    "company": "TD Bank",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1vb": {
+    "title": "New Grad: Data Infrastructure Engineer",
+    "url": "https://go.vansh.nyc/1VB",
+    "company": "NewsBreak",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1vi": {
+    "title": "New Grad 2027: Platform Software Diagnostics Engineer",
+    "url": "https://go.vansh.nyc/1VI",
+    "company": "Astera Labs",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1vn": {
+    "title": "Junior Backend Software Engineer",
+    "url": "https://go.vansh.nyc/1VN",
+    "company": "HireHawk",
+    "first_seen": "2026-12-09"
+  },
+  "go.vansh.nyc/1vp": {
+    "title": "New Grad 2027: AI Builder",
+    "url": "https://go.vansh.nyc/1VP",
+    "company": "Salesforce",
+    "first_seen": "2026-12-09"
+  },
+  "gh:4735078006": {
+    "title": "Data Infrastructure Engineer New Grad",
+    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
     "company": "NewsBreak",
     "first_seen": "2026-12-09"
   }
