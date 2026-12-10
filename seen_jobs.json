@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "seeded": 284,
+    "seeded": 290,
     "seeded_at": "2026-12-10",
     "baseline_done": true,
     "last_run": "2026-12-09T16:51Z"
@@ -19986,5 +19986,47 @@
     "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
     "company": "NewsBreak",
     "first_seen": "2026-12-09"
+  },
+  "amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027": {
+    "title": "2026-12-09_Amazon_FDE_AWSSDEEarlyCareer2027_NYC",
+    "url": "https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+    "company": "Amazon",
+    "seeded_from": "2026-12-09_Amazon_FDE_AWSSDEEarlyCareer2027_NYC",
+    "status": "ready_to_apply"
+  },
+  "ashby:9728a171-9617-4533-9f03-10c14c3b6ca5": {
+    "title": "2026-12-09_Ema_SWEMachineLearning_MountainView",
+    "url": "https://jobs.ashbyhq.com/ema/9728a171-9617-4533-9f03-10c14c3b6ca5",
+    "company": "Ema",
+    "seeded_from": "2026-12-09_Ema_SWEMachineLearning_MountainView",
+    "status": "ready_to_apply"
+  },
+  "wd:jr-202618529": {
+    "title": "2026-12-09_GM_SWEAVDataCollection_Sunnyvale",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
+    "company": "GM",
+    "seeded_from": "2026-12-09_GM_SWEAVDataCollection_Sunnyvale",
+    "status": "ready_to_apply"
+  },
+  "wd:jr0289887": {
+    "title": "2026-12-09_Intel_SWAppDevEngineer_JR0289887_Hillsboro",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
+    "company": "Intel",
+    "seeded_from": "2026-12-09_Intel_SWAppDevEngineer_JR0289887_Hillsboro",
+    "status": "ready_to_apply"
+  },
+  "gh:8442717": {
+    "title": "2026-12-09_PureStorage_SWEHyperscaleCI_SantaClara",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+    "company": "PureStorage",
+    "seeded_from": "2026-12-09_PureStorage_SWEHyperscaleCI_SantaClara",
+    "status": "ready_to_apply"
+  },
+  "jobs.uber.com/en/jobs/305884": {
+    "title": "2026-12-09_Uber_MLEISemanticsAVLabs_Sunnyvale",
+    "url": "https://jobs.uber.com/en/jobs/305884/",
+    "company": "Uber",
+    "seeded_from": "2026-12-09_Uber_MLEISemanticsAVLabs_Sunnyvale",
+    "status": "ready_to_apply"
   }
 }
