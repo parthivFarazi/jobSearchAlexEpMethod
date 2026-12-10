@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-10",
     "baseline_done": true,
-    "last_run": "2026-12-09T16:51Z"
+    "last_run": "2026-12-10T06:54Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -20028,5 +20028,191 @@
     "company": "Uber",
     "seeded_from": "2026-12-09_Uber_MLEISemanticsAVLabs_Sunnyvale",
     "status": "ready_to_apply"
+  },
+  "wd:jr2029525": {
+    "title": "Optical Package Test Engineer - New College Grad 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-10"
+  },
+  "wd:jr2030928": {
+    "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-10"
+  },
+  "wd:jr2030999": {
+    "title": "Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-10"
+  },
+  "gh:4695147005": {
+    "title": "Serdes Failure Analysis Engineer (NCG)",
+    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4695147005",
+    "company": "Astera Early Career",
+    "first_seen": "2026-12-10"
+  },
+  "ashby:fb789d52-a72d-4d70-bdd1-44d290980490": {
+    "title": "Power Validation Engineer New Grad",
+    "url": "https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490",
+    "company": "Cerebras",
+    "first_seen": "2026-12-10"
+  },
+  "ashby:eeb3d88c-445f-4b4b-8c99-8e17964fcd29": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/Mintive/eeb3d88c-445f-4b4b-8c99-8e17964fcd29",
+    "company": "Mintive",
+    "first_seen": "2026-12-10"
+  },
+  "ashby:3c7358ea-ec67-4493-9f92-78c8d57ed9cc": {
+    "title": "Growth Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/3c7358ea-ec67-4493-9f92-78c8d57ed9cc",
+    "company": "Composio",
+    "first_seen": "2026-12-10"
+  },
+  "ashby:0061d5a7-d8b8-464f-999d-3b34f8e71810": {
+    "title": "Research Engineer, Synthetic Data",
+    "url": "https://jobs.ashbyhq.com/Clera/0061d5a7-d8b8-464f-999d-3b34f8e71810",
+    "company": "Clera",
+    "first_seen": "2026-12-10"
+  },
+  "ashby:a053fedf-95a9-4ea6-88fc-74c63a78181c": {
+    "title": "Research Engineer, Benchmarks",
+    "url": "https://jobs.ashbyhq.com/Clera/a053fedf-95a9-4ea6-88fc-74c63a78181c",
+    "company": "Clera",
+    "first_seen": "2026-12-10"
+  },
+  "wd:r0148259": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
+    "company": "Amentum",
+    "first_seen": "2026-12-10"
+  },
+  "ashby:da595923-4e35-4ba1-875d-383276069cf7": {
+    "title": "Software Engineer New Grad - Forward Deploy",
+    "url": "https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true",
+    "company": "Parasail",
+    "first_seen": "2026-12-10"
+  },
+  "lever:abbe3134-5e75-47f4-b3b8-58ab1cb2ce98": {
+    "title": "Software Developer",
+    "url": "https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply",
+    "company": "Global Lending Services",
+    "first_seen": "2026-12-10"
+  },
+  "wd:r0028231-1": {
+    "title": "Graduate Engineer – AI Enablement & Platform Engineering",
+    "url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1",
+    "company": "Elanco",
+    "first_seen": "2026-12-10"
+  },
+  "amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027": {
+    "title": "Forward Deployed Engineer – Software Engineer Early Career",
+    "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+    "company": "Amazon",
+    "first_seen": "2026-12-10"
+  },
+  "qualcomm.eightfold.ai/careers/job/446720702341": {
+    "title": "Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720702341",
+    "company": "Qualcomm",
+    "first_seen": "2026-12-10"
+  },
+  "gh:4530620009": {
+    "title": "Associate Software Engineer - AWS Platform",
+    "url": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009",
+    "company": "Ncino",
+    "first_seen": "2026-12-10"
+  },
+  "edyy.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2002/job/17757": {
+    "title": "Associate Engineer - Software Development",
+    "url": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
+    "company": "Sinclair",
+    "first_seen": "2026-12-10"
+  },
+  "tumelo.bamboohr.com/careers/38": {
+    "title": "Voting Data Analyst",
+    "url": "https://tumelo.bamboohr.com/careers/38/",
+    "company": "Tumelo",
+    "first_seen": "2026-12-10"
+  },
+  "wd:r0000409026": {
+    "title": "Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering",
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026",
+    "company": "Caterpillar",
+    "first_seen": "2026-12-10"
+  },
+  "aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba": {
+    "title": "Consultant – Graduate Data Scientist",
+    "url": "https://aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba",
+    "company": "Aiimi",
+    "first_seen": "2026-12-10"
+  },
+  "dfx5hq.bamboohr.com/careers/68": {
+    "title": "AI Engineer",
+    "url": "https://dfx5hq.bamboohr.com/careers/68/",
+    "company": "DFX5",
+    "first_seen": "2026-12-10"
+  },
+  "dfx5hq.bamboohr.com/careers/70": {
+    "title": "AWS Developer Entry Level",
+    "url": "https://dfx5hq.bamboohr.com/careers/70/",
+    "company": "DFX5",
+    "first_seen": "2026-12-10"
+  },
+  "wd5.myworkdaysite.com/recruiting/westernalliancebank/wab/job/columbus-oh/engineer-i_r14252": {
+    "title": "Software Engineer 1",
+    "url": "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252",
+    "company": "Western Alliance",
+    "first_seen": "2026-12-10"
+  },
+  "wd:jr101768": {
+    "title": "Analytics Engineer 1",
+    "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768",
+    "company": "Tandem Diabetes Care",
+    "first_seen": "2026-12-10"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/351466": {
+    "title": "Application Software Engineer 1",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466",
+    "company": "Oracle",
+    "first_seen": "2026-12-10"
+  },
+  "go.vansh.nyc/1w9": {
+    "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+    "url": "https://go.vansh.nyc/1W9",
+    "company": "Amazon",
+    "first_seen": "2026-12-10"
+  },
+  "go.vansh.nyc/1wi": {
+    "title": "New Grad 2027: Software Developer",
+    "url": "https://go.vansh.nyc/1Wi",
+    "company": "Global Lending Services",
+    "first_seen": "2026-12-10"
+  },
+  "wd:r0177513": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513",
+    "company": "Amentum",
+    "first_seen": "2026-12-10"
+  },
+  "go.vansh.nyc/1wm": {
+    "title": "Software Application Development Engineer",
+    "url": "https://go.vansh.nyc/1Wm",
+    "company": "Intel",
+    "first_seen": "2026-12-10"
+  },
+  "go.vansh.nyc/1wn": {
+    "title": "Associate Engineer - Software Development",
+    "url": "https://go.vansh.nyc/1Wn",
+    "company": "Sinclair",
+    "first_seen": "2026-12-10"
+  },
+  "go.vansh.nyc/1wh": {
+    "title": "Analytics Engineer 1",
+    "url": "https://go.vansh.nyc/1WH",
+    "company": "Tandem Diabetes Care",
+    "first_seen": "2026-12-10"
   }
 }

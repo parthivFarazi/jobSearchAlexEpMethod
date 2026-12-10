@@ -1,58 +1,72 @@
-# Job watcher, new roles, 2026-12-09 16:51 UTC
+# Job watcher, new roles, 2026-12-10 06:54 UTC
 
-## TD Bank
-- [Associate Software Engineer](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526649) (Toronto, ON, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Composio
+- [Growth Engineer](https://jobs.ashbyhq.com/composio/3c7358ea-ec67-4493-9f92-78c8d57ed9cc) (sf). published 2026-12-10 (Ashby original date, not freshness). 
 
-## Integrity
-- [Data Analyst](https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058) (Scottsdale, AZ, Gilbert, AZ, Phoenix, AZ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Oracle
+- [Application Software Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) (United States). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## AAA Club Alliance
-- [Entry Level Data Scientist](https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731) (Costa Mesa, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Tandem Diabetes Care
+- [Analytics Engineer 1](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768) (Remote in USA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Intelliguard
-- [Full-Stack Software Engineer](https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c) (Columbus, OH). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [Front-End Developer](https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb) (Columbus, OH). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## DFX5
+- [AI Engineer](https://dfx5hq.bamboohr.com/careers/68/) (Alberta, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+- [AWS Developer Entry Level](https://dfx5hq.bamboohr.com/careers/70/) (Alberta, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## ManTech
-- [Junior Data Analyst](https://mantech.avature.net/en_US/careers/JobDetail/67459) (Sterling, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Western Alliance
+- [Software Engineer 1](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252) (Columbus, OH). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Salesforce
-- [AI Builder New Grad - Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) (SF, Chicago, IL, NYC). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [New Grad 2027: AI Builder](https://go.vansh.nyc/1VP) (San Francisco, CA, Chicago, IL, New York, NY). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
-- [AI Builder, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) (3 Locations). today (+2). OPT/sponsor language; LATE START mid-2027, check OPT cap
+## Sinclair
+- [Associate Engineer - Software Development](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) (Seattle, WA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## WPP Media
-- [Associate Data Engineer - Data Engineering](https://job-boards.greenhouse.io/wppmedia/jobs/5482994008) (London, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Tumelo
+- [Voting Data Analyst](https://tumelo.bamboohr.com/careers/38/) (Bristol, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## HireHawk
-- [Junior Backend Software Engineer](https://go.vansh.nyc/1VN) (Remote). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+## Global Lending Services
+- [New Grad 2027: Software Developer](https://go.vansh.nyc/1Wi) (Greenville, SC). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+- [Software Developer](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) (Greenville, SC). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## BlackLine
-- [Associate AI Developer - FinOps Platform](https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/FinOps-Engineer--Cost-Analytics---Platform_001579) (Pleasanton, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Caterpillar
+- [Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) (Peoria, IL, Dallas, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Astera Labs
-- [New Grad 2027: Platform Software Diagnostics Engineer](https://go.vansh.nyc/1VI) (San Jose, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+## Aiimi
+- [Consultant – Graduate Data Scientist](https://aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba) (Milton Keynes, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Ema
-- [Software Engineer - Machine Learning](https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true) (Vancouver, BC, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Elanco
+- [Graduate Engineer – AI Enablement & Platform Engineering](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1) (Indianapolis, IN). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Southern Company
-- [Data Analyst - Transmission Data Analytics](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23087) (Birmingham, AL). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Amazon
+- [Forward Deployed Engineer – Software Engineer Early Career](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) (Seattle, WA, Arlington County, Arlington, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [New Grad 2027: Forward Deployed Engineer, AWS SDE](https://go.vansh.nyc/1W9) (New York, NY). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
 
-## ByteDance
-- [Software Engineer Graduate - GPU Resource Efficiency](https://jobs.bytedance.com/en/position/7717152533458979125/detail) (San Jose, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Qualcomm
+- [Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446720702341) (Santa Clara, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## NewsBreak
-- [New Grad: Data Infrastructure Engineer](https://go.vansh.nyc/1VB) (Mountain View, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
-- [Data Infra Engineer New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) (Mountain View, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Ncino
+- [Associate Software Engineer - AWS Platform](https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009) (North Carolina). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Allocator
-- [Agentic AI Developer](https://allocator.bamboohr.com/careers/67/) (London, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Astera Early Career
+- [Serdes Failure Analysis Engineer (NCG)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4695147005) (San Jose, CA). today (+2). 
 
-## BDO Canada
-- [Data, Analytics & AI Consultant](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Consultant--Data--Analytics---AI_JR7209) (Toronto, ON, Canada). 55d (-1). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Mintive
+- [Software Engineer](https://jobs.ashbyhq.com/Mintive/eeb3d88c-445f-4b4b-8c99-8e17964fcd29) (San Mateo, CA, San Francisco, CA). published 2026-12-09 (Ashby original date, not freshness). 
 
-## America's Tire
-- [Data Engineer 1](https://discounttire.jibeapply.com/jobs/19242?icims=1) (South Bend, IN). 60d (-1). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Clera
+- [Research Engineer, Benchmarks](https://jobs.ashbyhq.com/Clera/a053fedf-95a9-4ea6-88fc-74c63a78181c) (Singapore). published 2026-12-09 (Ashby original date, not freshness). OPT/sponsor language; yoe 2+/4+; non-US
+- [Research Engineer, Synthetic Data](https://jobs.ashbyhq.com/Clera/0061d5a7-d8b8-464f-999d-3b34f8e71810) (Singapore). published 2026-12-09 (Ashby original date, not freshness). OPT/sponsor language; yoe 2+; non-US
 
-Filter drops this run. no-domain-match=5459, excluded:senior=976, excluded:staff=561, no-entry-signal(big-board)=500, excluded:manager=480, excluded-company=431, excluded:architect=245, tracker-category:Hardware=245, excluded:intern=217, too-senior-yoe:3+=217, excluded:sr=205, too-senior-yoe:5+=194, degree-no-bachelors=188, excluded:lead=136
+## Cerebras
+- [Power Validation Engineer New Grad](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) (Sunnyvale, CA). published 2026-12-09 (Ashby original date, not freshness). entry-level title
+
+## NVIDIA
+- [Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) (US, CA, Santa Clara). 1d (+2). no body, screen manually
+- [Optical Package Test Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) (US, CA, Santa Clara). 9d (0). no body, screen manually
+- [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) (2 Locations). 9d (0). no body, screen manually
+
+## Parasail
+- [Software Engineer New Grad - Forward Deploy](https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true) (San Mateo, CA). 68d (-1). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Amentum
+- [Entry Level Software Engineer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259) (Fredericksburg, VA, Dahlgren, VA). 156d (-2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5461, excluded:senior=967, excluded:staff=559, no-entry-signal(big-board)=502, excluded:manager=478, excluded-company=421, tracker-category:Hardware=247, excluded:architect=246, excluded:intern=218, too-senior-yoe:3+=217, excluded:sr=204, too-senior-yoe:5+=190, degree-no-bachelors=186, excluded:lead=134
