@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-10",
     "baseline_done": true,
-    "last_run": "2026-12-11T00:15Z"
+    "last_run": "2026-12-11T15:22Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -20345,6 +20345,102 @@
     "title": "Software Developer",
     "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505",
     "company": "Parsons",
+    "first_seen": "2026-12-11"
+  },
+  "gh:8476229": {
+    "title": "Associate Strategic Account Development Executive - Platform Innovation",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476229",
+    "company": "DoorDash",
+    "first_seen": "2026-12-11"
+  },
+  "ashby:edcbc71f-ca9b-422b-93aa-4801bf1ac22f": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/Mintive/edcbc71f-ca9b-422b-93aa-4801bf1ac22f",
+    "company": "Mintive",
+    "first_seen": "2026-12-11"
+  },
+  "ashby:6186933a-249f-4700-a690-ebc621a24baf": {
+    "title": "Software Engineer, Product (New Grad)",
+    "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+    "company": "Netic",
+    "first_seen": "2026-12-11"
+  },
+  "ashby:6cf904cf-6859-447d-a6c8-69cdc22ed717": {
+    "title": "Forward Deployed Engineer (New Grad)",
+    "url": "https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717",
+    "company": "Netic",
+    "first_seen": "2026-12-11"
+  },
+  "gh:4452547009": {
+    "title": "Oracle Analytics FDI Developer",
+    "url": "https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009",
+    "company": "i360technologies",
+    "first_seen": "2026-12-11"
+  },
+  "jobs.apple.com/en-us/details/200698930": {
+    "title": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software",
+    "url": "https://jobs.apple.com/en-us/details/200698930",
+    "company": "Apple",
+    "first_seen": "2026-12-11"
+  },
+  "wd:r2298-1": {
+    "title": "Entry-Level Systems Engineer/Analyst",
+    "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1",
+    "company": "Torch Technologies",
+    "first_seen": "2026-12-11"
+  },
+  "cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site": {
+    "title": "AI Graduate",
+    "url": "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor",
+    "company": "CameraMatics",
+    "first_seen": "2026-12-11"
+  },
+  "bnsf.jobs2web.com/job/remote-product,-platform-&-enterprise-full-stack-software-engineer-iii-(remote-us)-us-76131/1413334400": {
+    "title": "Product – Platform & Enterprise Full Stack Software Engineer",
+    "url": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors",
+    "company": "BNSF Railway",
+    "first_seen": "2026-12-11"
+  },
+  "gh:6271322004": {
+    "title": "Associate GenAI Engineer",
+    "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271322004",
+    "company": "Dataiku",
+    "first_seen": "2026-12-11"
+  },
+  "workable:a9705adc16": {
+    "title": "Data Surveyor",
+    "url": "https://apply.workable.com/intetics-2/j/A9705ADC16/apply",
+    "company": "Intetics",
+    "first_seen": "2026-12-11"
+  },
+  "workable:c438fafdba": {
+    "title": "Field Data Researcher",
+    "url": "https://apply.workable.com/intetics-2/j/C438FAFDBA/apply",
+    "company": "Intetics",
+    "first_seen": "2026-12-11"
+  },
+  "go.vansh.nyc/1xf": {
+    "title": "New Grad 2027: Forward Deployed Engineer",
+    "url": "https://go.vansh.nyc/1XF",
+    "company": "Cybernetic Labs",
+    "first_seen": "2026-12-11"
+  },
+  "go.vansh.nyc/1xg": {
+    "title": "New Grad: Software Engineer, Product",
+    "url": "https://go.vansh.nyc/1XG",
+    "company": "Cybernetic Labs",
+    "first_seen": "2026-12-11"
+  },
+  "go.vansh.nyc/1xk": {
+    "title": "Software Engineer I, Game UI and Backend Development",
+    "url": "https://go.vansh.nyc/1XK",
+    "company": "Aurex",
+    "first_seen": "2026-12-11"
+  },
+  "go.vansh.nyc/1xn": {
+    "title": "HPC/Linux DevOps Engineer",
+    "url": "https://go.vansh.nyc/1XN",
+    "company": "NXP Semiconductors",
     "first_seen": "2026-12-11"
   }
 }

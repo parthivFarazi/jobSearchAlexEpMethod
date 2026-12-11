@@ -1,63 +1,45 @@
-# Job watcher, new roles, 2026-12-11 00:15 UTC
-
-## Intuit
-- [Full-Stack Software Developer 1](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688) (Toronto, ON, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
-
-## Liberty University
-- [Software Developer 1](https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531) (Remote in USA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Internet Brands
-- [Associate AI Software Engineer](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) (El Segundo, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Amentum
-- [Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) (Huntsville, AL). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Mayo Clinic
-- [Associate AI/ML Engineer](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) (Rochester, MN). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Topline Pro
-- [Software Engineer - Associate](https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true) (Boston, MA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Accenture
-- [Application Developer Springboot Java](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) (Reston, VA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Broadview Federal Credit Union
-- [AI Context Engineer](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) (Albany, NY). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Entrust
-- [Software Developer 1](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) (Shakopee, MN). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Charta Health
-- [Software Engineer](https://jobs.ashbyhq.com/chartahealth/2b4de7d2-69f9-43ce-98f0-72faef377d0d) (San Francisco, New York City). published 2026-12-10 (Ashby original date, not freshness). yoe 0+/10+
-
-## neurohire.ai
-- [AI Application Developer (Master's)](https://go.vansh.nyc/1X7) (Toronto, Canada). today (+2). no body, screen manually; non-US; via vanshb03 New-Grad tracker
-
-## Amazon
-- [New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation](https://go.vansh.nyc/1X2) (North Reading, MA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
-
-## Clera
-- [Founding Engineer, Inference](https://jobs.ashbyhq.com/Clera/92e64f73-6788-48dc-acad-6eabf4f4744e) (remote). published 2026-12-10 (Ashby original date, not freshness). OPT/sponsor language
+# Job watcher, new roles, 2026-12-11 15:22 UTC
 
 ## Mintive
-- [Software Engineer](https://jobs.ashbyhq.com/Mintive/a63b8eb2-4899-464e-ace1-f901c9306065) (San Mateo, CA, San Francisco, CA). published 2026-12-10 (Ashby original date, not freshness). 
+- [Software Engineer](https://jobs.ashbyhq.com/Mintive/edcbc71f-ca9b-422b-93aa-4801bf1ac22f) (San Mateo, CA, San Francisco, CA). published 2026-12-11 (Ashby original date, not freshness). 
 
-## Visionist
-- [Applied AI Engineer](https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false) (Columbia, MD). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## DoorDash
+- [Associate Strategic Account Development Executive - Platform Innovation](https://job-boards.greenhouse.io/doordashusa/jobs/8476229) (Chicago, IL; New York City, NY; San Diego, CA; Los Angeles, CA; San Francisco, CA; Sacramento, CA). today (+2). entry-level title; yoe 1+/3+
 
-## Kaluza
-- [Software Engineer 1-2 - C2 Pipeline](https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true) (Bristol, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Intetics
+- [Data Surveyor](https://apply.workable.com/intetics-2/j/A9705ADC16/apply) (Detroit, MI). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [Field Data Researcher](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply) (Detroit, MI). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Deloitte
-- [New Grad 2027: Tech & Transformation, Engineering](https://go.vansh.nyc/1WT) (M5H, Canada). today (+2). entry-level title; no body, screen manually; non-US; via vanshb03 New-Grad tracker
+## Dataiku
+- [Associate GenAI Engineer](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) (London, UK, Paris, France). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Redly Games
-- [Unreal Gameplay Developer - Mobile Game](https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true) (Remote in UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## BNSF Railway
+- [Product – Platform & Enterprise Full Stack Software Engineer](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## AgentDynamics
-- [Forward Deployed Software Engineer – Early Career](https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true) (SF). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## NXP Semiconductors
+- [HPC/Linux DevOps Engineer](https://go.vansh.nyc/1XN) (Austin, TX). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-## MUFG
-- [Business Data Analyst](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/Business-Data-Analyst_10079330-WD-1) (Jersey City, NJ). 71d (-1). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## CameraMatics
+- [AI Graduate](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor) (Austin, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-Filter drops this run. no-domain-match=5455, excluded:senior=948, excluded:staff=561, no-entry-signal(big-board)=502, excluded:manager=476, excluded-company=421, excluded:architect=253, tracker-category:Hardware=248, too-senior-yoe:3+=216, excluded:intern=215, excluded:sr=201, too-senior-yoe:5+=190, degree-no-bachelors=186, excluded:lead=137
+## Aurex
+- [Software Engineer I, Game UI and Backend Development](https://go.vansh.nyc/1XK) (Huntsville, AL). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+
+## Cybernetic Labs
+- [New Grad 2027: Forward Deployed Engineer](https://go.vansh.nyc/1XF) (San Francisco, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+- [New Grad: Software Engineer, Product](https://go.vansh.nyc/1XG) (San Francisco, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+
+## Netic
+- [Forward Deployed Engineer (New Grad)](https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717) (San Francisco). published 2026-12-11 (Ashby original date, not freshness). entry-level title; LATE START mid-2027, check OPT cap
+- [Software Engineer, Product (New Grad)](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) (San Francisco). published 2026-12-11 (Ashby original date, not freshness). entry-level title; LATE START mid-2027, check OPT cap
+
+## Apple
+- [AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software](https://jobs.apple.com/en-us/details/200698930) (Sunnyvale, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Torch Technologies
+- [Entry-Level Systems Engineer/Analyst](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1) (Huntsville, AL). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## i360technologies
+- [Oracle Analytics FDI Developer](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009) (Washington, DC). 43d (-1). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5471, excluded:senior=948, excluded:staff=551, no-entry-signal(big-board)=503, excluded:manager=474, excluded-company=413, excluded:architect=258, tracker-category:Hardware=248, too-senior-yoe:3+=219, excluded:intern=216, excluded:sr=194, too-senior-yoe:5+=190, degree-no-bachelors=184, excluded:lead=137
