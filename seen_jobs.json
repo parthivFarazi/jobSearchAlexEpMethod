@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-10",
     "baseline_done": true,
-    "last_run": "2026-12-11T15:22Z"
+    "last_run": "2026-12-12T08:14Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -20442,5 +20442,209 @@
     "url": "https://go.vansh.nyc/1XN",
     "company": "NXP Semiconductors",
     "first_seen": "2026-12-11"
+  },
+  "wd:jr356580": {
+    "title": "Software Engineering AMTS",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+    "company": "Salesforce",
+    "first_seen": "2026-12-12"
+  },
+  "wd:jr365307-1": {
+    "title": "Research Scientist - Salesforce AI Research",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1",
+    "company": "Salesforce",
+    "first_seen": "2026-12-12"
+  },
+  "ashby:48aba789-5837-48e1-a0f5-b64796ce231b": {
+    "title": "Research Engineer, Privacy and Anonymization",
+    "url": "https://jobs.ashbyhq.com/Clera/48aba789-5837-48e1-a0f5-b64796ce231b",
+    "company": "Clera",
+    "first_seen": "2026-12-12"
+  },
+  "ashby:26d11278-e165-4525-b47b-1582f0856816": {
+    "title": "Software Engineer, Video Pipeline",
+    "url": "https://jobs.ashbyhq.com/Clera/26d11278-e165-4525-b47b-1582f0856816",
+    "company": "Clera",
+    "first_seen": "2026-12-12"
+  },
+  "wd:r004509": {
+    "title": "AI Software Developer 1",
+    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
+    "company": "Entrust",
+    "first_seen": "2026-12-12"
+  },
+  "wd:r13289": {
+    "title": "Data Solutions Analyst 1",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Solutions-Analyst-I_R13289",
+    "company": "Faith Technologies",
+    "first_seen": "2026-12-12"
+  },
+  "zotecpartners.applytojob.com/apply/yj3d5ilesm/software-engineer-i": {
+    "title": "Software Engineer 1",
+    "url": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I",
+    "company": "Zotec Partners",
+    "first_seen": "2026-12-12"
+  },
+  "workable:9cd3f3714e": {
+    "title": "Java Software Engineer",
+    "url": "https://apply.workable.com/nology/j/9CD3F3714E/apply",
+    "company": "_nology",
+    "first_seen": "2026-12-12"
+  },
+  "gh:4816589008": {
+    "title": "Associate Data Analyst",
+    "url": "https://job-boards.greenhouse.io/itslogisticsllc/jobs/4816589008",
+    "company": "ITS Logistics",
+    "first_seen": "2026-12-12"
+  },
+  "wd:jr8286-1": {
+    "title": "AI Scientific Computing Engineer",
+    "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1",
+    "company": "St. Jude Children's Research Hospital",
+    "first_seen": "2026-12-12"
+  },
+  "gh:8980549002": {
+    "title": "AI Researcher New Grad",
+    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+    "company": "Atoms",
+    "first_seen": "2026-12-12"
+  },
+  "wd:jr119988": {
+    "title": "Data Scientist 1",
+    "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988",
+    "company": "Duly Health and Care",
+    "first_seen": "2026-12-12"
+  },
+  "wd:jr119990": {
+    "title": "Data Engineer 1",
+    "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990",
+    "company": "Duly Health and Care",
+    "first_seen": "2026-12-12"
+  },
+  "tesla.com/careers/search/job/292493": {
+    "title": "Data Analyst - Production Control - Powerwall",
+    "url": "https://www.tesla.com/careers/search/job/292493",
+    "company": "Tesla",
+    "first_seen": "2026-12-12"
+  },
+  "wd:jr36052": {
+    "title": "Software Engineer",
+    "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052",
+    "company": "University of Chicago",
+    "first_seen": "2026-12-12"
+  },
+  "gh:5509035008": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-12"
+  },
+  "gh:5509058008": {
+    "title": "Entry Level Software Engineer - University of Dayton",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-12"
+  },
+  "gh:5509001008": {
+    "title": "Entry Level Software Engineer - NC State Spring 2027",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-12"
+  },
+  "gh:5508984008": {
+    "title": "Entry Level Software Engineer - Mines Spring 2027",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-12"
+  },
+  "sparkthejourney.bamboohr.com/careers/76": {
+    "title": "Data Assistant - Youth Programs",
+    "url": "https://sparkthejourney.bamboohr.com/careers/76/",
+    "company": "Spark the Journey",
+    "first_seen": "2026-12-12"
+  },
+  "wd:jr10017126": {
+    "title": "Data Engineer",
+    "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126",
+    "company": "University of Wisconsin-Madison",
+    "first_seen": "2026-12-12"
+  },
+  "wd:r3002155-1": {
+    "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+    "company": "Trinzic",
+    "first_seen": "2026-12-12"
+  },
+  "gh:8958980002": {
+    "title": "Software Engineer 1 – Android",
+    "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
+    "company": "Alarm.com",
+    "first_seen": "2026-12-12"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/352948": {
+    "title": "Software Engineer - Core Infrastructure",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948",
+    "company": "Oracle",
+    "first_seen": "2026-12-12"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/352971": {
+    "title": "Software Engineer - Core Infrastructure Engineer",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971",
+    "company": "Oracle",
+    "first_seen": "2026-12-12"
+  },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/los-angeles-california/software-engineer--augmented-reality--level-3_r0047766-1": {
+    "title": "Software Engineer 3 - Augmented Reality",
+    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1",
+    "company": "Snap",
+    "first_seen": "2026-12-12"
+  },
+  "go.vansh.nyc/1yu": {
+    "title": "New Grad: AI Researcher",
+    "url": "https://go.vansh.nyc/1Yu",
+    "company": "Atoms",
+    "first_seen": "2026-12-12"
+  },
+  "go.vansh.nyc/1yw": {
+    "title": "Physical Design Engineer (Master's)",
+    "url": "https://go.vansh.nyc/1Yw",
+    "company": "Intel",
+    "first_seen": "2026-12-12"
+  },
+  "careers.publicisgroupe.com/jobs/194501": {
+    "title": "Martech & Data Intelligence Coordinator",
+    "url": "https://careers.publicisgroupe.com/jobs/194501?icims=1&lang=en-us",
+    "company": "Publicis Groupe",
+    "first_seen": "2026-12-12"
+  },
+  "gh:5509055008": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-12"
+  },
+  "gh:5509047008": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-12"
+  },
+  "gh:8980548002": {
+    "title": "AI Researcher New Grad",
+    "url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
+    "company": "Atoms",
+    "first_seen": "2026-12-12"
+  },
+  "publicisgroupe.jibeapply.com/jobs/194501": {
+    "title": "Martech & Data Intelligence Coordinator",
+    "url": "https://publicisgroupe.jibeapply.com/jobs/194501?icims=1&lang=en-us",
+    "company": "Publicis Groupe",
+    "first_seen": "2026-12-12"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557098591": {
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+    "company": "Microsoft",
+    "first_seen": "2026-12-12"
   }
 }
