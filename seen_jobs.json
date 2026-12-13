@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-10",
     "baseline_done": true,
-    "last_run": "2026-12-12T08:14Z"
+    "last_run": "2026-12-13T00:13Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -20646,5 +20646,23 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
     "company": "Microsoft",
     "first_seen": "2026-12-12"
+  },
+  "ashby:650b80d1-4542-4620-b0d7-28e0f62f40c6": {
+    "title": "Talent AI Operator",
+    "url": "https://jobs.ashbyhq.com/Clera/650b80d1-4542-4620-b0d7-28e0f62f40c6",
+    "company": "Clera",
+    "first_seen": "2026-12-13"
+  },
+  "ashby:654125b1-dd79-48c4-b3c8-0de7a6a69d05": {
+    "title": "Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/654125b1-dd79-48c4-b3c8-0de7a6a69d05",
+    "company": "Clera",
+    "first_seen": "2026-12-13"
+  },
+  "gh:6174210004": {
+    "title": "Associate Software Engineer",
+    "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004",
+    "company": "Garner Health",
+    "first_seen": "2026-12-13"
   }
 }
