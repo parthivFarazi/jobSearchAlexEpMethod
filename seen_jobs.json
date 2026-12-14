@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-13T13:33Z"
+    "last_run": "2026-12-14T05:06Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -20664,5 +20664,29 @@
     "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004",
     "company": "Garner Health",
     "first_seen": "2026-12-13"
+  },
+  "ashby:cfc4d0a6-7f51-4a5e-a20e-70ba1e581539": {
+    "title": "Founding Engineer, AI Platform",
+    "url": "https://jobs.ashbyhq.com/Clera/cfc4d0a6-7f51-4a5e-a20e-70ba1e581539",
+    "company": "Clera",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:648755cc-7d70-4e74-ab3d-643adb0c2aa8": {
+    "title": "Automation Engineer, Dealership Integrations",
+    "url": "https://jobs.ashbyhq.com/Clera/648755cc-7d70-4e74-ab3d-643adb0c2aa8",
+    "company": "Clera",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:7f823766-f874-4406-b2a4-86bb79d34bf6": {
+    "title": "Engineer 1 - Perception",
+    "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+    "company": "Persona AI",
+    "first_seen": "2026-12-14"
+  },
+  "go.vansh.nyc/1zm": {
+    "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
+    "url": "https://go.vansh.nyc/1Zm",
+    "company": "Deloitte",
+    "first_seen": "2026-12-14"
   }
 }
