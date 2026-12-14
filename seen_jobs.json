@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-14T05:06Z"
+    "last_run": "2026-12-14T22:44Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -20687,6 +20687,204 @@
     "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
     "url": "https://go.vansh.nyc/1Zm",
     "company": "Deloitte",
+    "first_seen": "2026-12-14"
+  },
+  "gh:8410762002": {
+    "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
+    "company": "Databricks",
+    "first_seen": "2026-12-14"
+  },
+  "gh:8980152002": {
+    "title": "Forward Deployed Engineer- Montreal, CA",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
+    "company": "Databricks",
+    "first_seen": "2026-12-14"
+  },
+  "gh:8980150002": {
+    "title": "Forward Deployed Engineer- Toronto, CA",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
+    "company": "Databricks",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:bf18af86-1742-4c1a-93f8-4edbf3b15bd7": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+    "company": "Charta Health",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:3ae58e77-49f7-4aef-b703-2bb5bda27b04": {
+    "title": "Software Engineer – Data Intelligence (Sunnyvale, CA)",
+    "url": "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04",
+    "company": "Applied",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:42f140f6-8eab-49f4-bdb1-5091c1d6f4e2": {
+    "title": "Security Engineer II",
+    "url": "https://jobs.ashbyhq.com/amplitude/42f140f6-8eab-49f4-bdb1-5091c1d6f4e2",
+    "company": "Amplitude",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:10e009bb-1c27-4e01-8221-a706fc065e58": {
+    "title": "Software Engineer II, Session Replay - Product Engineering",
+    "url": "https://jobs.ashbyhq.com/amplitude/10e009bb-1c27-4e01-8221-a706fc065e58",
+    "company": "Amplitude",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:6188144e-15cc-4044-aba8-6f5e9e33291f": {
+    "title": "Software Engineer I, Session Replay - Infrastructure",
+    "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f",
+    "company": "Amplitude",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:7b701a7d-c084-4688-9952-ae69981ab9bc": {
+    "title": "Software Engineer I, Session Replay - Product Engineering",
+    "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc",
+    "company": "Amplitude",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:ed478508-c732-4324-913a-647135cdad35": {
+    "title": "AI Researcher / Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/ed478508-c732-4324-913a-647135cdad35",
+    "company": "Clera",
+    "first_seen": "2026-12-14"
+  },
+  "apply.workable.com/j/7dd0b65088": {
+    "title": "AI-Forward Video Editor",
+    "url": "https://apply.workable.com/j/7DD0B65088",
+    "company": "Texas Sports Academy",
+    "first_seen": "2026-12-14"
+  },
+  "ashby:294e2602-725c-4d84-a7a0-a1fc602acec8": {
+    "title": "Product Engineer",
+    "url": "https://jobs.ashbyhq.com/Lance/294e2602-725c-4d84-a7a0-a1fc602acec8/application?embed=true",
+    "company": "Lance",
+    "first_seen": "2026-12-14"
+  },
+  "workable:06ce642bf0": {
+    "title": "Software Engineer - AI Expert",
+    "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
+    "company": "Weekday AI",
+    "first_seen": "2026-12-14"
+  },
+  "lever:28868c70-2d24-4446-9d9f-fa89f0649b02": {
+    "title": "Software Engineer - Query Engine",
+    "url": "https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply",
+    "company": "zaimler",
+    "first_seen": "2026-12-14"
+  },
+  "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/86124": {
+    "title": "AI Engineer",
+    "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124",
+    "company": "eClerx",
+    "first_seen": "2026-12-14"
+  },
+  "wd:r5160": {
+    "title": "AI Solutions Developer Trainee",
+    "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/London-United-Kingdom/AI-Solutions-Developer-Trainee_R5160",
+    "company": "Sompo International Holdings",
+    "first_seen": "2026-12-14"
+  },
+  "wd:req-003976": {
+    "title": "Associate Engineer",
+    "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003976",
+    "company": "AssetMark",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.smartrecruiters.com/netcompany1/744000166953494": {
+    "title": "Software Developer - .NET",
+    "url": "https://jobs.smartrecruiters.com/Netcompany1/744000166953494",
+    "company": "Netcompany",
+    "first_seen": "2026-12-14"
+  },
+  "gh:8955474002": {
+    "title": "Associate Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+    "company": "GitLab",
+    "first_seen": "2026-12-14"
+  },
+  "wd:r-083858": {
+    "title": "Software Engineer 1",
+    "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858",
+    "company": "Rocket Companies",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.dayforcehcm.com/en-us/asrcfh/candidateportal/jobs/30399": {
+    "title": "Associate Software Engineer",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399",
+    "company": "ASRC Federal",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.dayforcehcm.com/en-us/hcmportal/candidateportal/jobs/3088": {
+    "title": "Associate Business Data Analyst",
+    "url": "https://jobs.dayforcehcm.com/en-US/hcmportal/CANDIDATEPORTAL/jobs/3088",
+    "company": "Security Benefit",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.dayforcehcm.com/en-us/asrcfh/candidateportal/jobs/32234": {
+    "title": "Full Stack Developer",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32234",
+    "company": "ASRC Federal",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.dayforcehcm.com/en-us/njr/candidateportal/jobs/8703": {
+    "title": "Associate Business Application Developer",
+    "url": "https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703",
+    "company": "New Jersey Resources",
+    "first_seen": "2026-12-14"
+  },
+  "netjets.jobs.hr.cloud.sap/us/job/columbus-software-engineer,-associate-(njus)-oh-43219/1438403200": {
+    "title": "Software Engineer - Associate - Njus",
+    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors",
+    "company": "NetJets",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.dayforcehcm.com/en-us/eclipse/candidateportal/jobs/4345": {
+    "title": "Junior Omniverse Developer",
+    "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4345",
+    "company": "Eclipse Automation",
+    "first_seen": "2026-12-14"
+  },
+  "netjets.jobs.hr.cloud.sap/us/job/columbus-software-engineer,-associate-(njus)-oh-43219/1452541200": {
+    "title": "Software Engineer",
+    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors",
+    "company": "NetJets",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.scotiabank.com/job/scarborough-developer-on-m1l4s2/606157917": {
+    "title": "Developer",
+    "url": "https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors",
+    "company": "Scotiabank",
+    "first_seen": "2026-12-14"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4491069": {
+    "title": "Software Engineer Entry Level",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491069",
+    "company": "Gravitate",
+    "first_seen": "2026-12-14"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4697285": {
+    "title": "Junior AI Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285",
+    "company": "TOGA Technology",
+    "first_seen": "2026-12-14"
+  },
+  "go.vansh.nyc/1zd": {
+    "title": "Site Reliability Engineer I",
+    "url": "https://go.vansh.nyc/1ZD",
+    "company": "Forgerock",
+    "first_seen": "2026-12-14"
+  },
+  "go.vansh.nyc/206": {
+    "title": "C++ Software Engineer",
+    "url": "https://go.vansh.nyc/206",
+    "company": "Wolverine Trading",
+    "first_seen": "2026-12-14"
+  },
+  "jobs.dayforcehcm.com/en-us/asrcfh/candidateportal/jobs/31191": {
+    "title": "Associate Software Engineer",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31191",
+    "company": "ASRC Federal",
     "first_seen": "2026-12-14"
   }
 }
