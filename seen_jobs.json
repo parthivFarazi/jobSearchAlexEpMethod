@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-16T08:04Z"
+    "last_run": "2026-12-16T18:58Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21407,6 +21407,132 @@
     "title": "Junior AI-Native Software Engineer",
     "url": "https://go.vansh.nyc/22s",
     "company": "Capgemini",
+    "first_seen": "2026-12-16"
+  },
+  "gh:8494049": {
+    "title": "Corporate Infrastructure Engineer lll",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494049",
+    "company": "DoorDash",
+    "first_seen": "2026-12-16"
+  },
+  "gh:5486727008": {
+    "title": "Applied Data Scientist ",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/5486727008",
+    "company": "Cresta",
+    "first_seen": "2026-12-16"
+  },
+  "gh:5389409008": {
+    "title": "Customer Engineer, APAC",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/5389409008",
+    "company": "Cresta",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:3a56f68f-3816-4d39-821e-a3c1c11139ec": {
+    "title": "Forward Deployed Research Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/3a56f68f-3816-4d39-821e-a3c1c11139ec",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:927bbf18-fe12-4cca-8ee2-3dfaa500a4a3": {
+    "title": "Research Engineer, Synthetic Data",
+    "url": "https://jobs.ashbyhq.com/Clera/927bbf18-fe12-4cca-8ee2-3dfaa500a4a3",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:bcb5badc-a155-4168-9fd4-030d6950b8a9": {
+    "title": "Founding Growth",
+    "url": "https://jobs.ashbyhq.com/Clera/bcb5badc-a155-4168-9fd4-030d6950b8a9",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:08024ed8-a6e4-4f71-922e-4164627f06ae": {
+    "title": "Founding Engineer, Data",
+    "url": "https://jobs.ashbyhq.com/Clera/08024ed8-a6e4-4f71-922e-4164627f06ae",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:ae51b342-88ea-406f-8f76-6cc82e58c289": {
+    "title": "Research Engineer, Benchmarks",
+    "url": "https://jobs.ashbyhq.com/Clera/ae51b342-88ea-406f-8f76-6cc82e58c289",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:410b383c-4dad-41f0-9c86-ecd33542a720": {
+    "title": "US Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/410b383c-4dad-41f0-9c86-ecd33542a720",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "lever:a42d4571-7965-48d0-ac68-1f23adcaf738": {
+    "title": "Associate, CAAS | Back Office Solutions",
+    "url": "https://jobs.lever.co/Aprio/a42d4571-7965-48d0-ac68-1f23adcaf738",
+    "company": "Aprio",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r69271": {
+    "title": "Software Engineer - Java / Python",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer---Java---Python_R69271",
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-16"
+  },
+  "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/5093": {
+    "title": "Data Scientist",
+    "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5093",
+    "company": "Verisk",
+    "first_seen": "2026-12-16"
+  },
+  "recruiting.ultipro.com/pek1000pekin/jobboard/f50c3047-3e5f-4b04-8da7-b988adac0b54/opportunitydetail": {
+    "title": "Data Engineer 1",
+    "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
+    "company": "Pekin Insurance",
+    "first_seen": "2026-12-16"
+  },
+  "lever:b9b1b466-3df3-4ed8-9c6c-9fd894ce2369": {
+    "title": "AI Data Quality Rater",
+    "url": "https://jobs.lever.co/rws/b9b1b466-3df3-4ed8-9c6c-9fd894ce2369/apply",
+    "company": "RWS",
+    "first_seen": "2026-12-16"
+  },
+  "edel.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2001/job/23620": {
+    "title": "Software Engineer",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620",
+    "company": "Fortinet",
+    "first_seen": "2026-12-16"
+  },
+  "profiletree.bamboohr.com/careers/92": {
+    "title": "Entry Level Web Developer (WordPress) - WordPress",
+    "url": "https://profiletree.bamboohr.com/careers/92/",
+    "company": "ProfileTree",
+    "first_seen": "2026-12-16"
+  },
+  "gh:4008786201": {
+    "title": "Graduate Data Engineer",
+    "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008786201",
+    "company": "Quantium",
+    "first_seen": "2026-12-16"
+  },
+  "gh:4008785201": {
+    "title": "Graduate Data & AI Analyst",
+    "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008785201",
+    "company": "Quantium",
+    "first_seen": "2026-12-16"
+  },
+  "gh:4010049201": {
+    "title": "Software Engineer New Grad",
+    "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4010049201",
+    "company": "Quantium",
+    "first_seen": "2026-12-16"
+  },
+  "wd:jr-0000129328": {
+    "title": "Customer and Digital Data Science New Grad",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328",
+    "company": "Barclays",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r-100886": {
+    "title": "Data Analyst",
+    "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886",
+    "company": "Analytical Mechanics Associates",
     "first_seen": "2026-12-16"
   }
 }
