@@ -1,88 +1,66 @@
-# Job watcher, new roles, 2026-12-15 16:50 UTC
+# Job watcher, new roles, 2026-12-16 08:04 UTC
 
-## MiniMed
-- [Software Engineer 1 - Mobile Apps](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) (San Diego, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## SEACORP
+- [Software Engineer - Data Platforms](https://go.vansh.nyc/22q) (Manassas, VA). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-## Actfore
-- [Junior Data Scientist](https://actfore.bamboohr.com/careers/58/) (Reston, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Boise Cascade
+- [Infrastructure Engineer I](https://go.vansh.nyc/22r) (Boise, ID). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
 
-## RFA Engineering
-- [Systems Engineer](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc) (Dubuque, IA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## NVIDIA
+- [Systems Software Engineer (Master's)](https://go.vansh.nyc/22f) (Hillsboro, OR). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-## Zaimler
-- [Infrastructure Software Engineer, Cloud Deployments](https://go.vansh.nyc/21g) (San Mateo, CA). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+## Barclays
+- [Customer and Digital Data Science Graduate Programme](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330) (London, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Vermeer
-- [IT Software Engineer](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Roblox
+- [Machine Learning Engineer](https://go.vansh.nyc/21K) (San Mateo, CA). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+- [Software Engineer, Rendering](https://go.vansh.nyc/21L) (Vancouver, Canada). today (+2). no body, screen manually; non-US; via vanshb03 New-Grad tracker
+- [Software Engineer](https://go.vansh.nyc/21M) (San Mateo, CA). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+- [Machine Learning Engineer – Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) (San Mateo, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [Software Engineer – Early Career - Rendering](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) (Vancouver, BC, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+- [Frontend Software Engineer – Early Career](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) (San Mateo, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Radical Health
-- [Software Engineer](https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?embed=true) (SF). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Impiricus
+- [Software Engineer](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) (Remote in USA, NYC, Atlanta, GA | Remote, New York, NY, Atlanta, GA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Triple Point
-- [Junior Developer](https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101) (London, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Innodata
+- [Generative AI Associate Japanese Speaking](https://job-boards.greenhouse.io/innodatainc/jobs/4554946009) (Remote in Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Accredited Insurance
-- [Associate Data Engineer](https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq) (London, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Beth Israel Lahey Health
+- [Data Coordinator](https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1) (United States). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Avanade
-- [Data Engineer New Grad](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289) (Toronto, ON, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## ManTech
+- [Associate Software Engineer](https://mantech.avature.net/en_US/careers/JobDetail/67589) (Fort Meade, MD). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Oracle
+- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976) (Nashville, TN). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Haskell
+- [Construction Technology Specialist - AI Researcher](https://haskell.jibeapply.com/jobs/8832?icims=1&lang=en-us) (Jacksonville, FL). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
 ## Accenture
-- [Software Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006) (Hanover, MD). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [AI Native Engineer - Technology](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) (Boston, MA, Seattle, WA, Houston, TX, SF, Austin, TX, Detroit, MI, LA, Morristown, NJ, Dallas, TX, Philadelphia, PA, Chicago, IL, Charlotte, NC, Arlington County, Arlington, VA, Minneapolis, MN, Atlanta, GA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Akamai Technologies
-- [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) (United States). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Entain
+- [Data Analyst](https://jobs.smartrecruiters.com/Entain/744000167266649) (London, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Hewlett Packard Enterprise
-- [Software Engineer - Block Storage UK](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994) (Bristol, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Nordson
+- [Software Engineer 1](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) (Carlsbad, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Celestica
-- [New Grad 2027: Engineer, Program/Project Mgmt](https://go.vansh.nyc/20X) (San Jose, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
-- [New Grad 2027: Software Engineer](https://go.vansh.nyc/20Y) (Austin, TX). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
-- [Software Engineer Graduate Development Program - Software](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) (Austin, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Newell Brands
+- [AI Solutions Analyst](https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors) (Atlanta, GA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## HSBC
-- [Data Graduate](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Data-Graduate-S1-4NB/1379804357/?ats=successfactors) (Sheffield, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## KLA
+- [Full Stack Software Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) (Ann Arbor, MI). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Super Micro Computer
-- [Software Engineer - Switch Design](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) (San Jose, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [Software Engineer](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) (San Jose, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Future Technologies
+- [Junior Engineer/Analyst](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US) (King George, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## LabCorp
-- [Associate Data Scientist](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) (Remote in USA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Clera
+- [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981) (San Francisco). published 2026-12-15 (Ashby original date, not freshness). OPT/sponsor language; yoe 2+
+- [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/7940ce2b-5a57-449a-b563-c2d31a82a4cb) (San Francisco). published 2026-12-15 (Ashby original date, not freshness). yoe 2+/8+
 
-## Capgemini
-- [Junior AI-Native Software Engineer](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) (NYC, Atlanta, GA | New York, NY, Atlanta, GA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## TriNet
+- [Software Engineer](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087) (Remote in USA, Atlanta, GA). 64d (-1). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Ryan
-- [Full Stack AI Engineer](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) (Washington, Houston, TX, Plano, TX, Atlanta, GA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## TXSE
-- [Core Exchange Developer](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) (Dallas, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Google
-- [Research Engineer - Polaris](https://www.google.com/about/careers/applications/jobs/results/93417524359504582) (Mountain View, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## SOCOTEC UK & Ireland
-- [GIS Engineer](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000166995245) (Derby, UK, Hessle, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
-
-## Amplitude
-- [Software Engineer 1, Session Replay Infrastructure](https://go.vansh.nyc/20j) (Vancouver, Canada). today (+2). entry-level title; no body, screen manually; non-US; via vanshb03 New-Grad tracker
-- [Software Engineer 1, Session Replay](https://go.vansh.nyc/20k) (Vancouver, Canada). today (+2). entry-level title; no body, screen manually; non-US; via vanshb03 New-Grad tracker
-
-## Qnity
-- [AI Productivity and Engineering Specialist](https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1) (Wilmington, DE). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Procore Technologies
-- [Software Engineer - UIAM Permissions](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205) (Austin, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Tyson Foods
-- [Data Engineer 1](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-Emma---Springdale-Arkansas/Data-Engineer-I---Onsite-_R0492784-2) (Springdale, AR). 48d (-1). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## T-Mobile
-- [Associate Engineer - Software - Mobile App Development](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1) (Frisco, TX, Bellevue, WA, Overland Park, KS). 59d (-1). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Schweitzer Engineering Laboratories
-- [Associate Software Engineer - Artificial Intelligence / Machine Learning](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421) (Moscow, ID). 161d (-2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-Filter drops this run. no-domain-match=5478, excluded:senior=934, excluded:staff=561, no-entry-signal(big-board)=503, excluded:manager=473, excluded-company=417, excluded:architect=257, tracker-category:Hardware=253, excluded:intern=214, too-senior-yoe:3+=210, too-senior-yoe:5+=192, excluded:sr=186, degree-no-bachelors=184, excluded:lead=132
+Filter drops this run. no-domain-match=5475, excluded:senior=937, excluded:staff=560, no-entry-signal(big-board)=504, excluded:manager=475, excluded-company=418, excluded:architect=255, tracker-category:Hardware=251, excluded:intern=210, too-senior-yoe:3+=208, too-senior-yoe:5+=193, degree-no-bachelors=186, excluded:sr=182, excluded:lead=136

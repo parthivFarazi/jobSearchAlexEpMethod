@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-15T16:50Z"
+    "last_run": "2026-12-16T08:04Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21150,5 +21150,263 @@
     "url": "https://go.vansh.nyc/21n",
     "company": "MiniMed",
     "first_seen": "2026-12-15"
+  },
+  "ashby:7940ce2b-5a57-449a-b563-c2d31a82a4cb": {
+    "title": "Mid-Level AI Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/7940ce2b-5a57-449a-b563-c2d31a82a4cb",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "ashby:7fd72e6e-1c0d-45f5-ba63-fb9320d34981": {
+    "title": "Platform Engineer (Kubernetes)",
+    "url": "https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981",
+    "company": "Clera",
+    "first_seen": "2026-12-16"
+  },
+  "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/3004087": {
+    "title": "Software Engineer",
+    "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087",
+    "company": "TriNet",
+    "first_seen": "2026-12-16"
+  },
+  "wd:req54101": {
+    "title": "Software Engineer 1",
+    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
+    "company": "Nordson",
+    "first_seen": "2026-12-16"
+  },
+  "wd:2644649": {
+    "title": "Full Stack Software Engineer",
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649",
+    "company": "KLA",
+    "first_seen": "2026-12-16"
+  },
+  "secure7.saashr.com/ta/6208390.careers": {
+    "title": "Junior Engineer/Analyst",
+    "url": "https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US",
+    "company": "Future Technologies",
+    "first_seen": "2026-12-16"
+  },
+  "jobs.newellbrands.com/job/atlanta-ai-talent-development-program,-analyst-geor/1458817100": {
+    "title": "AI Solutions Analyst",
+    "url": "https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors",
+    "company": "Newell Brands",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r00372691": {
+    "title": "AI Native Engineer - Technology",
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691",
+    "company": "Accenture",
+    "first_seen": "2026-12-16"
+  },
+  "jobs.smartrecruiters.com/entain/744000167266649": {
+    "title": "Data Analyst",
+    "url": "https://jobs.smartrecruiters.com/Entain/744000167266649",
+    "company": "Entain",
+    "first_seen": "2026-12-16"
+  },
+  "gh:8486186": {
+    "title": "Machine Learning Engineer – Early Career",
+    "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "gh:8435829": {
+    "title": "Software Engineer – Early Career - Rendering",
+    "url": "https://careers.roblox.com/jobs/8435829?gh_jid=8435829",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "gh:8430269": {
+    "title": "Frontend Software Engineer – Early Career",
+    "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/352976": {
+    "title": "Core Infrastructure Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976",
+    "company": "Oracle",
+    "first_seen": "2026-12-16"
+  },
+  "haskell.jibeapply.com/jobs/8832": {
+    "title": "Construction Technology Specialist - AI Researcher",
+    "url": "https://haskell.jibeapply.com/jobs/8832?icims=1&lang=en-us",
+    "company": "Haskell",
+    "first_seen": "2026-12-16"
+  },
+  "gh:5511994008": {
+    "title": "Software Engineer",
+    "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
+    "company": "Impiricus",
+    "first_seen": "2026-12-16"
+  },
+  "gh:4554946009": {
+    "title": "Generative AI Associate Japanese Speaking",
+    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4554946009",
+    "company": "Innodata",
+    "first_seen": "2026-12-16"
+  },
+  "wd:jr105088-1": {
+    "title": "Data Coordinator",
+    "url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1",
+    "company": "Beth Israel Lahey Health",
+    "first_seen": "2026-12-16"
+  },
+  "mantech.avature.net/en_us/careers/jobdetail/67589": {
+    "title": "Associate Software Engineer",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67589",
+    "company": "ManTech",
+    "first_seen": "2026-12-16"
+  },
+  "wd:jr-0000129330": {
+    "title": "Customer and Digital Data Science Graduate Programme",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330",
+    "company": "Barclays",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/21k": {
+    "title": "Machine Learning Engineer",
+    "url": "https://go.vansh.nyc/21K",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/21l": {
+    "title": "Software Engineer, Rendering",
+    "url": "https://go.vansh.nyc/21L",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/21m": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/21M",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/22f": {
+    "title": "Systems Software Engineer (Master's)",
+    "url": "https://go.vansh.nyc/22f",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/22q": {
+    "title": "Software Engineer - Data Platforms",
+    "url": "https://go.vansh.nyc/22q",
+    "company": "SEACORP",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/22r": {
+    "title": "Infrastructure Engineer I",
+    "url": "https://go.vansh.nyc/22r",
+    "company": "Boise Cascade",
+    "first_seen": "2026-12-16"
+  },
+  "gh:5511361008": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008",
+    "company": "DMC Engineering",
+    "first_seen": "2026-12-16"
+  },
+  "wd:1220196-2": {
+    "title": "Storage Systems/Software Engineer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r3002261": {
+    "title": "Junior Software Engineer",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261",
+    "company": "Trinzic",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r0177710": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710",
+    "company": "Amentum",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r0177712": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177712",
+    "company": "Amentum",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r0177714": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714",
+    "company": "Amentum",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r0177711-1": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177711-1",
+    "company": "Amentum",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r0177713": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713",
+    "company": "Amentum",
+    "first_seen": "2026-12-16"
+  },
+  "wd:r0177709": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709",
+    "company": "Amentum",
+    "first_seen": "2026-12-16"
+  },
+  "gh:8435831": {
+    "title": "Software Engineer – Early Career",
+    "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+    "company": "Roblox",
+    "first_seen": "2026-12-16"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/352974": {
+    "title": "Core Infrastructure Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974",
+    "company": "Oracle",
+    "first_seen": "2026-12-16"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/352953": {
+    "title": "Core Infrastructure Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953",
+    "company": "Oracle",
+    "first_seen": "2026-12-16"
+  },
+  "wd:1220196-1": {
+    "title": "Storage Systems/Software Engineer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-1",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-16"
+  },
+  "careers.haskell.com/jobs/8832": {
+    "title": "Construction Technology Specialist - AI Researcher",
+    "url": "https://careers.haskell.com/jobs/8832?icims=1&lang=en-us",
+    "company": "Haskell",
+    "first_seen": "2026-12-16"
+  },
+  "mantech.avature.net/en_us/careers/jobdetail/67590": {
+    "title": "Associate Software Engineer",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67590",
+    "company": "ManTech",
+    "first_seen": "2026-12-16"
+  },
+  "wd:1220196": {
+    "title": "Storage Systems/Software Engineer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/21u": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/21U",
+    "company": "Impiricus",
+    "first_seen": "2026-12-16"
+  },
+  "go.vansh.nyc/22s": {
+    "title": "Junior AI-Native Software Engineer",
+    "url": "https://go.vansh.nyc/22s",
+    "company": "Capgemini",
+    "first_seen": "2026-12-16"
   }
 }
