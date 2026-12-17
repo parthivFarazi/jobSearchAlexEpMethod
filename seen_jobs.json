@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-17T07:20Z"
+    "last_run": "2026-12-17T15:07Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21641,6 +21641,78 @@
     "title": "New Grad 2027: Applied AI Engineer",
     "url": "https://go.vansh.nyc/23u",
     "company": "iManage",
+    "first_seen": "2026-12-17"
+  },
+  "nationsbenefits.breezy.hr/p/d667fdca1c59/apply": {
+    "title": "Data Engineer 1",
+    "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply",
+    "company": "NationsBenefits",
+    "first_seen": "2026-12-17"
+  },
+  "ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae": {
+    "title": "AI Field Developer",
+    "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae",
+    "company": "WhiteMatter",
+    "first_seen": "2026-12-17"
+  },
+  "ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc": {
+    "title": "Systems Engineer 1",
+    "url": "https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc",
+    "company": "Gournay Consulting",
+    "first_seen": "2026-12-17"
+  },
+  "ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5": {
+    "title": "Junior Software Engineer - With Site Reliability Engineering Influences",
+    "url": "https://ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5",
+    "company": "Fogsphere",
+    "first_seen": "2026-12-17"
+  },
+  "careers-westernsouthern.icims.com/jobs/25098/job": {
+    "title": "Software Developer 1",
+    "url": "https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false",
+    "company": "Western & Southern Financial Group",
+    "first_seen": "2026-12-17"
+  },
+  "ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a": {
+    "title": "Software Engineer - Multiple Teams",
+    "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+    "company": "Cyngyn",
+    "first_seen": "2026-12-17"
+  },
+  "ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed": {
+    "title": "Software Engineer",
+    "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed",
+    "company": "Steelhead Technologies",
+    "first_seen": "2026-12-17"
+  },
+  "nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9": {
+    "title": "Junior AI Developer",
+    "url": "https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9",
+    "company": "Nucleus Group",
+    "first_seen": "2026-12-17"
+  },
+  "ashby:992cfe47-486d-419d-8e73-baf78b34e48d": {
+    "title": "AI Scientist - Recursive Self-Improvement",
+    "url": "https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true",
+    "company": "Mistral AI",
+    "first_seen": "2026-12-17"
+  },
+  "wd:req-1696": {
+    "title": "Data Conversion Analyst",
+    "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696",
+    "company": "ABC Fitness",
+    "first_seen": "2026-12-17"
+  },
+  "workable:b479fcc76d": {
+    "title": "Generalist AI Trainer - Visual Evaluator",
+    "url": "https://apply.workable.com/weekday-1/j/B479FCC76D/apply",
+    "company": "Weekday AI",
+    "first_seen": "2026-12-17"
+  },
+  "gh:5470597008": {
+    "title": "Ground Software Engineer",
+    "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008",
+    "company": "K2 Space",
     "first_seen": "2026-12-17"
   }
 }
