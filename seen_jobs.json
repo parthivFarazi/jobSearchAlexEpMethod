@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-17T00:57Z"
+    "last_run": "2026-12-17T07:20Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21623,6 +21623,24 @@
     "title": "Software Engineer 1",
     "url": "https://go.vansh.nyc/238",
     "company": "McDonald's Corporation",
+    "first_seen": "2026-12-17"
+  },
+  "wd:r-114845": {
+    "title": "Data Engineer 1",
+    "url": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845",
+    "company": "CoorsTek",
+    "first_seen": "2026-12-17"
+  },
+  "gh:8237487003": {
+    "title": "Front End Accessibility Engineer",
+    "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003",
+    "company": "Oddball",
+    "first_seen": "2026-12-17"
+  },
+  "go.vansh.nyc/23u": {
+    "title": "New Grad 2027: Applied AI Engineer",
+    "url": "https://go.vansh.nyc/23u",
+    "company": "iManage",
     "first_seen": "2026-12-17"
   }
 }
