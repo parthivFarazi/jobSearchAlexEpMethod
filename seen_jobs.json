@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-17T15:07Z"
+    "last_run": "2026-12-17T19:46Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21713,6 +21713,72 @@
     "title": "Ground Software Engineer",
     "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008",
     "company": "K2 Space",
+    "first_seen": "2026-12-17"
+  },
+  "gh:5132899": {
+    "title": "Software Engineer II, Backend",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=5132899",
+    "company": "Pinterest",
+    "first_seen": "2026-12-17"
+  },
+  "ashby:d6560e7d-473a-4f4f-b53d-a92aa7c6c6dc": {
+    "title": "Software Integration Engineer",
+    "url": "https://jobs.ashbyhq.com/applied/d6560e7d-473a-4f4f-b53d-a92aa7c6c6dc",
+    "company": "Applied",
+    "first_seen": "2026-12-17"
+  },
+  "lever:2e8b0930-3890-444d-8bce-ff30228f9565": {
+    "title": "Software Engineer – Early Career",
+    "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+    "company": "Gauntlet Networks",
+    "first_seen": "2026-12-17"
+  },
+  "ejhp.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2/job/2631559": {
+    "title": "Associate Full Stack Application Developer - Industrial Automation",
+    "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559",
+    "company": "Sherwin-Williams",
+    "first_seen": "2026-12-17"
+  },
+  "gh:8486476": {
+    "title": "Data Engineer 1",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8486476",
+    "company": "CLEAR",
+    "first_seen": "2026-12-17"
+  },
+  "wd:jr108949": {
+    "title": "AI Engineer New Grad",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
+    "company": "Micron Technology",
+    "first_seen": "2026-12-17"
+  },
+  "wd:00049444": {
+    "title": "Student Data Analyst",
+    "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444",
+    "company": "University of Texas at Austin",
+    "first_seen": "2026-12-17"
+  },
+  "wd:jr5177": {
+    "title": "Data Analyst 1",
+    "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Orange-CA/Data-Analyst_JR5177",
+    "company": "Integrity",
+    "first_seen": "2026-12-17"
+  },
+  "go.vansh.nyc/23d": {
+    "title": "New Grad: Software Engineer, Integrated Testing",
+    "url": "https://go.vansh.nyc/23D",
+    "company": "Symbotic",
+    "first_seen": "2026-12-17"
+  },
+  "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2/job/23855": {
+    "title": "Junior Software Developer",
+    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855",
+    "company": "EXL",
+    "first_seen": "2026-12-17"
+  },
+  "ashby:ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88": {
+    "title": "Data Engineer",
+    "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
+    "company": "Triumph Labs",
     "first_seen": "2026-12-17"
   }
 }

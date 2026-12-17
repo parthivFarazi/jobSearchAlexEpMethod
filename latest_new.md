@@ -1,36 +1,30 @@
-# Job watcher, new roles, 2026-12-17 15:07 UTC
+# Job watcher, new roles, 2026-12-17 19:46 UTC
 
-## ABC Fitness
-- [Data Conversion Analyst](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Applied
+- [Software Integration Engineer](https://jobs.ashbyhq.com/applied/d6560e7d-473a-4f4f-b53d-a92aa7c6c6dc) (Ann Arbor). published 2026-12-17 (Ashby original date, not freshness). yoe 2+
 
-## Weekday AI
-- [Generalist AI Trainer - Visual Evaluator](https://apply.workable.com/weekday-1/j/B479FCC76D/apply) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Symbotic
+- [New Grad: Software Engineer, Integrated Testing](https://go.vansh.nyc/23D) (Wilmington, MA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
 
-## Cyngyn
-- [Software Engineer - Multiple Teams](https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a) (Mountain View, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Sherwin-Williams
+- [Associate Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) (Cleveland, OH). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Steelhead Technologies
-- [Software Engineer](https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed) (Calumet, MI). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## CLEAR
+- [Data Engineer 1](https://job-boards.greenhouse.io/clear/jobs/8486476) (NYC). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Nucleus Group
-- [Junior AI Developer](https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9) (Remote in UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Micron Technology
+- [AI Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) (Boise, ID). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Mistral AI
-- [AI Scientist - Recursive Self-Improvement](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true) (Palo Alto, CA, London, UK, Île-de-France, France, SF, Warsaw, Poland, Zürich, Switzerland). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## University of Texas at Austin
+- [Student Data Analyst](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444) (Austin, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Western & Southern Financial Group
-- [Software Developer 1](https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false) (Cincinnati, OH). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Integrity
+- [Data Analyst 1](https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Orange-CA/Data-Analyst_JR5177) (Orange, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## NationsBenefits
-- [Data Engineer 1](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) (Plantation, FL). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Pinterest
+- [Software Engineer II, Backend](https://www.pinterestcareers.com/jobs/?gh_jid=5132899) (Toronto, ON, CA). today (+2). yoe 2+; non-US
 
-## WhiteMatter
-- [AI Field Developer](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Gauntlet Networks
+- [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) (SF, LA, Remote in USA, NYC, Remote in Canada). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Fogsphere
-- [Junior Software Engineer - With Site Reliability Engineering Influences](https://ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5) (London, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
-
-## Gournay Consulting
-- [Systems Engineer 1](https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc) (New Hope, PA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-Filter drops this run. no-domain-match=5477, excluded:senior=949, excluded:staff=560, no-entry-signal(big-board)=504, excluded:manager=476, excluded-company=418, excluded:architect=250, tracker-category:Hardware=247, excluded:intern=208, too-senior-yoe:3+=205, too-senior-yoe:5+=191, degree-no-bachelors=190, excluded:sr=183, excluded:lead=137
+Filter drops this run. no-domain-match=5481, excluded:senior=938, excluded:staff=564, no-entry-signal(big-board)=501, excluded:manager=474, excluded-company=416, excluded:architect=250, tracker-category:Hardware=247, excluded:intern=207, too-senior-yoe:3+=205, degree-no-bachelors=190, too-senior-yoe:5+=189, excluded:sr=187, excluded:lead=138
