@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-17T19:46Z"
+    "last_run": "2026-12-17T23:39Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21778,6 +21778,102 @@
   "ashby:ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88": {
     "title": "Data Engineer",
     "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
+    "company": "Triumph Labs",
+    "first_seen": "2026-12-17"
+  },
+  "gh:8986120002": {
+    "title": "Software Engineer I, Creator Monetization",
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+    "company": "Twitch",
+    "first_seen": "2026-12-17"
+  },
+  "gh:4421635009": {
+    "title": "Software Engineer I, General - Toronto",
+    "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4421635009",
+    "company": "Instalily",
+    "first_seen": "2026-12-17"
+  },
+  "amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal": {
+    "title": "Software Development Engineer - SoC HAL",
+    "url": "https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal",
+    "company": "Amazon",
+    "first_seen": "2026-12-17"
+  },
+  "rocscience.bamboohr.com/careers/146": {
+    "title": "Software Developer",
+    "url": "https://rocscience.bamboohr.com/careers/146/",
+    "company": "Rocscience",
+    "first_seen": "2026-12-17"
+  },
+  "wd:r5367": {
+    "title": "Junior AI Engineers",
+    "url": "https://lloyds.wd3.myworkdayjobs.com/Lloyds-of-London/job/Lloyds-UK-London/Junior-AI-Engineer-2_R5367",
+    "company": "Lloyd's",
+    "first_seen": "2026-12-17"
+  },
+  "iazuqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/12360": {
+    "title": "Research Data Analyst",
+    "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360",
+    "company": "UCSF",
+    "first_seen": "2026-12-17"
+  },
+  "wd:r032270": {
+    "title": "Software Engineer New Grad",
+    "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270",
+    "company": "Ciena",
+    "first_seen": "2026-12-17"
+  },
+  "gh:4765515005": {
+    "title": "Associate AI Software Engineer",
+    "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
+    "company": "Evio",
+    "first_seen": "2026-12-17"
+  },
+  "wd:r-99041": {
+    "title": "Software Engineer 1",
+    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
+    "company": "Nike",
+    "first_seen": "2026-12-17"
+  },
+  "jobs.smartrecruiters.com/northwesternmedicine/744000167761005": {
+    "title": "Software Developer Associate",
+    "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005",
+    "company": "Northwestern Medicine",
+    "first_seen": "2026-12-17"
+  },
+  "jobs.smartrecruiters.com/northwesternmedicine/744000167762919": {
+    "title": "Solutions Engineer Associate",
+    "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
+    "company": "Northwestern Medicine",
+    "first_seen": "2026-12-17"
+  },
+  "go.vansh.nyc/240": {
+    "title": "Signal Processing Engineer",
+    "url": "https://go.vansh.nyc/240",
+    "company": "Subsense",
+    "first_seen": "2026-12-17"
+  },
+  "wd:15099": {
+    "title": "Business Intelligence Developer",
+    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099",
+    "company": "Auto-Owners Insurance",
+    "first_seen": "2026-12-17"
+  },
+  "wd:r0501358": {
+    "title": "Data Engineer 1",
+    "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358",
+    "company": "Tyson Foods",
+    "first_seen": "2026-12-17"
+  },
+  "go.vansh.nyc/23q": {
+    "title": "Junior Software Developer",
+    "url": "https://go.vansh.nyc/23Q",
+    "company": "EXL",
+    "first_seen": "2026-12-17"
+  },
+  "go.vansh.nyc/23r": {
+    "title": "Data Engineer",
+    "url": "https://go.vansh.nyc/23R",
     "company": "Triumph Labs",
     "first_seen": "2026-12-17"
   }
