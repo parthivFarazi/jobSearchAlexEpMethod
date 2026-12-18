@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-17T23:39Z"
+    "last_run": "2026-12-18T05:28Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21876,5 +21876,59 @@
     "url": "https://go.vansh.nyc/23R",
     "company": "Triumph Labs",
     "first_seen": "2026-12-17"
+  },
+  "ashby:22f06817-02e4-4e0a-b824-9ac9f6f47265": {
+    "title": "AI Infra Engineer New Grad",
+    "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true",
+    "company": "Goaly",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r0064121-1": {
+    "title": "Associate Software Engineer",
+    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1",
+    "company": "Empower",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r0121830": {
+    "title": "Full-Stack Software Engineer",
+    "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830",
+    "company": "USAA",
+    "first_seen": "2026-12-18"
+  },
+  "wd:jr123072": {
+    "title": "Associate Data Engineer",
+    "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
+    "company": "Wawa",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:257a3f53-f799-434c-a1c6-a8d9b7e2d480": {
+    "title": "Data Annotation Analyst",
+    "url": "https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480/application?embed=true",
+    "company": "Adaptive Security",
+    "first_seen": "2026-12-18"
+  },
+  "goodapple.applytojob.com/apply/z8tdorkt0r/data-analyst": {
+    "title": "Data Analyst",
+    "url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst",
+    "company": "Good Apple",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/246": {
+    "title": "New Grad: AI Infra Engineer",
+    "url": "https://go.vansh.nyc/246",
+    "company": "Goaly",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24b": {
+    "title": "Software Engineer 1",
+    "url": "https://go.vansh.nyc/24b",
+    "company": "InstaLILY",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r0178796-1": {
+    "title": "Software Engineer 1",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1",
+    "company": "Amentum",
+    "first_seen": "2026-12-18"
   }
 }
