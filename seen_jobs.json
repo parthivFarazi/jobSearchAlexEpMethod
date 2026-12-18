@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-18T18:09Z"
+    "last_run": "2026-12-18T22:02Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22049,6 +22049,96 @@
     "title": "Associate Forward Deployed Engineer",
     "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/London---Greenergy-Traf-Office/Associate-Forward-Deployed-Engineer---London_R-019222",
     "company": "Trafigura",
+    "first_seen": "2026-12-18"
+  },
+  "gh:8993679002": {
+    "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
+    "company": "Twitch",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:2b0155a2-5491-4451-b2fa-5a4354d87e68": {
+    "title": "Associate Account Engineer",
+    "url": "https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68",
+    "company": "Snowflake",
+    "first_seen": "2026-12-18"
+  },
+  "iawmqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/careers/job/302093": {
+    "title": "Applied Data Scientist - User Insights",
+    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093",
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-18"
+  },
+  "wd:jr107621": {
+    "title": "Pursuits Data Analyst",
+    "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621",
+    "company": "Rosendin",
+    "first_seen": "2026-12-18"
+  },
+  "jobs.scotiabank.com/job/dallas-associate-ai-engineer-tx-75219/609123917": {
+    "title": "Associate AI Engineer",
+    "url": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors",
+    "company": "Scotiabank",
+    "first_seen": "2026-12-18"
+  },
+  "jackhenry.avature.net/careers/jobdetail/17794": {
+    "title": "Software Engineer",
+    "url": "https://jackhenry.avature.net/careers/JobDetail/17794",
+    "company": "Jack Henry",
+    "first_seen": "2026-12-18"
+  },
+  "amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027": {
+    "title": "Software Development Engineer – Early Career - Robotics",
+    "url": "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+    "company": "Amazon",
+    "first_seen": "2026-12-18"
+  },
+  "wd:wd30288273": {
+    "title": "Nextgen Software Engineer",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273",
+    "company": "Johnson Controls",
+    "first_seen": "2026-12-18"
+  },
+  "wmeexpress.applytojob.com/apply/fzkr1yqawb/vehicle-data-collection-operator": {
+    "title": "Vehicle Robotics Data Collection Operator",
+    "url": "https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator",
+    "company": "WME Express",
+    "first_seen": "2026-12-18"
+  },
+  "recruiting.ultipro.com/for1024frtf/jobboard/10967d5b-ac04-43a2-81f2-e75751559c2c/opportunitydetail": {
+    "title": "Junior Data Analyst",
+    "url": "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b",
+    "company": "Fortegra",
+    "first_seen": "2026-12-18"
+  },
+  "wd:jr22787": {
+    "title": "Graduate Data Engineer",
+    "url": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Graduate-Data-Engineer---Glasgow_JR22787",
+    "company": "Aggreko",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r-296725": {
+    "title": "Software Engineer 1",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+    "company": "Mastercard",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r000165031": {
+    "title": "Data Engineer",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031",
+    "company": "Procter & Gamble",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/258": {
+    "title": "Associate AI Engineer",
+    "url": "https://go.vansh.nyc/258",
+    "company": "Scotiabank",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/25a": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/25a",
+    "company": "Jack Henry",
     "first_seen": "2026-12-18"
   }
 }
