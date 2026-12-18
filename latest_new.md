@@ -1,19 +1,36 @@
-# Job watcher, new roles, 2026-12-18 12:51 UTC
+# Job watcher, new roles, 2026-12-18 18:09 UTC
 
-## Computational Physics
-- [Research Scientist](https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017) (Washington, DC). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Canonical
+- [New Grad 2027: Graduate Software Engineer - Open Source and Linux](https://go.vansh.nyc/24X) (Remote). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
 
-## Gorbel
-- [Software Engineer](https://go.vansh.nyc/24j) (Victor, NY). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+## Anthropic
+- [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) (San Francisco, CA). today (+2). entry-level title; OPT/sponsor language; yoe 0+/2+
 
-## NVIDIA
-- [Developer Technology Engineer, AI (Master's)](https://go.vansh.nyc/24k) (Santa Clara, CA, Austin, TX, Durham, NC, Boulder, CO, Redmond, WA, Salt Lake City, UT). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+## City of New York
+- [IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering](https://go.vansh.nyc/24P) (Long Island City, NY). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-## Composio
-- [Systems Engineer](https://jobs.ashbyhq.com/composio/8ac5ca78-da0f-422f-a5e6-41a321fefde3) (San Francisco). published 2026-12-18 (Ashby original date, not freshness). 
-- [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) (San Francisco). published 2026-12-18 (Ashby original date, not freshness). 
-- [Search and Optimization Engineer](https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976) (San Francisco). published 2026-12-18 (Ashby original date, not freshness). 
-- [Product Engineer](https://jobs.ashbyhq.com/composio/c4795283-1766-4b5f-9079-eefe47ddb318) (San Francisco). published 2026-12-18 (Ashby original date, not freshness). 
-- [Security Engineer](https://jobs.ashbyhq.com/composio/3f56e9d4-22fc-4279-81ec-5e8512597fbe) (San Francisco). published 2026-12-18 (Ashby original date, not freshness). 
+## Nabors
+- [ACE - Software Developer (IT AI Center of Excellence)](https://go.vansh.nyc/24Q) (Houston, TX). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-Filter drops this run. no-domain-match=5464, excluded:senior=926, excluded:staff=556, no-entry-signal(big-board)=502, excluded:manager=477, excluded-company=416, excluded:architect=249, tracker-category:Hardware=248, excluded:intern=203, too-senior-yoe:3+=201, too-senior-yoe:5+=192, degree-no-bachelors=190, excluded:sr=180, excluded:lead=138
+## BNY
+- [Associate Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) (Jersey City, NJ). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## PPL
+- [Data Analyst](https://ppl.teamtailor.com/jobs/8818535-data-analyst-london-bristol-manchester?ats=teamtailor) (London, UK, Bristol, UK, Manchester, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## SharkNinja
+- [Applied AI & Analytics New Grad](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736129006) (London, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## Trafigura
+- [Associate Forward Deployed Engineer](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) (Houston, TX | London, UK). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Harwood International
+- [AI & Business Solutions Analyst](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) (Dallas, TX). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Marmon Holdings
+- [Engineering Trainee](https://go.vansh.nyc/24I) (Karnataka, IN). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+
+## Grayce
+- [Graduate Data Consultant - Early Careers - Data](https://apply.workable.com/grayce/j/0A70744259/apply) (United Kingdom). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5457, excluded:senior=928, excluded:staff=558, no-entry-signal(big-board)=505, excluded:manager=479, excluded-company=414, excluded:architect=248, tracker-category:Hardware=246, excluded:intern=202, too-senior-yoe:3+=201, too-senior-yoe:5+=192, degree-no-bachelors=190, excluded:sr=180, excluded:lead=137

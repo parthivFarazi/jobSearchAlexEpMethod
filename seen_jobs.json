@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-18T12:51Z"
+    "last_run": "2026-12-18T18:09Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21977,6 +21977,78 @@
     "title": "Developer Technology Engineer, AI (Master's)",
     "url": "https://go.vansh.nyc/24k",
     "company": "NVIDIA",
+    "first_seen": "2026-12-18"
+  },
+  "gh:5446014008": {
+    "title": "Associate Applied AI, Rotational Program",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18"
+  },
+  "workable:0a70744259": {
+    "title": "Graduate Data Consultant - Early Careers - Data",
+    "url": "https://apply.workable.com/grayce/j/0A70744259/apply",
+    "company": "Grayce",
+    "first_seen": "2026-12-18"
+  },
+  "recruiting2.ultipro.com/har1031harw/jobboard/c9aeaa76-492e-433b-9455-1daa0f53557f/opportunitydetail": {
+    "title": "AI & Business Solutions Analyst",
+    "url": "https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e",
+    "company": "Harwood International",
+    "first_seen": "2026-12-18"
+  },
+  "gh:4736129006": {
+    "title": "Applied AI & Analytics New Grad",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736129006",
+    "company": "SharkNinja",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r-019223": {
+    "title": "Associate Forward Deployed Engineer",
+    "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+    "company": "Trafigura",
+    "first_seen": "2026-12-18"
+  },
+  "ppl.teamtailor.com/jobs/8818535-data-analyst-london-bristol-manchester": {
+    "title": "Data Analyst",
+    "url": "https://ppl.teamtailor.com/jobs/8818535-data-analyst-london-bristol-manchester?ats=teamtailor",
+    "company": "PPL",
+    "first_seen": "2026-12-18"
+  },
+  "eofe.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/84367": {
+    "title": "Associate Full-Stack Engineer",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367",
+    "company": "BNY",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24i": {
+    "title": "Engineering Trainee",
+    "url": "https://go.vansh.nyc/24I",
+    "company": "Marmon Holdings",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24p": {
+    "title": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",
+    "url": "https://go.vansh.nyc/24P",
+    "company": "City of New York",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24q": {
+    "title": "ACE - Software Developer (IT AI Center of Excellence)",
+    "url": "https://go.vansh.nyc/24Q",
+    "company": "Nabors",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24x": {
+    "title": "New Grad 2027: Graduate Software Engineer - Open Source and Linux",
+    "url": "https://go.vansh.nyc/24X",
+    "company": "Canonical",
+    "first_seen": "2026-12-18"
+  },
+  "wd:r-019222": {
+    "title": "Associate Forward Deployed Engineer",
+    "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/London---Greenergy-Traf-Office/Associate-Forward-Deployed-Engineer---London_R-019222",
+    "company": "Trafigura",
     "first_seen": "2026-12-18"
   }
 }
