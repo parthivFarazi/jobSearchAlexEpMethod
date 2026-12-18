@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-18T05:28Z"
+    "last_run": "2026-12-18T12:51Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -21929,6 +21929,54 @@
     "title": "Software Engineer 1",
     "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1",
     "company": "Amentum",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:bfb59e2d-a92c-46e9-8d67-3a09208a7e5e": {
+    "title": "Infrastructure Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e",
+    "company": "Composio",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:3b53bba3-0f24-400a-b095-89800c559976": {
+    "title": "Search and Optimization Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976",
+    "company": "Composio",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:c4795283-1766-4b5f-9079-eefe47ddb318": {
+    "title": "Product Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/c4795283-1766-4b5f-9079-eefe47ddb318",
+    "company": "Composio",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:3f56e9d4-22fc-4279-81ec-5e8512597fbe": {
+    "title": "Security Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/3f56e9d4-22fc-4279-81ec-5e8512597fbe",
+    "company": "Composio",
+    "first_seen": "2026-12-18"
+  },
+  "ashby:8ac5ca78-da0f-422f-a5e6-41a321fefde3": {
+    "title": "Systems Engineer",
+    "url": "https://jobs.ashbyhq.com/composio/8ac5ca78-da0f-422f-a5e6-41a321fefde3",
+    "company": "Composio",
+    "first_seen": "2026-12-18"
+  },
+  "ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017": {
+    "title": "Research Scientist",
+    "url": "https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017",
+    "company": "Computational Physics",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24j": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/24j",
+    "company": "Gorbel",
+    "first_seen": "2026-12-18"
+  },
+  "go.vansh.nyc/24k": {
+    "title": "Developer Technology Engineer, AI (Master's)",
+    "url": "https://go.vansh.nyc/24k",
+    "company": "NVIDIA",
     "first_seen": "2026-12-18"
   }
 }
