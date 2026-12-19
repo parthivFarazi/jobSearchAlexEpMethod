@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-19T01:21Z"
+    "last_run": "2026-12-19T07:57Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22253,6 +22253,12 @@
     "title": "Associate Front-End Developer",
     "url": "https://go.vansh.nyc/25I",
     "company": "TriNet",
+    "first_seen": "2026-12-19"
+  },
+  "jobs.apple.com/en-us/details/200700499": {
+    "title": "Systems Software Engineer",
+    "url": "https://jobs.apple.com/en-us/details/200700499",
+    "company": "Apple",
     "first_seen": "2026-12-19"
   }
 }
