@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-19T07:57Z"
+    "last_run": "2026-12-19T14:15Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22259,6 +22259,42 @@
     "title": "Systems Software Engineer",
     "url": "https://jobs.apple.com/en-us/details/200700499",
     "company": "Apple",
+    "first_seen": "2026-12-19"
+  },
+  "wd:jr2017083": {
+    "title": "Systems Software Engineer - New College Grad 2026",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-19"
+  },
+  "wd:jr2014130-1": {
+    "title": "Developer Technology Engineer, AI - New College Grad 2026",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-19"
+  },
+  "ashby:a9d99b17-bd4f-4151-bd36-b269e718bbc8": {
+    "title": "Junior iOS Engineer",
+    "url": "https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8/application?embed=true",
+    "company": "Freetrade",
+    "first_seen": "2026-12-19"
+  },
+  "ashby:ad3525be-df56-444f-9485-a20b25f392bc": {
+    "title": "Data Collection Operator",
+    "url": "https://jobs.ashbyhq.com/maxinsights/ad3525be-df56-444f-9485-a20b25f392bc/application?embed=true",
+    "company": "Maxinsights",
+    "first_seen": "2026-12-19"
+  },
+  "lever:a204dc3e-b7e6-4c44-958e-a372a4f9d78e": {
+    "title": "AI Language Evaluators - French",
+    "url": "https://jobs.lever.co/rws/a204dc3e-b7e6-4c44-958e-a372a4f9d78e/apply",
+    "company": "RWS",
+    "first_seen": "2026-12-19"
+  },
+  "gh:4727235006": {
+    "title": "Software Engineer",
+    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
+    "company": "STR",
     "first_seen": "2026-12-19"
   }
 }
