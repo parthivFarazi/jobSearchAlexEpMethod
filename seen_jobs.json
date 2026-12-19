@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-19T14:15Z"
+    "last_run": "2026-12-19T18:33Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22295,6 +22295,30 @@
     "title": "Software Engineer",
     "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
     "company": "STR",
+    "first_seen": "2026-12-19"
+  },
+  "ashby:507d65f9-1bd4-4447-b595-804892ef9572": {
+    "title": "Software Engineer, Video Pipeline",
+    "url": "https://jobs.ashbyhq.com/Clera/507d65f9-1bd4-4447-b595-804892ef9572",
+    "company": "Clera",
+    "first_seen": "2026-12-19"
+  },
+  "ashby:29009c97-96d7-4a9b-b0d9-56b4f56aa2c9": {
+    "title": "Research Engineer, Privacy and Anonymization",
+    "url": "https://jobs.ashbyhq.com/Clera/29009c97-96d7-4a9b-b0d9-56b4f56aa2c9",
+    "company": "Clera",
+    "first_seen": "2026-12-19"
+  },
+  "ashby:1c514469-8a5c-4a24-80ea-9ada794191b8": {
+    "title": "Talent AI Operator",
+    "url": "https://jobs.ashbyhq.com/Clera/1c514469-8a5c-4a24-80ea-9ada794191b8",
+    "company": "Clera",
+    "first_seen": "2026-12-19"
+  },
+  "ashby:5dba3ef8-9b49-43b2-9d04-ad86812cf076": {
+    "title": "Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/5dba3ef8-9b49-43b2-9d04-ad86812cf076",
+    "company": "Clera",
     "first_seen": "2026-12-19"
   }
 }
