@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-20T13:23Z"
+    "last_run": "2026-12-20T18:26Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22331,6 +22331,36 @@
     "title": "Forward Deployed Engineer",
     "url": "https://go.vansh.nyc/26f",
     "company": "Parambil",
+    "first_seen": "2026-12-20"
+  },
+  "ashby:7ef581c8-959c-46fa-8ca0-12b31fe5b408": {
+    "title": "Founding Infrastructure Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/7ef581c8-959c-46fa-8ca0-12b31fe5b408",
+    "company": "Clera",
+    "first_seen": "2026-12-20"
+  },
+  "wd:116838": {
+    "title": "Associate Data Analyst",
+    "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+    "company": "Gartner",
+    "first_seen": "2026-12-20"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/354594": {
+    "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
+    "company": "Oracle",
+    "first_seen": "2026-12-20"
+  },
+  "go.vansh.nyc/26i": {
+    "title": "Data Analyst, Data Analytics and Reporting",
+    "url": "https://go.vansh.nyc/26i",
+    "company": "City of New York",
+    "first_seen": "2026-12-20"
+  },
+  "go.vansh.nyc/26q": {
+    "title": "Software Engineer, Compute Test",
+    "url": "https://go.vansh.nyc/26q",
+    "company": "Teradyne",
     "first_seen": "2026-12-20"
   }
 }
