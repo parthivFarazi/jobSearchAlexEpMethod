@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-21T08:59Z"
+    "last_run": "2026-12-21T19:02Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22373,6 +22373,84 @@
     "title": "New Grad: Applied Research Engineer",
     "url": "https://go.vansh.nyc/26A",
     "company": "Actively AI",
+    "first_seen": "2026-12-21"
+  },
+  "gh:8318745": {
+    "title": "Backend Engineer, Datalake",
+    "url": "https://stripe.com/jobs/search?gh_jid=8318745",
+    "company": "Stripe",
+    "first_seen": "2026-12-21"
+  },
+  "ashby:ce76aa1b-803b-4fe5-a37e-29e3a3485d1c": {
+    "title": "Founding Engineer, AI Platform",
+    "url": "https://jobs.ashbyhq.com/Clera/ce76aa1b-803b-4fe5-a37e-29e3a3485d1c",
+    "company": "Clera",
+    "first_seen": "2026-12-21"
+  },
+  "workable:f7299b70b0": {
+    "title": "Associate Forward Deployed Engineer",
+    "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
+    "company": "Weekday AI",
+    "first_seen": "2026-12-21"
+  },
+  "ashby:6fb3f2f3-8975-4d85-ba5e-0255a8eededf": {
+    "title": "Research Associate",
+    "url": "https://jobs.ashbyhq.com/palisade-research/6fb3f2f3-8975-4d85-ba5e-0255a8eededf/application?embed=true",
+    "company": "Palisade Research",
+    "first_seen": "2026-12-21"
+  },
+  "wd:r-099752-2": {
+    "title": "Software Applications Developer 1",
+    "url": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2",
+    "company": "Texas A&M University - College Station",
+    "first_seen": "2026-12-21"
+  },
+  "wd:jr0000009528": {
+    "title": "Data Engineer 1",
+    "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528",
+    "company": "State of Georgia",
+    "first_seen": "2026-12-21"
+  },
+  "careers.tranetechnologies.com/global/en/job/jr-7594": {
+    "title": "Accelerated Development Program - AI & Analytics",
+    "url": "https://careers.tranetechnologies.com/global/en/job/JR-7594",
+    "company": "Trane Technologies",
+    "first_seen": "2026-12-21"
+  },
+  "wd:r-099752-1": {
+    "title": "Software Applications Developer 1",
+    "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
+    "company": "Texas A&M University System",
+    "first_seen": "2026-12-21"
+  },
+  "wd:r1237": {
+    "title": "Associate Data Engineer",
+    "url": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237",
+    "company": "Elliott Davis",
+    "first_seen": "2026-12-21"
+  },
+  "eexs.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/greenwoodvillagesouth/job/42985": {
+    "title": "Data Engineering Associate",
+    "url": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985",
+    "company": "Greenwood Village South",
+    "first_seen": "2026-12-21"
+  },
+  "go.vansh.nyc/26g": {
+    "title": "New Grad 2027: Software Developer, Leadership Development Program",
+    "url": "https://go.vansh.nyc/26G",
+    "company": "ION Group",
+    "first_seen": "2026-12-21"
+  },
+  "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/352950": {
+    "title": "Core Infrastructure Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950",
+    "company": "Oracle",
+    "first_seen": "2026-12-21"
+  },
+  "lever:50fd812c-dded-459b-925a-d10c7eeb0a98": {
+    "title": "Software Developer - 2027 Leadership Development Program",
+    "url": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply",
+    "company": "ION Group",
     "first_seen": "2026-12-21"
   }
 }
