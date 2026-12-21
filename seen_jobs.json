@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-20T22:27Z"
+    "last_run": "2026-12-21T02:11Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22362,5 +22362,17 @@
     "url": "https://go.vansh.nyc/26q",
     "company": "Teradyne",
     "first_seen": "2026-12-20"
+  },
+  "gh:5516477008": {
+    "title": "Applied Research Engineer New Grad",
+    "url": "http://www.actively.ai/careers?gh_jid=5516477008",
+    "company": "Actively AI",
+    "first_seen": "2026-12-21"
+  },
+  "go.vansh.nyc/26a": {
+    "title": "New Grad: Applied Research Engineer",
+    "url": "https://go.vansh.nyc/26A",
+    "company": "Actively AI",
+    "first_seen": "2026-12-21"
   }
 }
