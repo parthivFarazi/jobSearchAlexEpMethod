@@ -1,33 +1,30 @@
-# Job watcher, new roles, 2026-12-22 16:51 UTC
+# Job watcher, new roles, 2026-12-22 22:00 UTC
 
-## Mindy Support
-- [Data Annotator / Reviewer - Aerial Drone Imagery](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Fortinet
+- [Software Engineer](https://go.vansh.nyc/27z) (Sunnyvale, CA). today (+2). NO-SPONSOR language (tracker); no body, screen manually; via vanshb03 New-Grad tracker
 
-## Amplitude
-- [Solutions Consultant, Emerging Enterprise - West](https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae) (San Francisco , Seattle, Remote - Colorado, Remote - Missouri, Remote - Minnesota, Remote-California, Remote - Illinois, Remote - Arizona, Salt Lake City, Las Vegas, Remote - Nevada, Remote - Texas, Remote - Indiana, Washington DC, San Diego, Portland, Remote - Oregon, Scottsdale, Dallas, Austin, Denver, Los Angeles, St Louis, Phoenix, Houston, Indianapolis, Chicago). published 2026-12-22 (Ashby original date, not freshness). 
+## Centific
+- [AI Research & Development Trainee](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1) (Redmond, WA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Electronic Arts
-- [Rendering VFX Software Engineer](https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762) (Birmingham, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## PNC Financial Services
+- [Software Engineer Associate - Multiple Teams](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) (Pittsburgh, PA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Connor, Clark & Lunn Financial Group
-- [Data Engineer - Private Markets](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009) (Toronto, ON, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Cast & Crew
+- [Junior Software Engineer](https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1) (California). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## TD Bank
-- [Engineer 2 - Enterprise Metadata Platforms & Integration](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) (Toronto, ON, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Amentum
+- [Junior C or C++ Developer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) (Dahlgren, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## NVIDIA
-- [New Grad 2027: System Software Engineer](https://go.vansh.nyc/27q) (Santa Clara, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+## CDPHP
+- [Software Engineer](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2) (Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Mintive
-- [Software Engineer](https://jobs.ashbyhq.com/Mintive/39ae7c55-95e9-46e6-86fa-07e9f096e083) (San Mateo, CA, San Francisco, CA). published 2026-12-22 (Ashby original date, not freshness). 
+## United Mailing Services
+- [Data Analyst](https://go.vansh.nyc/27w) (Brookfield, WI). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-## Affirm
-- [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) (Remote Canada). today (+2). entry-level title; non-US
+## Rox
+- [Solutions Engineer (London / UK)](https://jobs.ashbyhq.com/Rox-Data-Corp/2db50ab3-cd52-4398-95a5-6ab5028d48a8) (London). published 2026-12-22 (Ashby original date, not freshness). non-US
 
-## Zurich Insurance
-- [Associate Software Engineer](https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors) (Bristol, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## Clera
+- [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) (Remote (United States)). published 2026-12-22 (Ashby original date, not freshness). yoe 0+/2+
 
-## State Street
-- [Full Stack Software Engineer - Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060) (Toronto, ON, Canada). 131d (-2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
-
-Filter drops this run. no-domain-match=5382, excluded:senior=926, excluded:staff=555, no-entry-signal(big-board)=507, excluded:manager=462, excluded-company=408, excluded:architect=242, tracker-category:Hardware=241, excluded:intern=196, too-senior-yoe:3+=195, too-senior-yoe:5+=189, degree-no-bachelors=189, excluded:sr=178, excluded:lead=141
+Filter drops this run. no-domain-match=5260, excluded:senior=905, excluded:staff=561, excluded:manager=459, excluded-company=410, no-entry-signal(big-board)=404, excluded:architect=242, tracker-category:Hardware=242, too-senior-yoe:3+=198, too-senior-yoe:5+=190, degree-no-bachelors=189, excluded:sr=174, excluded:intern=159, excluded:lead=142

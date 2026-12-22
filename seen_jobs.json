@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-22T16:51Z"
+    "last_run": "2026-12-22T22:01Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22721,6 +22721,60 @@
     "title": "New Grad 2027: System Software Engineer",
     "url": "https://go.vansh.nyc/27q",
     "company": "NVIDIA",
+    "first_seen": "2026-12-22"
+  },
+  "ashby:2db50ab3-cd52-4398-95a5-6ab5028d48a8": {
+    "title": "Solutions Engineer (London / UK)",
+    "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/2db50ab3-cd52-4398-95a5-6ab5028d48a8",
+    "company": "Rox",
+    "first_seen": "2026-12-22"
+  },
+  "ashby:f00face0-0366-4970-b76f-25a04ffd0728": {
+    "title": "AI Researcher / Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728",
+    "company": "Clera",
+    "first_seen": "2026-12-22"
+  },
+  "wd:r0179112": {
+    "title": "Junior C or C++ Developer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112",
+    "company": "Amentum",
+    "first_seen": "2026-12-22"
+  },
+  "wd:jr104456-2": {
+    "title": "Software Engineer",
+    "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
+    "company": "CDPHP",
+    "first_seen": "2026-12-22"
+  },
+  "wd:r244868": {
+    "title": "Software Engineer Associate - Multiple Teams",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
+    "company": "PNC Financial Services",
+    "first_seen": "2026-12-22"
+  },
+  "wd:jr100785-1": {
+    "title": "Junior Software Engineer",
+    "url": "https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1",
+    "company": "Cast & Crew",
+    "first_seen": "2026-12-22"
+  },
+  "wd:jr108741-1": {
+    "title": "AI Research & Development Trainee",
+    "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
+    "company": "Centific",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/27w": {
+    "title": "Data Analyst",
+    "url": "https://go.vansh.nyc/27w",
+    "company": "United Mailing Services",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/27z": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/27z",
+    "company": "Fortinet",
     "first_seen": "2026-12-22"
   }
 }
