@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-22T01:29Z"
+    "last_run": "2026-12-22T08:58Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22613,6 +22613,54 @@
     "title": "AI & Systems Integration Coordinator",
     "url": "https://go.vansh.nyc/276",
     "company": "Fit Franchise Brands",
+    "first_seen": "2026-12-22"
+  },
+  "wd:jr2031573": {
+    "title": "System Software Engineer - New College Grad 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-22"
+  },
+  "wd:jr2032089": {
+    "title": "Postdoctoral Researcher, Quantum Simulation and AI Research - New College Grad 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-22"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4650554": {
+    "title": "AI Applications Developer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554",
+    "company": "Lasting Change",
+    "first_seen": "2026-12-22"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4746570": {
+    "title": "Data Solutions Associate",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746570",
+    "company": "Lasting Change",
+    "first_seen": "2026-12-22"
+  },
+  "seagatecareers.com/job/longmont-test-infrastructure-software-engineer-(early-career)-co-80501/1459917900": {
+    "title": "Test Infrastructure Software Engineer",
+    "url": "https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors",
+    "company": "Seagate Technology",
+    "first_seen": "2026-12-22"
+  },
+  "wd:r57531": {
+    "title": "Software Engineer",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
+    "company": "Trimble",
+    "first_seen": "2026-12-22"
+  },
+  "tesla.com/careers/search/job/271842": {
+    "title": "Data Collection Operator - Optimus",
+    "url": "https://www.tesla.com/careers/search/job/271842",
+    "company": "Tesla",
+    "first_seen": "2026-12-22"
+  },
+  "jobs.supermicro.com/job/san-jose-software-engineer-cali/1397913300": {
+    "title": "Software Engineer",
+    "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors",
+    "company": "Super Micro Computer",
     "first_seen": "2026-12-22"
   }
 }
