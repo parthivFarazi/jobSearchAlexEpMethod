@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-22T08:58Z"
+    "last_run": "2026-12-22T16:51Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22661,6 +22661,66 @@
     "title": "Software Engineer",
     "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors",
     "company": "Super Micro Computer",
+    "first_seen": "2026-12-22"
+  },
+  "gh:8234910003": {
+    "title": "Software Engineer I",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+    "company": "Affirm",
+    "first_seen": "2026-12-22"
+  },
+  "ashby:39ae7c55-95e9-46e6-86fa-07e9f096e083": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/Mintive/39ae7c55-95e9-46e6-86fa-07e9f096e083",
+    "company": "Mintive",
+    "first_seen": "2026-12-22"
+  },
+  "ashby:07945e8c-e957-43d0-a563-b5912be838ae": {
+    "title": "Solutions Consultant, Emerging Enterprise - West",
+    "url": "https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae",
+    "company": "Amplitude",
+    "first_seen": "2026-12-22"
+  },
+  "wd:r-792060": {
+    "title": "Full Stack Software Engineer - Officer",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060",
+    "company": "State Street",
+    "first_seen": "2026-12-22"
+  },
+  "careers.zurich.com/job/bristol-associate-software-engineer-gb-b/1380755857": {
+    "title": "Associate Software Engineer",
+    "url": "https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors",
+    "company": "Zurich Insurance",
+    "first_seen": "2026-12-22"
+  },
+  "wd:1528668": {
+    "title": "Engineer 2 - Enterprise Metadata Platforms & Integration",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668",
+    "company": "TD Bank",
+    "first_seen": "2026-12-22"
+  },
+  "lever:34875584-7581-4c2a-9232-899f798dd452": {
+    "title": "Data Annotator / Reviewer - Aerial Drone Imagery",
+    "url": "https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply",
+    "company": "Mindy Support",
+    "first_seen": "2026-12-22"
+  },
+  "jobs.ea.com/en_us/careers/jobdetail/rendering-vfx-software-engineer-ea-sports-formula-1/216762": {
+    "title": "Rendering VFX Software Engineer",
+    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762",
+    "company": "Electronic Arts",
+    "first_seen": "2026-12-22"
+  },
+  "gh:4562156009": {
+    "title": "Data Engineer - Private Markets",
+    "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009",
+    "company": "Connor, Clark & Lunn Financial Group",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/27q": {
+    "title": "New Grad 2027: System Software Engineer",
+    "url": "https://go.vansh.nyc/27q",
+    "company": "NVIDIA",
     "first_seen": "2026-12-22"
   }
 }

@@ -1,17 +1,33 @@
-# Job watcher, new roles, 2026-12-22 08:58 UTC
+# Job watcher, new roles, 2026-12-22 16:51 UTC
 
-## Trimble
-- [Software Engineer](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) (Westminster, CO). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Mindy Support
+- [Data Annotator / Reviewer - Aerial Drone Imagery](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Lasting Change
-- [AI Applications Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554) (Fort Wayne, IN). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [Data Solutions Associate](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746570) (Fort Wayne, IN). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Amplitude
+- [Solutions Consultant, Emerging Enterprise - West](https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae) (San Francisco , Seattle, Remote - Colorado, Remote - Missouri, Remote - Minnesota, Remote-California, Remote - Illinois, Remote - Arizona, Salt Lake City, Las Vegas, Remote - Nevada, Remote - Texas, Remote - Indiana, Washington DC, San Diego, Portland, Remote - Oregon, Scottsdale, Dallas, Austin, Denver, Los Angeles, St Louis, Phoenix, Houston, Indianapolis, Chicago). published 2026-12-22 (Ashby original date, not freshness). 
 
-## Seagate Technology
-- [Test Infrastructure Software Engineer](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors) (Shakopee, MN, Longmont, CO). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Electronic Arts
+- [Rendering VFX Software Engineer](https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762) (Birmingham, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## Connor, Clark & Lunn Financial Group
+- [Data Engineer - Private Markets](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009) (Toronto, ON, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## TD Bank
+- [Engineer 2 - Enterprise Metadata Platforms & Integration](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) (Toronto, ON, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
 ## NVIDIA
-- [Postdoctoral Researcher, Quantum Simulation and AI Research - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089) (2 Locations). 1d (+2). no body, screen manually
-- [System Software Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) (US, CA, Santa Clara). 1d (+1). 
+- [New Grad 2027: System Software Engineer](https://go.vansh.nyc/27q) (Santa Clara, CA). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
 
-Filter drops this run. no-domain-match=5400, excluded:senior=928, excluded:staff=553, no-entry-signal(big-board)=509, excluded:manager=468, excluded-company=410, tracker-category:Hardware=243, excluded:architect=241, excluded:intern=197, too-senior-yoe:3+=195, too-senior-yoe:5+=189, degree-no-bachelors=189, excluded:sr=177, excluded:lead=142
+## Mintive
+- [Software Engineer](https://jobs.ashbyhq.com/Mintive/39ae7c55-95e9-46e6-86fa-07e9f096e083) (San Mateo, CA, San Francisco, CA). published 2026-12-22 (Ashby original date, not freshness). 
+
+## Affirm
+- [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) (Remote Canada). today (+2). entry-level title; non-US
+
+## Zurich Insurance
+- [Associate Software Engineer](https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors) (Bristol, UK). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## State Street
+- [Full Stack Software Engineer - Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060) (Toronto, ON, Canada). 131d (-2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5382, excluded:senior=926, excluded:staff=555, no-entry-signal(big-board)=507, excluded:manager=462, excluded-company=408, excluded:architect=242, tracker-category:Hardware=241, excluded:intern=196, too-senior-yoe:3+=195, too-senior-yoe:5+=189, degree-no-bachelors=189, excluded:sr=178, excluded:lead=141
