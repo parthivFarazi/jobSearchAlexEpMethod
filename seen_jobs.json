@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-21T19:02Z"
+    "last_run": "2026-12-22T01:29Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22452,5 +22452,167 @@
     "url": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply",
     "company": "ION Group",
     "first_seen": "2026-12-21"
+  },
+  "gh:4705236006": {
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/everlaw/jobs/4705236006",
+    "company": "Everlaw",
+    "first_seen": "2026-12-22"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4747656": {
+    "title": "Business Intelligence Developer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656",
+    "company": "PURIS",
+    "first_seen": "2026-12-22"
+  },
+  "gh:6303681004": {
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
+    "company": "tastytrade",
+    "first_seen": "2026-12-22"
+  },
+  "wd:r-0000195033": {
+    "title": "Machine Learning Software Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033",
+    "company": "Royal Bank of Canada",
+    "first_seen": "2026-12-22"
+  },
+  "wd:r-0000195391": {
+    "title": "Data Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391",
+    "company": "Royal Bank of Canada",
+    "first_seen": "2026-12-22"
+  },
+  "gh:6303684004": {
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
+    "company": "Tastylive",
+    "first_seen": "2026-12-22"
+  },
+  "internaljobs.centurylink.com/job/remote-software-engineer-ii-ai-native-development-&-rapid-prototyping/1460335000": {
+    "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+    "url": "https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors",
+    "company": "CenturyLink",
+    "first_seen": "2026-12-22"
+  },
+  "internaljobs.centurylink.com/job/works-from-home-software-engineer-ii-san-jose,-california-ca/1460335300": {
+    "title": "Software Engineer 2",
+    "url": "https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors",
+    "company": "CenturyLink",
+    "first_seen": "2026-12-22"
+  },
+  "edcengineering.bamboohr.com/careers/147": {
+    "title": "Junior AI Developer",
+    "url": "https://edcengineering.bamboohr.com/careers/147/",
+    "company": "EDC Engineering Design Consultants",
+    "first_seen": "2026-12-22"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4642272": {
+    "title": "Data Migration Specialist",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4642272",
+    "company": "Catalis",
+    "first_seen": "2026-12-22"
+  },
+  "ashby:9e4b85dc-904e-4051-a2e0-83c1ede1fd8f": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true",
+    "company": "Meow",
+    "first_seen": "2026-12-22"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4548662": {
+    "title": "Entry Level Software Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662",
+    "company": "JSL Technologies",
+    "first_seen": "2026-12-22"
+  },
+  "workable:427d8b6a74": {
+    "title": "Software Engineer - Digital Health & AI",
+    "url": "https://apply.workable.com/alloy-partners/j/427D8B6A74/apply",
+    "company": "Alloy Partners",
+    "first_seen": "2026-12-22"
+  },
+  "themaxchallenge.applytojob.com/apply/xtvdgehfag/ai-systems-integration-coordinator": {
+    "title": "AI & Systems Integration Coordinator",
+    "url": "https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator",
+    "company": "Fit Franchise Brands",
+    "first_seen": "2026-12-22"
+  },
+  "jobs.smartrecruiters.com/captechconsulting/744000168303097": {
+    "title": "Data Engineering Associate Consultant",
+    "url": "https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097",
+    "company": "CapTech Consulting",
+    "first_seen": "2026-12-22"
+  },
+  "gh:4559317009": {
+    "title": "Associate AI Solutions Developer",
+    "url": "https://job-boards.greenhouse.io/umrfventures/jobs/4559317009",
+    "company": "UMRF Ventures Website",
+    "first_seen": "2026-12-22"
+  },
+  "jobs.churchilldowns.com/job/louisville-junior-data-analyst-ky-40222/1455831600": {
+    "title": "Junior Data Analyst",
+    "url": "https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors",
+    "company": "Churchill Downs",
+    "first_seen": "2026-12-22"
+  },
+  "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/5278": {
+    "title": "Data Analyst - Commercial Property Insurance Programs",
+    "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278",
+    "company": "Verisk",
+    "first_seen": "2026-12-22"
+  },
+  "jobs.yunextraffic.com/job/dorset-graduate-production-data-engineer-bh23-6bu/1376906557": {
+    "title": "Graduate Production Data Engineer",
+    "url": "https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors",
+    "company": "Yunex Traffic",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/26z": {
+    "title": "New Grad: Developer Technology Engineer, AI (Master's)",
+    "url": "https://go.vansh.nyc/26Z",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/277": {
+    "title": "New Grad 2027: Data Engineering Associate Consultant",
+    "url": "https://go.vansh.nyc/277",
+    "company": "CapTech Consulting",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/26r": {
+    "title": "Junior Software Engineer",
+    "url": "https://go.vansh.nyc/26R",
+    "company": "tastytrade",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/26s": {
+    "title": "Junior Software Engineer",
+    "url": "https://go.vansh.nyc/26S",
+    "company": "Tastylive",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/26v": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/26V",
+    "company": "Meow",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/26y": {
+    "title": "Junior Calculations Software Engineer",
+    "url": "https://go.vansh.nyc/26Y",
+    "company": "AssetMark",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/270": {
+    "title": "Software Applications Developer 1",
+    "url": "https://go.vansh.nyc/270",
+    "company": "Texas A&M University - College Station",
+    "first_seen": "2026-12-22"
+  },
+  "go.vansh.nyc/276": {
+    "title": "AI & Systems Integration Coordinator",
+    "url": "https://go.vansh.nyc/276",
+    "company": "Fit Franchise Brands",
+    "first_seen": "2026-12-22"
   }
 }

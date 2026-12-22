@@ -1,36 +1,60 @@
-# Job watcher, new roles, 2026-12-21 19:02 UTC
+# Job watcher, new roles, 2026-12-22 01:29 UTC
 
-## Clera
-- [Founding Engineer, AI Platform](https://jobs.ashbyhq.com/Clera/ce76aa1b-803b-4fe5-a37e-29e3a3485d1c) (San Francisco). published 2026-12-21 (Ashby original date, not freshness). OPT/sponsor language; yoe 2+
+## Verisk
+- [Data Analyst - Commercial Property Insurance Programs](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) (Jersey City, NJ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## ION Group
-- [New Grad 2027: Software Developer, Leadership Development Program](https://go.vansh.nyc/26G) (Uniondale, NY). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+## Yunex Traffic
+- [Graduate Production Data Engineer](https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors) (Dorset, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Texas A&M University System
-- [Software Applications Developer 1](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1) (College Station, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## UMRF Ventures Website
+- [Associate AI Solutions Developer](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) (Memphis, TN). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Elliott Davis
-- [Associate Data Engineer](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) (Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## CapTech Consulting
+- [New Grad 2027: Data Engineering Associate Consultant](https://go.vansh.nyc/277) (Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA). today (+2). entry-level title; NO-SPONSOR language (tracker); no body, screen manually; via vanshb03 New-Grad tracker
+- [Data Engineering Associate Consultant](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097) (Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Greenwood Village South
-- [Data Engineering Associate](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985) (Des Moines, IA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Churchill Downs
+- [Junior Data Analyst](https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors) (Louisville, KY). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Trane Technologies
-- [Accelerated Development Program - AI & Analytics](https://careers.tranetechnologies.com/global/en/job/JR-7594) (Davidson, NC). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## JSL Technologies
+- [Entry Level Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662) (Port Hueneme, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Texas A&M University - College Station
-- [Software Applications Developer 1](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) (College Station, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Alloy Partners
+- [Software Engineer - Digital Health & AI](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) (Atlanta, GA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## State of Georgia
-- [Data Engineer 1](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) (Atlanta, GA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Fit Franchise Brands
+- [AI & Systems Integration Coordinator](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator) (Manalapan Township, NJ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Stripe
-- [Backend Engineer, Datalake](https://stripe.com/jobs/search?gh_jid=8318745) (Dublin). today (+2). yoe 2+/6+; non-US
+## NVIDIA
+- [New Grad: Developer Technology Engineer, AI (Master's)](https://go.vansh.nyc/26Z) (Salt Lake City, UT, Austin, TX, Redmond, WA, Santa Clara, CA, Durham, NC, Boulder, CO). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
 
-## Palisade Research
-- [Research Associate](https://jobs.ashbyhq.com/palisade-research/6fb3f2f3-8975-4d85-ba5e-0255a8eededf/application?embed=true) (Berkeley, CA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## EDC Engineering Design Consultants
+- [Junior AI Developer](https://edcengineering.bamboohr.com/careers/147/) (İstanbul, Türkiye, Ireland, United Kingdom). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Weekday AI
-- [Associate Forward Deployed Engineer](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) (Remote in USA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Catalis
+- [Data Migration Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4642272) (Edmonton, AB, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-Filter drops this run. no-domain-match=5407, excluded:senior=922, excluded:staff=552, no-entry-signal(big-board)=510, excluded:manager=470, excluded-company=411, tracker-category:Hardware=245, excluded:architect=243, excluded:intern=196, too-senior-yoe:3+=195, too-senior-yoe:5+=192, degree-no-bachelors=190, excluded:sr=183, excluded:lead=136
+## Meow
+- [Software Engineer](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true) (NYC | New York, NY). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## tastytrade
+- [Junior Software Engineer](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) (Chicago, IL). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Royal Bank of Canada
+- [Machine Learning Software Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033) (Montreal, QC, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+- [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) (Toronto, ON, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## Tastylive
+- [Junior Software Engineer](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) (Chicago, IL). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## CenturyLink
+- [Software Engineer 2](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) (San Jose, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [Software Engineer 2 - AI-Native Development & Rapid Prototyping](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) (Remote in USA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## PURIS
+- [Business Intelligence Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) (Minneapolis, MN). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Everlaw
+- [Software Engineer 1](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) (Oakland, CA). 111d (-2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5429, excluded:senior=925, excluded:staff=551, no-entry-signal(big-board)=510, excluded:manager=468, excluded-company=410, tracker-category:Hardware=243, excluded:architect=242, excluded:intern=202, too-senior-yoe:3+=195, too-senior-yoe:5+=192, degree-no-bachelors=190, excluded:sr=176, excluded:lead=148
