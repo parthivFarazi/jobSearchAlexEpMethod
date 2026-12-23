@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-23T10:09Z"
+    "last_run": "2026-12-23T17:23Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22835,6 +22835,108 @@
     "title": "AI-First Fullstack Developer",
     "url": "https://go.vansh.nyc/27V",
     "company": "Zendrop",
+    "first_seen": "2026-12-23"
+  },
+  "ashby:d1521d56-d101-4738-b74a-cec551ecf309": {
+    "title": "Solutions Engineer - Velocity Accounts",
+    "url": "https://jobs.ashbyhq.com/amplitude/d1521d56-d101-4738-b74a-cec551ecf309",
+    "company": "Amplitude",
+    "first_seen": "2026-12-23"
+  },
+  "ashby:8660bfad-4d8b-476b-9389-246f180210ec": {
+    "title": "Founding Growth",
+    "url": "https://jobs.ashbyhq.com/Clera/8660bfad-4d8b-476b-9389-246f180210ec",
+    "company": "Clera",
+    "first_seen": "2026-12-23"
+  },
+  "ashby:938fe799-b37d-42cb-9552-fb978f6fcf6c": {
+    "title": "Platform Engineer (Kubernetes)",
+    "url": "https://jobs.ashbyhq.com/Clera/938fe799-b37d-42cb-9552-fb978f6fcf6c",
+    "company": "Clera",
+    "first_seen": "2026-12-23"
+  },
+  "ashby:9cda058b-8b04-4214-b2f8-a38794985b64": {
+    "title": "Graduate Software Developer - IT Services",
+    "url": "https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application?embed=true",
+    "company": "Sophos",
+    "first_seen": "2026-12-23"
+  },
+  "careers.aflac.com/job/it-data-engineer-i-(aillm's)-ga-31999/1459299500": {
+    "title": "IT Data Engineer 1 - AI/LLM",
+    "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+    "company": "Aflac",
+    "first_seen": "2026-12-23"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4738154": {
+    "title": "Analyst – Junior Software Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154",
+    "company": "Immersion Consulting",
+    "first_seen": "2026-12-23"
+  },
+  "edel.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2001/job/24582": {
+    "title": "Software Engineer",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582",
+    "company": "Fortinet",
+    "first_seen": "2026-12-23"
+  },
+  "wd:jr10264": {
+    "title": "Junior Applied AI Engineer",
+    "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/Junior-Applied-AI-Engineer_JR10264",
+    "company": "Frontier Economics",
+    "first_seen": "2026-12-23"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4429904": {
+    "title": "Software Engineer 1 - AI/ML",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904",
+    "company": "Nokia Federal Solutions",
+    "first_seen": "2026-12-23"
+  },
+  "workable:2c18aa5625": {
+    "title": "Graduate Software Engineer",
+    "url": "https://apply.workable.com/grayce/j/2C18AA5625/apply",
+    "company": "Grayce",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r2069479": {
+    "title": "Associate Software Engineer",
+    "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479",
+    "company": "Dow Chemical Company",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r-2734440-2": {
+    "title": "Software Engineer 2",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2",
+    "company": "Walmart",
+    "first_seen": "2026-12-23"
+  },
+  "starbucks.eightfold.ai/careers/job/481082499488": {
+    "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
+    "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+    "company": "Starbucks",
+    "first_seen": "2026-12-23"
+  },
+  "careers.chobani.com/job/new-york-data-analytics-associate-ny-10001/1460995500": {
+    "title": "Data Analytics Associate",
+    "url": "https://careers.chobani.com/job/New-York-Data-Analytics-Associate-NY-10001/1460995500/?ats=successfactors",
+    "company": "Chobani",
+    "first_seen": "2026-12-23"
+  },
+  "cdcn.avature.net/careers/jobdetail/10148": {
+    "title": "IT Data Engineer 1",
+    "url": "https://cdcn.avature.net/careers/JobDetail/10148",
+    "company": "Consumer Direct Care Network",
+    "first_seen": "2026-12-23"
+  },
+  "wd:423909-1": {
+    "title": "Assistant Software Engineer - Data Systems",
+    "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1",
+    "company": "Argonne National Laboratory",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/286": {
+    "title": "DevOps Developer",
+    "url": "https://go.vansh.nyc/286",
+    "company": "Lacework",
     "first_seen": "2026-12-23"
   }
 }
