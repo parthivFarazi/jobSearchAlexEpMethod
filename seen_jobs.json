@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-23T17:23Z"
+    "last_run": "2026-12-23T23:00Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22937,6 +22937,120 @@
     "title": "DevOps Developer",
     "url": "https://go.vansh.nyc/286",
     "company": "Lacework",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r10019-1": {
+    "title": "Associate Data Scientist - Graduate Development Program",
+    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1",
+    "company": "Great American Insurance Company",
+    "first_seen": "2026-12-23"
+  },
+  "wd:184851": {
+    "title": "Application Engineer 1",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Application-Engineer---I_184851",
+    "company": "Vanguard",
+    "first_seen": "2026-12-23"
+  },
+  "wd:jr7560": {
+    "title": "Business Analyst New Grad - Data & Analytics",
+    "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560",
+    "company": "BDO Canada",
+    "first_seen": "2026-12-23"
+  },
+  "siemens.avature.net/en_us/externaljobs/jobdetail/534061": {
+    "title": "Software Engineer - C++ / Digital Logic Design",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/534061",
+    "company": "Siemens",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r2621677-1": {
+    "title": "Engineer 1 - Full-Stack Engineering",
+    "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--Full-Stack-Engineering_R2621677-1",
+    "company": "Cencora",
+    "first_seen": "2026-12-23"
+  },
+  "wd:jr0290324": {
+    "title": "GPU Software Development Engineer",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+    "company": "Intel",
+    "first_seen": "2026-12-23"
+  },
+  "gembaadvantage.pinpointhq.com/en/postings/1bc87503-81ec-435a-b93e-325c0abca03e": {
+    "title": "Software Engineer",
+    "url": "https://gembaadvantage.pinpointhq.com/en/postings/1bc87503-81ec-435a-b93e-325c0abca03e?ats=pinpointhq",
+    "company": "Gemba Advantage",
+    "first_seen": "2026-12-23"
+  },
+  "wd:jr26120149": {
+    "title": "Associate Data Scientist",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Associate-Data-Scientist_JR26120149",
+    "company": "Manulife Financial",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r0016578": {
+    "title": "Junior Data Scientist",
+    "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578",
+    "company": "Deluxe Media",
+    "first_seen": "2026-12-23"
+  },
+  "gh:4567394009": {
+    "title": "Machine Learning Engineer New Grad - Features",
+    "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+    "company": "Cognitiv",
+    "first_seen": "2026-12-23"
+  },
+  "lever:48aee321-77e5-41f2-b847-06274c190c28": {
+    "title": "Production Programmer – Entry Level SQL Developer",
+    "url": "https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply",
+    "company": "Datalab USA",
+    "first_seen": "2026-12-23"
+  },
+  "wd:jr1279-1": {
+    "title": "Software Engineer 1",
+    "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
+    "company": "GreatAmerica Financial Services",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r10019": {
+    "title": "Associate Data Scientist - Graduate Development Program",
+    "url": "https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019",
+    "company": "National Interstate Insurance",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/28d": {
+    "title": "Software Engineer, Associate",
+    "url": "https://go.vansh.nyc/28d",
+    "company": "HII",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/28e": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/28e",
+    "company": "Teradyne",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/28j": {
+    "title": "New Grad 2027: Machine Learning Engineer, Features",
+    "url": "https://go.vansh.nyc/28j",
+    "company": "Cognitiv",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/28k": {
+    "title": "Full Stack Developer (Master's)",
+    "url": "https://go.vansh.nyc/28k",
+    "company": "neurohire.ai",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/28l": {
+    "title": "New Grad: AI Forward Deployed Engineer",
+    "url": "https://go.vansh.nyc/28l",
+    "company": "Databricks",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/28n": {
+    "title": "Full-Stack Software Engineer",
+    "url": "https://go.vansh.nyc/28n",
+    "company": "PlanetiQ",
     "first_seen": "2026-12-23"
   }
 }
