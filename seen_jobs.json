@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-22T22:01Z"
+    "last_run": "2026-12-23T02:25Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -22776,5 +22776,65 @@
     "url": "https://go.vansh.nyc/27z",
     "company": "Fortinet",
     "first_seen": "2026-12-22"
+  },
+  "wd:1676622-1": {
+    "title": "Data Analyst 1 Healthcare Analytics",
+    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
+    "company": "Centene",
+    "first_seen": "2026-12-23"
+  },
+  "wd:jr2031572": {
+    "title": "Software Engineer New Grad - Full Stack",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-23"
+  },
+  "amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us": {
+    "title": "Software Engineer Early Career - AWS Data Services",
+    "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+    "company": "Amazon",
+    "first_seen": "2026-12-23"
+  },
+  "tangramflex.bamboohr.com/careers/157": {
+    "title": "Software Engineer 1",
+    "url": "https://tangramflex.bamboohr.com/careers/157/",
+    "company": "Tangram Flex",
+    "first_seen": "2026-12-23"
+  },
+  "medicuseconomics.bamboohr.com/careers/66": {
+    "title": "Early-Career Health Data Analyst Using R",
+    "url": "https://medicuseconomics.bamboohr.com/careers/66/",
+    "company": "Medicus Economics",
+    "first_seen": "2026-12-23"
+  },
+  "zendrop.bamboohr.com/careers/53": {
+    "title": "AI-First Fullstack Developer – Early Career",
+    "url": "https://zendrop.bamboohr.com/careers/53/",
+    "company": "Zendrop",
+    "first_seen": "2026-12-23"
+  },
+  "wd:r20451": {
+    "title": "Software Developer 1",
+    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
+    "company": "Iowa State University",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/27f": {
+    "title": "New Grad 2027: Software Development Engineer, AWS Data Services",
+    "url": "https://go.vansh.nyc/27F",
+    "company": "Amazon",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/27p": {
+    "title": "New Grad 2027: Accelerated Development Program – AI & Analytics",
+    "url": "https://go.vansh.nyc/27P",
+    "company": "Trane Technologies",
+    "first_seen": "2026-12-23"
+  },
+  "go.vansh.nyc/27v": {
+    "title": "AI-First Fullstack Developer",
+    "url": "https://go.vansh.nyc/27V",
+    "company": "Zendrop",
+    "first_seen": "2026-12-23"
   }
 }
