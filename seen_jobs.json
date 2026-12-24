@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-24T18:47Z"
+    "last_run": "2026-12-24T23:29Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23183,6 +23183,96 @@
     "title": "Junior Data Scientist",
     "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580",
     "company": "Deluxe Media",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr-2604457": {
+    "title": "Data Systems and Automation Analyst",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457",
+    "company": "GlobalFoundries",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr100001": {
+    "title": "AI Automation Engineer",
+    "url": "https://brixmor.wd504.myworkdayjobs.com/External_Career/job/Conshohocken-PA/AI-Automation-Engineer_JR100001",
+    "company": "Brixmor Property Group",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr101430-1": {
+    "title": "Data Analyst",
+    "url": "https://nmhs.wd108.myworkdayjobs.com/NMHS/job/NMMC---Tupelo/ANALYST--DATA_JR101430-1",
+    "company": "North Mississippi Health Services",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr104830": {
+    "title": "Software Engineer",
+    "url": "https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830",
+    "company": "PL Marketing",
+    "first_seen": "2026-12-24"
+  },
+  "wd:1220543-3": {
+    "title": "Software Engineer 1",
+    "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr213326": {
+    "title": "Engineer 1",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326",
+    "company": "CareBridge",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr100302": {
+    "title": "Utility Data Analysis - Energy & Sustainability, Work-Study",
+    "url": "https://nsu.wd501.myworkdayjobs.com/nsu/job/Main-Campus/Utility-Data-Analysis---Energy---Sustainability---Work-Study_JR100302",
+    "company": "Norfolk State University",
+    "first_seen": "2026-12-24"
+  },
+  "amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us": {
+    "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+    "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+    "company": "Amazon",
+    "first_seen": "2026-12-24"
+  },
+  "jobs.ea.com/en_us/careers/jobdetail/software-engineer-ea-sports-academy/216981": {
+    "title": "Software Engineer Academy",
+    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981",
+    "company": "Electronic Arts",
+    "first_seen": "2026-12-24"
+  },
+  "jobs.gainwelltechnologies.com/job/any-city-associate-software-developer-tx-99999/1460540200": {
+    "title": "Associate Software Developer",
+    "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
+    "company": "Gainwell Technologies",
+    "first_seen": "2026-12-24"
+  },
+  "jobs.smartrecruiters.com/derextechnologiesinc/744000168914502": {
+    "title": "Hyland OnBase Developer",
+    "url": "https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502",
+    "company": "Derex Technologies",
+    "first_seen": "2026-12-24"
+  },
+  "go.vansh.nyc/28w": {
+    "title": "New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning",
+    "url": "https://go.vansh.nyc/28W",
+    "company": "Amazon",
+    "first_seen": "2026-12-24"
+  },
+  "go.vansh.nyc/28z": {
+    "title": "New Grad 2027: Software Engineer Academy",
+    "url": "https://go.vansh.nyc/28Z",
+    "company": "Electronic Arts",
+    "first_seen": "2026-12-24"
+  },
+  "wd:1220543-2": {
+    "title": "Software Engineer 1",
+    "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2",
+    "company": "Hewlett Packard Enterprise",
+    "first_seen": "2026-12-24"
+  },
+  "wd:1220543": {
+    "title": "Software Engineer 1",
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543",
+    "company": "Hewlett Packard Enterprise",
     "first_seen": "2026-12-24"
   }
 }
