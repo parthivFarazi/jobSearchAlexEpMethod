@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-23T23:00Z"
+    "last_run": "2026-12-24T03:19Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23052,5 +23052,65 @@
     "url": "https://go.vansh.nyc/28n",
     "company": "PlanetiQ",
     "first_seen": "2026-12-23"
+  },
+  "wd:jr1086388": {
+    "title": "Junior Full Stack Software Engineer",
+    "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388",
+    "company": "Broadridge",
+    "first_seen": "2026-12-24"
+  },
+  "wd:0000041860": {
+    "title": "Software Engineer 1",
+    "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860",
+    "company": "Genuine Parts Company",
+    "first_seen": "2026-12-24"
+  },
+  "wd:r262568": {
+    "title": "Software Engineer 1 - Financial Crimes",
+    "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568",
+    "company": "Frost",
+    "first_seen": "2026-12-24"
+  },
+  "gh:4531059009": {
+    "title": "Researcher",
+    "url": "https://job-boards.greenhouse.io/civitech/jobs/4531059009",
+    "company": "Civitech",
+    "first_seen": "2026-12-24"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4754796": {
+    "title": "Junior Software Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796",
+    "company": "Soleo Health",
+    "first_seen": "2026-12-24"
+  },
+  "careers.chsinc.com/job/inver-grove-heights-data-engineer,-associate-mn-55077-1721/1461159000": {
+    "title": "Data Engineer - Associate",
+    "url": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors",
+    "company": "CHS",
+    "first_seen": "2026-12-24"
+  },
+  "hdjq.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/26014844": {
+    "title": "Software Developer - C#/.NET",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844",
+    "company": "Emerson Electric",
+    "first_seen": "2026-12-24"
+  },
+  "unitedmailingservices.bamboohr.com/careers/48": {
+    "title": "Entry-Level Data Analyst",
+    "url": "https://unitedmailingservices.bamboohr.com/careers/48/",
+    "company": "United Mailing Services",
+    "first_seen": "2026-12-24"
+  },
+  "go.vansh.nyc/28c": {
+    "title": "New Grad 2027: Business Systems and Tools Specialist, Leadership Development Program",
+    "url": "https://go.vansh.nyc/28C",
+    "company": "Westinghouse Electric Company",
+    "first_seen": "2026-12-24"
+  },
+  "go.vansh.nyc/28f": {
+    "title": "GPU Software Development Engineer",
+    "url": "https://go.vansh.nyc/28F",
+    "company": "Intel",
+    "first_seen": "2026-12-24"
   }
 }
