@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-24T11:32Z"
+    "last_run": "2026-12-24T18:47Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23153,6 +23153,36 @@
     "title": "AI Engineer",
     "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035",
     "company": "Axos Bank",
+    "first_seen": "2026-12-24"
+  },
+  "ashby:780a113e-b96c-49d9-93b7-8318cb05d66f": {
+    "title": "Research Engineer, Synthetic Data",
+    "url": "https://jobs.ashbyhq.com/Clera/780a113e-b96c-49d9-93b7-8318cb05d66f",
+    "company": "Clera",
+    "first_seen": "2026-12-24"
+  },
+  "ashby:9691c929-7d9d-4208-a8c4-0acc840ede20": {
+    "title": "Research Engineer, Benchmarks",
+    "url": "https://jobs.ashbyhq.com/Clera/9691c929-7d9d-4208-a8c4-0acc840ede20",
+    "company": "Clera",
+    "first_seen": "2026-12-24"
+  },
+  "ashby:20b1f124-6d07-4d72-a56f-a0a1c435cc00": {
+    "title": "US Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/20b1f124-6d07-4d72-a56f-a0a1c435cc00",
+    "company": "Clera",
+    "first_seen": "2026-12-24"
+  },
+  "wd:req-13161": {
+    "title": "Software Engineer - Fraud Detection",
+    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161",
+    "company": "Q2",
+    "first_seen": "2026-12-24"
+  },
+  "wd:r0016580": {
+    "title": "Junior Data Scientist",
+    "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580",
+    "company": "Deluxe Media",
     "first_seen": "2026-12-24"
   }
 }
