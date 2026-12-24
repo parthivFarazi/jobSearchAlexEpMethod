@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-24T03:19Z"
+    "last_run": "2026-12-24T11:32Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23111,6 +23111,48 @@
     "title": "GPU Software Development Engineer",
     "url": "https://go.vansh.nyc/28F",
     "company": "Intel",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr6032-1": {
+    "title": "AI Engineer",
+    "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1",
+    "company": "Axos Bank",
+    "first_seen": "2026-12-24"
+  },
+  "ashby:7fdbbb66-e55d-4dce-855f-bc62398dc003": {
+    "title": "AI/ML Engineer",
+    "url": "https://jobs.ashbyhq.com/dulo-technologies/7fdbbb66-e55d-4dce-855f-bc62398dc003/application?embed=true",
+    "company": "Dulo",
+    "first_seen": "2026-12-24"
+  },
+  "ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56": {
+    "title": "Applied AI Engineer",
+    "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+    "company": "Lilac Solutions",
+    "first_seen": "2026-12-24"
+  },
+  "amazon.jobs/en/jobs/10599912/software-engineer-i-commerce": {
+    "title": "Software Engineer 1 - Commerce",
+    "url": "https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
+    "company": "Amazon",
+    "first_seen": "2026-12-24"
+  },
+  "gh:4453394009": {
+    "title": "Forward Deployed Robotics Engineer",
+    "url": "https://nimble.ai/careers?gh_jid=4453394009",
+    "company": "Nimble Robotics",
+    "first_seen": "2026-12-24"
+  },
+  "amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us": {
+    "title": "Systems Development Engineer",
+    "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+    "company": "Amazon",
+    "first_seen": "2026-12-24"
+  },
+  "wd:jr6035": {
+    "title": "AI Engineer",
+    "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035",
+    "company": "Axos Bank",
     "first_seen": "2026-12-24"
   }
 }
