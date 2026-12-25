@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-24T23:29Z"
+    "last_run": "2026-12-25T06:08Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23274,5 +23274,35 @@
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543",
     "company": "Hewlett Packard Enterprise",
     "first_seen": "2026-12-24"
+  },
+  "ats.rippling.com/luther-seminary-job-board/jobs/f254d252-0b86-4a62-8e92-ba5e12ec41f3": {
+    "title": "Institutional Research Analyst",
+    "url": "https://ats.rippling.com/luther-seminary-job-board/jobs/f254d252-0b86-4a62-8e92-ba5e12ec41f3",
+    "company": "Luther Seminary",
+    "first_seen": "2026-12-25"
+  },
+  "wd:r0008165": {
+    "title": "Robotics Teleoperator",
+    "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165",
+    "company": "Welocalize",
+    "first_seen": "2026-12-25"
+  },
+  "gh:4562784009": {
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+    "company": "Nova Biomedical",
+    "first_seen": "2026-12-25"
+  },
+  "wd108.myworkdaysite.com/recruiting/tepa/tepa/job/alexandria-va---office/application-developer_r-00340": {
+    "title": "Application Developer",
+    "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340",
+    "company": "Tepa",
+    "first_seen": "2026-12-25"
+  },
+  "ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca": {
+    "title": "Junior Software Engineer",
+    "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+    "company": "Decision Technologies",
+    "first_seen": "2026-12-25"
   }
 }
