@@ -1,15 +1,46 @@
-# Job watcher, new roles, 2026-12-25 13:53 UTC
+# Job watcher, new roles, 2026-12-25 19:52 UTC
 
-## Deaconess Health System
-- [Practice Coordinator - Benefit Solutions](https://deaconess.rec.pro.ukg.net/DEA1005DEAC/JobBoard/a1f943e7-8d4d-4348-bf5e-4664f78d3abb/OpportunityDetail?opportunityId=f51d2eb2-53f5-4c7e-8a38-92e412e064c8) (Evansville, IN). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## University of Arizona
+- [Research Analyst - Radiology & Imaging Sci](https://arizona.csod.com/ux/ats/careersite/4/requisition/27242/application?c=arizona) (Tucson, AZ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Stanford University
-- [Research Data Analyst](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819) (Washington, DC, Stanford, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## CleanSlate Technology Group
+- [Associate AI/Machine Learning Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513) (Austin, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [Associate Data Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996) (Austin, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## University of Redlands
-- [Data Analyst - Inland Empire Mental Health Training & Integration Center](https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c) (Redlands, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## OPEX
+- [Unreal Engine C++ Developer - Warehouse Automation](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) (Moorestown, NJ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Atlantic Bay Mortgage Group
-- [AI Solutions Consultant](https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0) (Virginia Beach, VA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## University of South Florida
+- [Statistical Data Analyst (Master's)](https://go.vansh.nyc/29u) (Tampa, FL). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
 
-Filter drops this run. no-domain-match=5353, excluded:senior=928, excluded:staff=559, no-entry-signal(big-board)=498, excluded:manager=460, excluded-company=403, excluded:architect=238, tracker-category:Hardware=236, excluded:intern=197, too-senior-yoe:3+=191, too-senior-yoe:5+=188, degree-no-bachelors=188, excluded:sr=172, excluded:lead=141
+## Clera
+- [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/62c0acf7-266d-484e-9725-39eae0623089) (San Francisco). published 2026-12-25 (Ashby original date, not freshness). yoe 2+/8+
+
+## BDO Canada
+- [New Grad: Business Analyst, Data & Analytics](https://go.vansh.nyc/29s) (Toronto, Canada, Calgary, Canada, Oakville, Canada, Ottawa, Canada, Vancouver, Canada, Halifax Regional Municipality, Canada). today (+2). entry-level title; no body, screen manually; non-US; via vanshb03 New-Grad tracker
+
+## Siemens
+- [Numerical Software Engineer](https://siemens.avature.net/en_US/externaljobs/JobDetail/532012) (Cambridge, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+
+## Ipsos
+- [Research Analyst - Channel Performance](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9483) (Montreal, QC, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+- [Research Analyst - Online Communities](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682) (Chicago, IL, NYC, Cincinnati, OH). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [Research Analyst - Global Modeling Unit](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409) (Chicago, IL, Culver City, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+- [Research Analyst](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325) (Washington, DC, Chicago, IL, Troy, MI, Norwalk, CT, NYC, Cincinnati, OH). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## PennEngineering
+- [AI and Data Rotational Engineer - AI & Data](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001228682906) (Danboro, PA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## IBM
+- [Associate Data Engineer - AI & Analytics](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429) (Buffalo, NY). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Veregy
+- [Energy Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48&requisitionId=9201302533317_48) (Hoffman Estates, IL). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## The Manitowoc Company
+- [Software Engineer 1](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369) (Shady Grove, PA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## Genuine Parts Company
+- [PIM Data Analyst](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892) (Birmingham, AL). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+Filter drops this run. no-domain-match=5349, excluded:senior=924, excluded:staff=558, no-entry-signal(big-board)=500, excluded:manager=461, excluded-company=403, excluded:architect=238, tracker-category:Hardware=238, excluded:intern=197, too-senior-yoe:5+=188, too-senior-yoe:3+=188, degree-no-bachelors=188, excluded:sr=172, excluded:lead=143
