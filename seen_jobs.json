@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-25T06:08Z"
+    "last_run": "2026-12-25T13:53Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23303,6 +23303,30 @@
     "title": "Junior Software Engineer",
     "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
     "company": "Decision Technologies",
+    "first_seen": "2026-12-25"
+  },
+  "abmgrp.rec.pro.ukg.net/atl1013abmg/jobboard/011a3f2d-a5cb-41dd-9381-960336b9c020/opportunitydetail": {
+    "title": "AI Solutions Consultant",
+    "url": "https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0",
+    "company": "Atlantic Bay Mortgage Group",
+    "first_seen": "2026-12-25"
+  },
+  "deaconess.rec.pro.ukg.net/dea1005deac/jobboard/a1f943e7-8d4d-4348-bf5e-4664f78d3abb/opportunitydetail": {
+    "title": "Practice Coordinator - Benefit Solutions",
+    "url": "https://deaconess.rec.pro.ukg.net/DEA1005DEAC/JobBoard/a1f943e7-8d4d-4348-bf5e-4664f78d3abb/OpportunityDetail?opportunityId=f51d2eb2-53f5-4c7e-8a38-92e412e064c8",
+    "company": "Deaconess Health System",
+    "first_seen": "2026-12-25"
+  },
+  "careersearch.stanford.edu/hcmui/candidateexperience/en/sites/stanford/job/201819": {
+    "title": "Research Data Analyst",
+    "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819",
+    "company": "Stanford University",
+    "first_seen": "2026-12-25"
+  },
+  "recruiting2.ultipro.com/uni1089uor/jobboard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/opportunitydetail": {
+    "title": "Data Analyst - Inland Empire Mental Health Training & Integration Center",
+    "url": "https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c",
+    "company": "University of Redlands",
     "first_seen": "2026-12-25"
   }
 }
