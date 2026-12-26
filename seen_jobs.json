@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-25T19:52Z"
+    "last_run": "2026-12-26T00:03Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23436,5 +23436,59 @@
     "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Glasgow/Data---AI-Engineer_R00374265",
     "company": "Accenture",
     "first_seen": "2026-12-25"
+  },
+  "wd:req002559": {
+    "title": "Associate AI Engineer",
+    "url": "https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559",
+    "company": "PHI Aviation",
+    "first_seen": "2026-12-26"
+  },
+  "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/35748": {
+    "title": "Workforce Engineer Entry Level",
+    "url": "https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35748",
+    "company": "Baptist Memorial Health Care",
+    "first_seen": "2026-12-26"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4717504": {
+    "title": "Associate Software Developer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504",
+    "company": "Spatial Front",
+    "first_seen": "2026-12-26"
+  },
+  "planetiq.breezy.hr/p/5df2cc644ea5/apply": {
+    "title": "Entry-Level Full-Stack Software Engineer",
+    "url": "https://planetiq.breezy.hr/p/5df2cc644ea5/apply",
+    "company": "PlanetiQ",
+    "first_seen": "2026-12-26"
+  },
+  "recruiting2.ultipro.com/sou1015sfbci/jobboard/25308240-204c-4c57-89bf-9a92df4b9d33/opportunitydetail": {
+    "title": "Software Developer Associate",
+    "url": "https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=4ce62745-fe0b-4bf5-a030-1d41c0240722",
+    "company": "Southern Farm Bureau Casualty Insurance Company",
+    "first_seen": "2026-12-26"
+  },
+  "careers.deloitte.ca/job/toronto,-on-tech-&-transformation-engineering-new-grad-2027-multiple-locations-on-m5h-0a9/1455672100": {
+    "title": "Tech & Transformation New Grad - Engineering",
+    "url": "https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors",
+    "company": "Deloitte",
+    "first_seen": "2026-12-26"
+  },
+  "careers.deloitte.ca/job/toronto,-on-technologie-et-transformation-eai&d-ing%c3%a9nierie-nouveaux-dipl%c3%b4m%c3%a9s-de-2027-1-on-m5h-0a9/1455672200": {
+    "title": "Engineering New Grad - EAI&D",
+    "url": "https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors",
+    "company": "Deloitte",
+    "first_seen": "2026-12-26"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/3920699": {
+    "title": "Junior Data Analyst/Developer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699",
+    "company": "JANSON",
+    "first_seen": "2026-12-26"
+  },
+  "recruiting.ultipro.com/mas1013mhe/jobboard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/opportunitydetail": {
+    "title": "Junior Software Engineer",
+    "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
+    "company": "Britebound",
+    "first_seen": "2026-12-26"
   }
 }

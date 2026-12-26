@@ -1,46 +1,28 @@
-# Job watcher, new roles, 2026-12-25 19:52 UTC
+# Job watcher, new roles, 2026-12-26 00:03 UTC
 
-## University of Arizona
-- [Research Analyst - Radiology & Imaging Sci](https://arizona.csod.com/ux/ats/careersite/4/requisition/27242/application?c=arizona) (Tucson, AZ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Britebound
+- [Junior Software Engineer](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627) (Boston, MA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## CleanSlate Technology Group
-- [Associate AI/Machine Learning Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513) (Austin, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [Associate Data Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996) (Austin, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Deloitte
+- [Tech & Transformation New Grad - Engineering](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) (Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+- [Engineering New Grad - EAI&D](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) (Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada). today (+2). entry-level title; no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## OPEX
-- [Unreal Engine C++ Developer - Warehouse Automation](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) (Moorestown, NJ). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## JANSON
+- [Junior Data Analyst/Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699) (Killeen, TX). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## University of South Florida
-- [Statistical Data Analyst (Master's)](https://go.vansh.nyc/29u) (Tampa, FL). today (+2). no body, screen manually; via vanshb03 New-Grad tracker
+## PHI Aviation
+- [Associate AI Engineer](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559) (Lafayette, LA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Clera
-- [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/62c0acf7-266d-484e-9725-39eae0623089) (San Francisco). published 2026-12-25 (Ashby original date, not freshness). yoe 2+/8+
+## Baptist Memorial Health Care
+- [Workforce Engineer Entry Level](https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35748) (Memphis, TN). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## BDO Canada
-- [New Grad: Business Analyst, Data & Analytics](https://go.vansh.nyc/29s) (Toronto, Canada, Calgary, Canada, Oakville, Canada, Ottawa, Canada, Vancouver, Canada, Halifax Regional Municipality, Canada). today (+2). entry-level title; no body, screen manually; non-US; via vanshb03 New-Grad tracker
+## Spatial Front
+- [Associate Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504) (Arlington County, Arlington, VA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Siemens
-- [Numerical Software Engineer](https://siemens.avature.net/en_US/externaljobs/JobDetail/532012) (Cambridge, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
+## PlanetiQ
+- [Entry-Level Full-Stack Software Engineer](https://planetiq.breezy.hr/p/5df2cc644ea5/apply) (Golden, CO). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Ipsos
-- [Research Analyst - Channel Performance](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9483) (Montreal, QC, Canada). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
-- [Research Analyst - Online Communities](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682) (Chicago, IL, NYC, Cincinnati, OH). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [Research Analyst - Global Modeling Unit](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409) (Chicago, IL, Culver City, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-- [Research Analyst](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325) (Washington, DC, Chicago, IL, Troy, MI, Norwalk, CT, NYC, Cincinnati, OH). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Southern Farm Bureau Casualty Insurance Company
+- [Software Developer Associate](https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=4ce62745-fe0b-4bf5-a030-1d41c0240722) (Cayce, SC, Little Rock, AR, Baton Rouge, LA, Ridgeland, MS). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## PennEngineering
-- [AI and Data Rotational Engineer - AI & Data](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001228682906) (Danboro, PA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## IBM
-- [Associate Data Engineer - AI & Analytics](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429) (Buffalo, NY). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Veregy
-- [Energy Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48&requisitionId=9201302533317_48) (Hoffman Estates, IL). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## The Manitowoc Company
-- [Software Engineer 1](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369) (Shady Grove, PA). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-## Genuine Parts Company
-- [PIM Data Analyst](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892) (Birmingham, AL). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
-
-Filter drops this run. no-domain-match=5349, excluded:senior=924, excluded:staff=558, no-entry-signal(big-board)=500, excluded:manager=461, excluded-company=403, excluded:architect=238, tracker-category:Hardware=238, excluded:intern=197, too-senior-yoe:5+=188, too-senior-yoe:3+=188, degree-no-bachelors=188, excluded:sr=172, excluded:lead=143
+Filter drops this run. no-domain-match=5356, excluded:senior=925, excluded:staff=558, no-entry-signal(big-board)=500, excluded:manager=461, excluded-company=436, tracker-category:Hardware=240, excluded:architect=238, excluded:intern=198, too-senior-yoe:5+=188, too-senior-yoe:3+=188, degree-no-bachelors=188, excluded:sr=172, excluded:lead=143
