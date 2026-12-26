@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-26T18:08Z"
+    "last_run": "2026-12-26T21:54Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23885,6 +23885,24 @@
     "title": "Associate Software Engineer",
     "url": "https://go.vansh.nyc/2aB",
     "company": "Huntington Ingalls Industries",
+    "first_seen": "2026-12-26"
+  },
+  "governmentjobs.com/careers/fulton/jobs/5587689-0": {
+    "title": "Geospatial Systems Analyst 1",
+    "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+    "company": "Fulton County, Georgia",
+    "first_seen": "2026-12-26"
+  },
+  "paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223": {
+    "title": "Web Developer / Graphics Design Specialist",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223",
+    "company": "People, Technology and Processes",
+    "first_seen": "2026-12-26"
+  },
+  "paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236": {
+    "title": "Automotive Diagnostic Software Engineer",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236",
+    "company": "Isuzu North America Corporation",
     "first_seen": "2026-12-26"
   }
 }
