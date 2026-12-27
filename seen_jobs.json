@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-27T08:53Z"
+    "last_run": "2026-12-27T16:15Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23933,6 +23933,42 @@
     "title": "Research Scientist - Experience Intelligence",
     "url": "https://jobs.smartrecruiters.com/Dominos/744000169020283",
     "company": "Domino's",
+    "first_seen": "2026-12-27"
+  },
+  "jobs.engie.com/job/iowa-city-data-analyst-i-ia-52240/1381144755": {
+    "title": "Data Analyst 1",
+    "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors",
+    "company": "ENGIE",
+    "first_seen": "2026-12-27"
+  },
+  "workable:1a2c5e6d86": {
+    "title": "Junior Backend Engineer - Platform",
+    "url": "https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply",
+    "company": "Bask Health",
+    "first_seen": "2026-12-27"
+  },
+  "workable:007cbe9f1d": {
+    "title": "Junior Backend Engineer",
+    "url": "https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply",
+    "company": "Bask Health",
+    "first_seen": "2026-12-27"
+  },
+  "workable:a48e0f40ea": {
+    "title": "Junior Full Stack Engineer - Merchant Tools",
+    "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply",
+    "company": "Bask Health",
+    "first_seen": "2026-12-27"
+  },
+  "gh:4568478009": {
+    "title": "Data Engineer",
+    "url": "https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009",
+    "company": "FedWriters",
+    "first_seen": "2026-12-27"
+  },
+  "go.vansh.nyc/2b8": {
+    "title": "AI & Automation Engineer",
+    "url": "https://go.vansh.nyc/2b8",
+    "company": "Leader Bank",
     "first_seen": "2026-12-27"
   }
 }
