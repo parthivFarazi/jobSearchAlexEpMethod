@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-27T16:15Z"
+    "last_run": "2026-12-27T20:45Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23969,6 +23969,30 @@
     "title": "AI & Automation Engineer",
     "url": "https://go.vansh.nyc/2b8",
     "company": "Leader Bank",
+    "first_seen": "2026-12-27"
+  },
+  "ashby:df8c64fa-f6d8-48f0-9132-04d69a845813": {
+    "title": "Talent AI Operator",
+    "url": "https://jobs.ashbyhq.com/Clera/df8c64fa-f6d8-48f0-9132-04d69a845813",
+    "company": "Clera",
+    "first_seen": "2026-12-27"
+  },
+  "ashby:7ffd0527-7de3-40f0-93b1-e27376075943": {
+    "title": "Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/7ffd0527-7de3-40f0-93b1-e27376075943",
+    "company": "Clera",
+    "first_seen": "2026-12-27"
+  },
+  "ashby:f7b720bb-6605-425f-8053-a8fe1c40d187": {
+    "title": "Research Engineer, Privacy and Anonymization",
+    "url": "https://jobs.ashbyhq.com/Clera/f7b720bb-6605-425f-8053-a8fe1c40d187",
+    "company": "Clera",
+    "first_seen": "2026-12-27"
+  },
+  "go.vansh.nyc/2bf": {
+    "title": "Software Test Engineer, Associate",
+    "url": "https://go.vansh.nyc/2bf",
+    "company": "Huntington Ingalls Industries",
     "first_seen": "2026-12-27"
   }
 }
