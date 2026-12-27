@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-26T21:54Z"
+    "last_run": "2026-12-27T01:33Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23904,5 +23904,23 @@
     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236",
     "company": "Isuzu North America Corporation",
     "first_seen": "2026-12-26"
+  },
+  "boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply": {
+    "title": "Software Developer",
+    "url": "https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply",
+    "company": "BOOST LLC",
+    "first_seen": "2026-12-27"
+  },
+  "realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply": {
+    "title": "Associate Integration Developer",
+    "url": "https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply",
+    "company": "RealCold",
+    "first_seen": "2026-12-27"
+  },
+  "go.vansh.nyc/2b4": {
+    "title": "Junior AI Engineer",
+    "url": "https://go.vansh.nyc/2b4",
+    "company": "OpenBots",
+    "first_seen": "2026-12-27"
   }
 }
