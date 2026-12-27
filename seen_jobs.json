@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-27T01:33Z"
+    "last_run": "2026-12-27T08:53Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23921,6 +23921,18 @@
     "title": "Junior AI Engineer",
     "url": "https://go.vansh.nyc/2b4",
     "company": "OpenBots",
+    "first_seen": "2026-12-27"
+  },
+  "transdev.csod.com/ux/ats/careersite/1/requisition/10957/application": {
+    "title": "Data Analyst VIE",
+    "url": "https://transdev.csod.com/ux/ats/careersite/1/requisition/10957/application?c=transdev",
+    "company": "Transdev",
+    "first_seen": "2026-12-27"
+  },
+  "jobs.smartrecruiters.com/dominos/744000169020283": {
+    "title": "Research Scientist - Experience Intelligence",
+    "url": "https://jobs.smartrecruiters.com/Dominos/744000169020283",
+    "company": "Domino's",
     "first_seen": "2026-12-27"
   }
 }
