@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-28T08:13Z"
+    "last_run": "2026-12-28T19:08Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24017,6 +24017,42 @@
     "title": "New Grad 2027: Technology Development Program, Cloud Platform Engineering",
     "url": "https://go.vansh.nyc/2bm",
     "company": "Manufacturers and Traders Trust",
+    "first_seen": "2026-12-28"
+  },
+  "gh:5328023007": {
+    "title": "Backend Engineer - Intercom ",
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+    "company": "Verkada",
+    "first_seen": "2026-12-28"
+  },
+  "ashby:242842ef-92a4-44fd-81e7-c3bafdaeabb3": {
+    "title": "Software Engineer, Video Pipeline",
+    "url": "https://jobs.ashbyhq.com/Clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3",
+    "company": "Clera",
+    "first_seen": "2026-12-28"
+  },
+  "wd:r52250": {
+    "title": "AI and Automation Solutions Analyst - Entry Level",
+    "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250",
+    "company": "Xylem",
+    "first_seen": "2026-12-28"
+  },
+  "ashby:277055dc-d55f-4afd-93df-ac2b659fcec8": {
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true",
+    "company": "Meow",
+    "first_seen": "2026-12-28"
+  },
+  "e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply": {
+    "title": "Audio Preference Evaluation Annotator - Swedish",
+    "url": "https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply",
+    "company": "e2f",
+    "first_seen": "2026-12-28"
+  },
+  "go.vansh.nyc/2bp": {
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/2bp",
+    "company": "Meow",
     "first_seen": "2026-12-28"
   }
 }
