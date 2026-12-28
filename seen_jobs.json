@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-28T01:11Z"
+    "last_run": "2026-12-28T08:13Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23999,6 +23999,24 @@
     "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
     "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
     "company": "Advantest",
+    "first_seen": "2026-12-28"
+  },
+  "fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/21580": {
+    "title": "Junior HR AI Solutions Engineer",
+    "url": "https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21580",
+    "company": "Phoenix Group",
+    "first_seen": "2026-12-28"
+  },
+  "go.vansh.nyc/2bl": {
+    "title": "New Grad 2027: Associate Data Scientist",
+    "url": "https://go.vansh.nyc/2bl",
+    "company": "Great American Insurance Group",
+    "first_seen": "2026-12-28"
+  },
+  "go.vansh.nyc/2bm": {
+    "title": "New Grad 2027: Technology Development Program, Cloud Platform Engineering",
+    "url": "https://go.vansh.nyc/2bm",
+    "company": "Manufacturers and Traders Trust",
     "first_seen": "2026-12-28"
   }
 }
