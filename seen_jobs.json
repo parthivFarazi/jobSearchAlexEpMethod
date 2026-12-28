@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-27T20:45Z"
+    "last_run": "2026-12-28T01:11Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -23994,5 +23994,11 @@
     "url": "https://go.vansh.nyc/2bf",
     "company": "Huntington Ingalls Industries",
     "first_seen": "2026-12-27"
+  },
+  "myjobs.adp.com/advantestcareers/cx/job-details": {
+    "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+    "company": "Advantest",
+    "first_seen": "2026-12-28"
   }
 }
