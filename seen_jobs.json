@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-29T02:27Z"
+    "last_run": "2026-12-29T11:05Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24209,6 +24209,12 @@
     "title": "Associate Full-Stack Product Engineer",
     "url": "https://go.vansh.nyc/2cl",
     "company": "Treatspace",
+    "first_seen": "2026-12-29"
+  },
+  "aba.wd1.myworkdayjobs.com/aba/job/us-dc-main-office/economic-research-associate_r642": {
+    "title": "Economic Research Associate",
+    "url": "https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642",
+    "company": "American Bankers Association",
     "first_seen": "2026-12-29"
   }
 }
