@@ -3,7 +3,7 @@
     "seeded": 290,
     "seeded_at": "2026-12-14",
     "baseline_done": true,
-    "last_run": "2026-12-29T11:05Z"
+    "last_run": "2026-12-29T18:52Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24215,6 +24215,36 @@
     "title": "Economic Research Associate",
     "url": "https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642",
     "company": "American Bankers Association",
+    "first_seen": "2026-12-29"
+  },
+  "wd:ref088064w": {
+    "title": "Data Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W",
+    "company": "Visa",
+    "first_seen": "2026-12-29"
+  },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/london-united-kingdom/machine-learning-engineer--snapchat_r0047890": {
+    "title": "Machine Learning Engineer",
+    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890",
+    "company": "Snap",
+    "first_seen": "2026-12-29"
+  },
+  "gh:5015838101": {
+    "title": "Graduate Developer",
+    "url": "https://job-boards.eu.greenhouse.io/techary/jobs/5015838101",
+    "company": "Techary",
+    "first_seen": "2026-12-29"
+  },
+  "eofe.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/84983": {
+    "title": "Associate Full-Stack Engineer",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983",
+    "company": "BNY",
+    "first_seen": "2026-12-29"
+  },
+  "go.vansh.nyc/2cu": {
+    "title": "Cloud System Engineer",
+    "url": "https://go.vansh.nyc/2cu",
+    "company": "State of North Carolina",
     "first_seen": "2026-12-29"
   }
 }
