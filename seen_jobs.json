@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "seeded": 291,
+    "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
     "last_run": "2026-12-30T00:43Z"
@@ -24349,5 +24349,96 @@
     "url": "https://go.vansh.nyc/2cR",
     "company": "Ventura Foods",
     "first_seen": "2026-12-30"
+  },
+  "gatech.joinhandshake.com/jobs/12230758": {
+    "title": "2026-12-29_Anvil_MLEngineerNewGrad_Woburn",
+    "url": "https://gatech.joinhandshake.com/jobs/12230758",
+    "company": "Anvil",
+    "seeded_from": "2026-12-29_Anvil_MLEngineerNewGrad_Woburn",
+    "status": "ready_to_apply"
+  },
+  "ashby:f0f024b0-2c68-44fe-a6dd-3095bfbbccb6": {
+    "title": "2026-12-29_BasePower_ForwardDeployedEngineer_Austin",
+    "url": "https://jobs.ashbyhq.com/base-power/f0f024b0-2c68-44fe-a6dd-3095bfbbccb6",
+    "company": "BasePower",
+    "seeded_from": "2026-12-29_BasePower_ForwardDeployedEngineer_Austin",
+    "status": "ready_to_apply"
+  },
+  "gatech.joinhandshake.com/jobs/12270752": {
+    "title": "2026-12-29_CincinnatiChildrens_DeveloperI_Cincinnati",
+    "url": "https://gatech.joinhandshake.com/jobs/12270752",
+    "company": "CincinnatiChildrens",
+    "seeded_from": "2026-12-29_CincinnatiChildrens_DeveloperI_Cincinnati",
+    "status": "ready_to_apply"
+  },
+  "ashby:1e8ec98c-cd6b-4246-b5df-06751e561023": {
+    "title": "2026-12-29_Clera_AIEngineerCoreProduct_SF",
+    "url": "https://jobs.ashbyhq.com/Clera/1e8ec98c-cd6b-4246-b5df-06751e561023",
+    "company": "Clera",
+    "seeded_from": "2026-12-29_Clera_AIEngineerCoreProduct_SF",
+    "status": "ready_to_apply"
+  },
+  "ashby:faeeff7f-b1f9-4db2-93ff-99da570f85b0": {
+    "title": "2026-12-29_Commure_ForwardDeployedEngineer_MountainView",
+    "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+    "company": "Commure",
+    "seeded_from": "2026-12-29_Commure_ForwardDeployedEngineer_MountainView",
+    "status": "ready_to_apply"
+  },
+  "gatech.joinhandshake.com/jobs/12244405": {
+    "title": "2026-12-29_InfinityLoop_JuniorProductEngineer_Remote",
+    "url": "https://gatech.joinhandshake.com/jobs/12244405",
+    "company": "InfinityLoop",
+    "seeded_from": "2026-12-29_InfinityLoop_JuniorProductEngineer_Remote",
+    "status": "ready_to_apply"
+  },
+  "gatech.joinhandshake.com/jobs/12244401": {
+    "title": "2026-12-29_InfinityLoop_QuantEngineerDocumentAI_NYC",
+    "url": "https://gatech.joinhandshake.com/jobs/12244401",
+    "company": "InfinityLoop",
+    "seeded_from": "2026-12-29_InfinityLoop_QuantEngineerDocumentAI_NYC",
+    "status": "ready_to_apply"
+  },
+  "ashby:9fa7f31a-ba59-4b45-8e1d-f07cf814811d": {
+    "title": "2026-12-29_Ironsite_FDEPlatform_SF",
+    "url": "https://jobs.ashbyhq.com/ironsite/9fa7f31a-ba59-4b45-8e1d-f07cf814811d",
+    "company": "Ironsite",
+    "seeded_from": "2026-12-29_Ironsite_FDEPlatform_SF",
+    "status": "ready_to_apply"
+  },
+  "ashby:80a46099-0d60-4d55-b799-6f64508a553f": {
+    "title": "2026-12-29_Sieve_FDEProduct_SF",
+    "url": "https://jobs.ashbyhq.com/sieve/80a46099-0d60-4d55-b799-6f64508a553f",
+    "company": "Sieve",
+    "seeded_from": "2026-12-29_Sieve_FDEProduct_SF",
+    "status": "ready_to_apply"
+  },
+  "wd:r8826": {
+    "title": "2026-12-29_Symbotic_NewGradSWEPlatform_Wilmington",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826",
+    "company": "Symbotic",
+    "seeded_from": "2026-12-29_Symbotic_NewGradSWEPlatform_Wilmington",
+    "status": "ready_to_apply"
+  },
+  "gatech.joinhandshake.com/jobs/12161462": {
+    "title": "2026-12-29_Verc_FoundingEngineer_PaloAlto",
+    "url": "https://gatech.joinhandshake.com/jobs/12161462",
+    "company": "Verc",
+    "seeded_from": "2026-12-29_Verc_FoundingEngineer_PaloAlto",
+    "status": "ready_to_apply"
+  },
+  "gatech.joinhandshake.com/jobs/12267779": {
+    "title": "2026-12-29_XVILabs_AIEngineer_Cambridge",
+    "url": "https://gatech.joinhandshake.com/jobs/12267779",
+    "company": "XVILabs",
+    "seeded_from": "2026-12-29_XVILabs_AIEngineer_Cambridge",
+    "status": "ready_to_apply"
+  },
+  "gatech.joinhandshake.com/jobs/12262365": {
+    "title": "2026-12-29_XVILabs_SoftwareEngineer_Cambridge",
+    "url": "https://gatech.joinhandshake.com/jobs/12262365",
+    "company": "XVILabs",
+    "seeded_from": "2026-12-29_XVILabs_SoftwareEngineer_Cambridge",
+    "status": "ready_to_apply"
   }
 }
