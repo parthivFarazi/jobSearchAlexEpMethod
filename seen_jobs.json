@@ -3,7 +3,7 @@
     "seeded": 291,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2026-12-29T18:52Z"
+    "last_run": "2026-12-30T00:43Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24253,5 +24253,101 @@
     "company": "Salesforce",
     "seeded_from": "2026-12-14_Salesforce_AIBuilderEmergingTalent",
     "status": "ready_to_apply"
+  },
+  "apply.workable.com/j/fcd2ffabc4": {
+    "title": "Sports Mobile App Developer",
+    "url": "https://apply.workable.com/j/FCD2FFABC4",
+    "company": "Texas Sports Academy",
+    "first_seen": "2026-12-30"
+  },
+  "wd:r260035132-1": {
+    "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1",
+    "company": "Bank of Montreal",
+    "first_seen": "2026-12-30"
+  },
+  "wd:r190027": {
+    "title": "Software Engineer",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027",
+    "company": "Parsons",
+    "first_seen": "2026-12-30"
+  },
+  "careers.lindy.ai/jobs/613760-full-stack-software-engineer-early-career": {
+    "title": "Full Stack Software Engineer – Early Career",
+    "url": "https://careers.lindy.ai/jobs/613760-full-stack-software-engineer-early-career?ats=teamtailor",
+    "company": "Lindy",
+    "first_seen": "2026-12-30"
+  },
+  "wd:r0017196": {
+    "title": "Informatics Solution Engineer",
+    "url": "https://orthoclinical.wd1.myworkdayjobs.com/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196",
+    "company": "QuidelOrtho",
+    "first_seen": "2026-12-30"
+  },
+  "beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl": {
+    "title": "AI Specialist",
+    "url": "https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT",
+    "company": "Bealls",
+    "first_seen": "2026-12-30"
+  },
+  "jobs.venturafoods.com/job/irvine-associate-ai-engineer-ca-92618/1452644800": {
+    "title": "Associate AI Engineer",
+    "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
+    "company": "Ventura Foods",
+    "first_seen": "2026-12-30"
+  },
+  "go.vansh.nyc/2cf": {
+    "title": "Associate Full-Stack Product Engineer - AI-Forward",
+    "url": "https://go.vansh.nyc/2cF",
+    "company": "Treatspace",
+    "first_seen": "2026-12-30"
+  },
+  "go.vansh.nyc/2cj": {
+    "title": "New Grad 2027: CPU IP Design Engineer",
+    "url": "https://go.vansh.nyc/2cJ",
+    "company": "GlobalFoundries",
+    "first_seen": "2026-12-30"
+  },
+  "go.vansh.nyc/2cs": {
+    "title": "New Grad 2027: Software Engineer",
+    "url": "https://go.vansh.nyc/2cS",
+    "company": "Together AI",
+    "first_seen": "2026-12-30"
+  },
+  "jobs.smartrecruiters.com/netcompany1/744000169263186": {
+    "title": "Software Developer - .NET",
+    "url": "https://jobs.smartrecruiters.com/Netcompany1/744000169263186",
+    "company": "Netcompany",
+    "first_seen": "2026-12-30"
+  },
+  "wd:r260035130": {
+    "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130",
+    "company": "Bank of Montreal",
+    "first_seen": "2026-12-30"
+  },
+  "wd:r260035130-1": {
+    "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130-1",
+    "company": "Bank of Montreal",
+    "first_seen": "2026-12-30"
+  },
+  "wd:r260035132": {
+    "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132",
+    "company": "Bank of Montreal",
+    "first_seen": "2026-12-30"
+  },
+  "go.vansh.nyc/2ck": {
+    "title": "AI Specialist",
+    "url": "https://go.vansh.nyc/2cK",
+    "company": "Bealls",
+    "first_seen": "2026-12-30"
+  },
+  "go.vansh.nyc/2cr": {
+    "title": "Associate AI Engineer",
+    "url": "https://go.vansh.nyc/2cR",
+    "company": "Ventura Foods",
+    "first_seen": "2026-12-30"
   }
 }
