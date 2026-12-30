@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2026-12-30T00:43Z"
+    "last_run": "2026-12-30T07:57Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24440,5 +24440,11 @@
     "company": "XVILabs",
     "seeded_from": "2026-12-29_XVILabs_SoftwareEngineer_Cambridge",
     "status": "ready_to_apply"
+  },
+  "wd:jr2032405": {
+    "title": "AI Research Scientist - New College Grad 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
+    "company": "NVIDIA",
+    "first_seen": "2026-12-30"
   }
 }
