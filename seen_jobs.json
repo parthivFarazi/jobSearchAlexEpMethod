@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "seeded": 290,
-    "seeded_at": "2026-12-14",
+    "seeded": 291,
+    "seeded_at": "2026-12-30",
     "baseline_done": true,
     "last_run": "2026-12-29T18:52Z"
   },
@@ -24246,5 +24246,12 @@
     "url": "https://go.vansh.nyc/2cu",
     "company": "State of North Carolina",
     "first_seen": "2026-12-29"
+  },
+  "salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/california---san-francisco/ai-builder--emerging-talent_jr370378": {
+    "title": "2026-12-14_Salesforce_AIBuilderEmergingTalent",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378?shared_id=NGJmOTNkNTQtZWFhYS00MTY0LTgyOTUtM2FlNmJhNWUwOWUz",
+    "company": "Salesforce",
+    "seeded_from": "2026-12-14_Salesforce_AIBuilderEmergingTalent",
+    "status": "ready_to_apply"
   }
 }
