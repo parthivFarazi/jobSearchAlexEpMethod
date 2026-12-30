@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2026-12-30T07:57Z"
+    "last_run": "2026-12-30T16:11Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24445,6 +24445,36 @@
     "title": "AI Research Scientist - New College Grad 2027",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
     "company": "NVIDIA",
+    "first_seen": "2026-12-30"
+  },
+  "ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16": {
+    "title": "AI Software Engineer New Grad",
+    "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+    "company": "Loop",
+    "first_seen": "2026-12-30"
+  },
+  "lever:fce30ae7-2bfc-4853-862b-fe6ab337feed": {
+    "title": "Junior Software Engineer",
+    "url": "https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply",
+    "company": "Achievers",
+    "first_seen": "2026-12-30"
+  },
+  "go.vansh.nyc/2d8": {
+    "title": "Robotics Software Engineer I, Integration (Master's)",
+    "url": "https://go.vansh.nyc/2d8",
+    "company": "Mujin",
+    "first_seen": "2026-12-30"
+  },
+  "ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c": {
+    "title": "AI Software Engineer New Grad",
+    "url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+    "company": "Loop",
+    "first_seen": "2026-12-30"
+  },
+  "ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2": {
+    "title": "AI Software Engineer New Grad",
+    "url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+    "company": "Loop",
     "first_seen": "2026-12-30"
   }
 }
