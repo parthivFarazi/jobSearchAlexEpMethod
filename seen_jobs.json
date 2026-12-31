@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2026-12-30T22:09Z"
+    "last_run": "2026-12-31T02:46Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24518,5 +24518,29 @@
     "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2",
     "company": "Visa",
     "first_seen": "2026-12-30"
+  },
+  "jobs.dayforcehcm.com/en-us/watlow/watlowcareersite/jobs/20363": {
+    "title": "Rotational Engineer-AI Champion",
+    "url": "https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363",
+    "company": "Watlow",
+    "first_seen": "2026-12-31"
+  },
+  "trustflight.recruitee.com/o/ai-and-digital-solutions-engineer": {
+    "title": "AI and Digital Solutions Engineer",
+    "url": "https://trustflight.recruitee.com/o/ai-and-digital-solutions-engineer",
+    "company": "TrustFlight",
+    "first_seen": "2026-12-31"
+  },
+  "careers.phenom.com/global/en/job/p-104781": {
+    "title": "Product Development Engineer 1 - AI-Native",
+    "url": "https://careers.phenom.com/global/en/job/P-104781",
+    "company": "Phenom People",
+    "first_seen": "2026-12-31"
+  },
+  "wd:jr45226": {
+    "title": "Associate Software Engineer",
+    "url": "https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226",
+    "company": "Agiliti",
+    "first_seen": "2026-12-31"
   }
 }
