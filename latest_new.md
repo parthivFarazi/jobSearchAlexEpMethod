@@ -1,16 +1,21 @@
-# Job watcher, new roles, 2026-12-31 18:49 UTC
+# Job watcher, new roles, 2027-01-01 00:42 UTC
 
-## Clera
-- [Founding Growth](https://jobs.ashbyhq.com/Clera/e860c870-ec20-4363-adb1-b2b8a8f70b2b) (San Francisco). published 2026-12-31 (Ashby original date, not freshness). yoe 2+/10+
-- [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/ca1bca04-699f-4d45-9ff2-772800890a48) (San Francisco). published 2026-12-31 (Ashby original date, not freshness). OPT/sponsor language; yoe 2+
+## S&P Global
+- [Data Researcher - Data Research](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cardiff-UK/Specialist--Data-Research_333330-2) (Cardiff, UK). today (+2). no body, screen manually; non-US; via SimplifyJobs New-Grad-Positions
 
-## Manulife Financial
-- [Associate Data Scientist](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2) (Boston, MA, Toronto, ON, Canada). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Medical Mutual of Ohio
+- [Software Developer 1](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42) (Brooklyn, OH). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Avera
-- [Data Scientist](https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151) (Sioux Falls, SD). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
+## Fortinet
+- [Early Careers: Applied AI Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) (Sunnyvale, CA). today (+2). no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-## Red Hawk Technologies
-- [Entry Level AI Engineer](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) (Cincinnati, OH). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+## HMSA
+- [Associate AI Engineer](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) (Honolulu, HI). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
 
-Filter drops this run. no-domain-match=5414, excluded:senior=924, excluded:staff=557, no-entry-signal(big-board)=494, excluded-company=467, excluded:manager=458, tracker-category:Hardware=274, excluded:architect=233, excluded:intern=198, too-senior-yoe:3+=189, degree-no-bachelors=187, too-senior-yoe:5+=180, excluded:sr=163, excluded:lead=139
+## Northwestern Mutual
+- [Data Engineer 1](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1) (Milwaukee, WI). today (+2). entry-level title; no body, screen manually; via SimplifyJobs New-Grad-Positions
+
+## eGourmet Solutions
+- [Junior Software Developer](https://go.vansh.nyc/2dS) (Kansas City, KS). today (+2). entry-level title; no body, screen manually; via vanshb03 New-Grad tracker
+
+Filter drops this run. no-domain-match=5417, excluded:senior=924, excluded:staff=557, no-entry-signal(big-board)=492, excluded-company=466, excluded:manager=459, tracker-category:Hardware=274, excluded:architect=233, excluded:intern=198, too-senior-yoe:3+=189, degree-no-bachelors=188, too-senior-yoe:5+=179, excluded:sr=163, excluded:lead=139

@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2026-12-31T18:49Z"
+    "last_run": "2027-01-01T00:42Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24578,5 +24578,41 @@
     "url": "https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1",
     "company": "Agiliti",
     "first_seen": "2026-12-31"
+  },
+  "wd:jr-46561-1": {
+    "title": "Data Engineer 1",
+    "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1",
+    "company": "Northwestern Mutual",
+    "first_seen": "2027-01-01"
+  },
+  "myjobs.adp.com/hmsacareers/cx/job-details": {
+    "title": "Associate AI Engineer",
+    "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+    "company": "HMSA",
+    "first_seen": "2027-01-01"
+  },
+  "edel.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2001/job/25587": {
+    "title": "Early Careers: Applied AI Engineer",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+    "company": "Fortinet",
+    "first_seen": "2027-01-01"
+  },
+  "wd:333330-2": {
+    "title": "Data Researcher - Data Research",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cardiff-UK/Specialist--Data-Research_333330-2",
+    "company": "S&P Global",
+    "first_seen": "2027-01-01"
+  },
+  "medmutual.rec.pro.ukg.net/med1500mmoo/jobboard/ef821115-21e9-4a27-9b98-50f8e2f05f30/opportunitydetail": {
+    "title": "Software Developer 1",
+    "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+    "company": "Medical Mutual of Ohio",
+    "first_seen": "2027-01-01"
+  },
+  "go.vansh.nyc/2ds": {
+    "title": "Junior Software Developer",
+    "url": "https://go.vansh.nyc/2dS",
+    "company": "eGourmet Solutions",
+    "first_seen": "2027-01-01"
   }
 }
