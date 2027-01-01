@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2027-01-01T00:42Z"
+    "last_run": "2027-01-01T08:26Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24613,6 +24613,18 @@
     "title": "Junior Software Developer",
     "url": "https://go.vansh.nyc/2dS",
     "company": "eGourmet Solutions",
+    "first_seen": "2027-01-01"
+  },
+  "siemens.avature.net/en_us/externaljobs/jobdetail/528856": {
+    "title": "Enterprise AI Engineer",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/528856",
+    "company": "Siemens",
+    "first_seen": "2027-01-01"
+  },
+  "go.vansh.nyc/2dx": {
+    "title": "New Grad 2027: Software Developer 1",
+    "url": "https://go.vansh.nyc/2dX",
+    "company": "Medical Mutual of Ohio",
     "first_seen": "2027-01-01"
   }
 }
