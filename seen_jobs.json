@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2027-01-01T08:26Z"
+    "last_run": "2027-01-01T17:29Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24625,6 +24625,24 @@
     "title": "New Grad 2027: Software Developer 1",
     "url": "https://go.vansh.nyc/2dX",
     "company": "Medical Mutual of Ohio",
+    "first_seen": "2027-01-01"
+  },
+  "ashby:f209efd7-5300-48ca-8958-19ef50cbc91d": {
+    "title": "Founding Data Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/f209efd7-5300-48ca-8958-19ef50cbc91d",
+    "company": "Clera",
+    "first_seen": "2027-01-01"
+  },
+  "ashby:5e80b5d8-016e-4939-88ea-679de047d37b": {
+    "title": "Founding Engineer",
+    "url": "https://jobs.ashbyhq.com/Clera/5e80b5d8-016e-4939-88ea-679de047d37b",
+    "company": "Clera",
+    "first_seen": "2027-01-01"
+  },
+  "netjets.jobs.hr.cloud.sap/job/columbus-new-grad-software-engineer-interview-day-oh-43219/1386337600": {
+    "title": "Software Engineer New Grad",
+    "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors",
+    "company": "NetJets",
     "first_seen": "2027-01-01"
   }
 }
