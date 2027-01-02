@@ -3,7 +3,7 @@
     "seeded": 304,
     "seeded_at": "2026-12-30",
     "baseline_done": true,
-    "last_run": "2027-01-01T23:43Z"
+    "last_run": "2027-01-02T06:27Z"
   },
   "jobs.ashbyhq.com/rox-data-corp": {
     "title": "2026-05-27_Rox_ProductEngineer",
@@ -24656,5 +24656,11 @@
     "url": "https://go.vansh.nyc/2e7",
     "company": "Advantive",
     "first_seen": "2027-01-01"
+  },
+  "flexisoftware.applytojob.com/apply/byarf7kn1m/junior-fullstack-software-engineer": {
+    "title": "Junior Full-Stack Software Engineer",
+    "url": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+    "company": "Flexi Software",
+    "first_seen": "2027-01-02"
   }
 }
